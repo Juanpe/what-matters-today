@@ -1,0 +1,750 @@
+{
+  "schema_version": 22,
+  "edition_id": "wmt-2026-11-29",
+  "date": "2026-11-29",
+  "daily_summary": {
+    "es": "Apple ajusta su política de reparación para el iPhone Duo y Telegram alerta a usuarios con iOS desactualizado, mientras que el ecosistema de agentes de IA gana herramientas para controlar dispositivos móviles y gestionar flujos de trabajo.",
+    "en": "Apple adjusts its repair policy for the iPhone Duo and Telegram alerts users running outdated iOS, while the AI agent ecosystem gains tools for mobile device control and workflow management."
+  },
+  "topic_summaries": {
+    "apple": {
+      "es": "Apple ha cambiado su enfoque para el iPhone Duo, optando por reparar pantallas interiores agrietadas en lugar de reemplazar el dispositivo, con un coste de 99 USD en EE. UU. Además, el HomePod mini de Product(Red) ha aparecido en tiendas antes de su anuncio oficial, previsto para el 1 de diciembre.",
+      "en": "Apple has shifted its approach for the iPhone Duo, opting to repair cracked inner displays rather than replace the device, at a cost of $99 in the US. Additionally, the Product(Red) HomePod mini has appeared in stores ahead of its official announcement, expected around December 1."
+    },
+    "ai_software": {
+      "es": "La versión 0.0.51 de OpenAI Desktop elimina modelos obsoletos y añade nuevos proveedores, mientras que Gartner señala que la inversión en IA en Europa se centra más en infraestructura que en soberanía tecnológica. Además, se han publicado recursos sobre el mercado de datos de entrenamiento y la construcción de agentes GTM.",
+      "en": "OpenAI Desktop version 0.0.51 removes deprecated models and adds new providers, while Gartner notes that European AI investment is focused more on infrastructure than technological sovereignty. Additionally, resources on the training data market and building GTM agents have been published."
+    },
+    "ai_general": {
+      "es": "Los desarrolladores debaten sobre la eficacia de los agentes de IA para tareas largas, destacando problemas de contexto y memoria. También se ha compartido una técnica para mejorar ilustraciones generadas por código mediante modelos de difusión.",
+      "en": "Developers are debating the effectiveness of AI agents for long-running tasks, highlighting context and memory issues. A technique for improving code-generated illustrations using diffusion models has also been shared."
+    },
+    "tech": {
+      "es": "Kodak ha lanzado el SlideTag, un rastreador compatible con Find My que incluye una pantalla E Ink para mostrar fotos. Por otro lado, Telegram está enviando alertas de seguridad a usuarios de iPhone con versiones antiguas de iOS.",
+      "en": "Kodak has launched the SlideTag, a Find My-compatible tracker featuring an E Ink screen for displaying photos. Meanwhile, Telegram is sending security alerts to iPhone users running older versions of iOS."
+    }
+  },
+  "summary": {
+    "apple": {
+      "es": "Apple ha cambiado su enfoque para el iPhone Duo, optando por reparar pantallas interiores agrietadas en lugar de reemplazar el dispositivo, con un coste de 99 USD en EE. UU. Además, el HomePod mini de Product(Red) ha aparecido en tiendas antes de su anuncio oficial, previsto para el 1 de diciembre.",
+      "en": "Apple has shifted its approach for the iPhone Duo, opting to repair cracked inner displays rather than replace the device, at a cost of $99 in the US. Additionally, the Product(Red) HomePod mini has appeared in stores ahead of its official announcement, expected around December 1."
+    },
+    "ai_software": {
+      "es": "La versión 0.0.51 de OpenAI Desktop elimina modelos obsoletos y añade nuevos proveedores, mientras que Gartner señala que la inversión en IA en Europa se centra más en infraestructura que en soberanía tecnológica. Además, se han publicado recursos sobre el mercado de datos de entrenamiento y la construcción de agentes GTM.",
+      "en": "OpenAI Desktop version 0.0.51 removes deprecated models and adds new providers, while Gartner notes that European AI investment is focused more on infrastructure than technological sovereignty. Additionally, resources on the training data market and building GTM agents have been published."
+    },
+    "ai_general": {
+      "es": "Los desarrolladores debaten sobre la eficacia de los agentes de IA para tareas largas, destacando problemas de contexto y memoria. También se ha compartido una técnica para mejorar ilustraciones generadas por código mediante modelos de difusión.",
+      "en": "Developers are debating the effectiveness of AI agents for long-running tasks, highlighting context and memory issues. A technique for improving code-generated illustrations using diffusion models has also been shared."
+    },
+    "tech": {
+      "es": "Kodak ha lanzado el SlideTag, un rastreador compatible con Find My que incluye una pantalla E Ink para mostrar fotos. Por otro lado, Telegram está enviando alertas de seguridad a usuarios de iPhone con versiones antiguas de iOS.",
+      "en": "Kodak has launched the SlideTag, a Find My-compatible tracker featuring an E Ink screen for displaying photos. Meanwhile, Telegram is sending security alerts to iPhone users running older versions of iOS."
+    }
+  },
+  "top_stories": [
+    {
+      "id": "evt_eb763e1c5c89a6ea",
+      "title": {
+        "es": "Apple ahora repara en lugar de reemplazar iPhone Duos con pantallas agrietadas",
+        "en": "Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens"
+      },
+      "body": {
+        "es": "Apple ha instruido a sus técnicos a intentar reparar las pantallas interiores agrietadas del iPhone Duo antes de reemplazar el dispositivo. Esta política cambia el enfoque anterior de reemplazo total y afecta a los usuarios que enfrentan este problema de hardware. El servicio de reemplazo exprés sigue disponible, pero ahora se cobra una tarifa de 99 USD en EE. UU., tratándolo como daño accidental.",
+        "en": "Apple has instructed technicians to attempt repairing cracked inner displays on the iPhone Duo before replacing the device. This policy shift changes the previous full-replacement approach and affects users facing this hardware issue. The Express Replacement Service remains available but now incurs a $99 fee in the US, treating it as accidental damage."
+      },
+      "newsId": "evt_eb763e1c5c89a6ea",
+      "storyKey": "evt_eb763e1c5c89a6ea",
+      "topic": "apple",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen",
+      "image": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-Display-Cracking.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-11-28T23:50:03.000Z",
+      "evidence": [
+        {
+          "claim": "Apple may repair iPhone Duos with cracked inner displays rather than replace them.",
+          "source": "7a8621a7c8b3d709"
+        },
+        {
+          "claim": "Apple has advised technicians to attempt to repair units with a cracked inner display before replacing them.",
+          "source": "7a8621a7c8b3d709"
+        },
+        {
+          "claim": "The Express Replacement Service for cracked displays requires a fee.",
+          "source": "7a8621a7c8b3d709"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "link": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_db0d4afea7431abc",
+      "title": {
+        "es": "Telegram emite advertencia de seguridad a usuarios de iPhone con iOS antiguo",
+        "en": "Telegram issues security warning to iPhone users running older iOS versions"
+      },
+      "body": {
+        "es": "Telegram está enviando alertas directas a los usuarios que ejecutan versiones desactualizadas de iOS, instándoles a instalar la última actualización de software disponible. Esta medida busca mitigar riesgos de seguridad asociados con sistemas operativos antiguos. Es un recordatorio importante para los usuarios de Apple que posiblemente hayan pospuesto sus actualizaciones.",
+        "en": "Telegram is sending direct alerts to users running outdated versions of iOS, urging them to install the latest available software update. This measure aims to mitigate security risks associated with older operating systems. It is an important reminder for Apple users who may have postponed their updates."
+      },
+      "newsId": "evt_db0d4afea7431abc",
+      "storyKey": "evt_db0d4afea7431abc",
+      "topic": "apple",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/06/apple-hacked.jpg?quality=82&strip=all&w=1600",
+      "score": 7.65,
+      "publishedAt": "2026-11-28T14:40:57.000Z",
+      "evidence": [
+        {
+          "claim": "Telegram is sending out alerts to users running outdated versions of iOS.",
+          "source": "3f9a6c453c414fd1"
+        }
+      ],
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "link": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_1a6a7ab1a5e76a3b",
+      "title": {
+        "es": "OpenAI Desktop v0.0.51 elimina modelos obsoletos y añade nuevos proveedores",
+        "en": "OpenAI Desktop v0.0.51 removes deprecated models and adds new providers"
+      },
+      "body": {
+        "es": "La versión 0.0.51 de OpenAI Desktop, publicada el 26 de noviembre, elimina de su catálogo los modelos marcados como obsoletos, como gpt-4o, gpt-5 y o3. También añade soporte para los proveedores Concentrate y Prima Labs. Esta limpieza del catálogo ayuda a los desarrolladores a centrarse en las herramientas actuales y reduce la confusión en la configuración de agentes.",
+        "en": "OpenAI Desktop version 0.0.51, released on November 26, removes models marked as deprecated from its catalog, including gpt-4o, gpt-5, and o3. It also adds support for the Concentrate and Prima Labs providers. This catalog cleanup helps developers focus on current tools and reduces configuration confusion for agents."
+      },
+      "newsId": "evt_1a6a7ab1a5e76a3b",
+      "storyKey": "evt_1a6a7ab1a5e76a3b",
+      "topic": "ai_software",
+      "source": "Cline Releases",
+      "link": "https://github.com/cline/cline/releases/tag/desktop-v0.0.51",
+      "image": "https://opengraph.githubassets.com/d45cf17d1bd059d3322c643ec8cd7ecb9520366c52342d701262ff4a24607633/cline/cline/releases/tag/desktop-v0.0.51",
+      "score": 7.65,
+      "publishedAt": "2026-11-26T09:54:23.000Z",
+      "evidence": [
+        {
+          "claim": "Desktop v0.0.51 was released on 2026-11-26.",
+          "source": "534b1eb0e950cec6"
+        },
+        {
+          "claim": "The OpenAI provider no longer lists some deprecated ids.",
+          "source": "534b1eb0e950cec6"
+        },
+        {
+          "claim": "gpt-5.3-codex-spark is no longer listed for ChatGPT subscriptions.",
+          "source": "534b1eb0e950cec6"
+        },
+        {
+          "claim": "Concentrate and Prima Labs providers were added.",
+          "source": "534b1eb0e950cec6"
+        },
+        {
+          "claim": "Internal telemetry was cleaned up.",
+          "source": "534b1eb0e950cec6"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cline Releases",
+          "link": "https://github.com/cline/cline/releases/tag/desktop-v0.0.51"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_88a16261f953f981",
+      "title": {
+        "es": "Gartner: La inversión en IA en Europa prioriza la infraestructura sobre la soberanía",
+        "en": "Gartner: European AI investment prioritizes infrastructure over sovereignty"
+      },
+      "body": {
+        "es": "Gartner prevé que el gasto en TI en Europa alcance los 1,57 billones de dólares en 2027, con un crecimiento del 9,9 %. Las categorías de mayor crecimiento son los sistemas de centro de datos y la infraestructura como servicio. A pesar de las nuevas reglas de la UE para favorecer la tecnología soberana, los analistas dudan de que esto mueva significativamente el gasto, ya que los CIOs priorizan la funcionalidad sobre el origen.",
+        "en": "Gartner forecasts European IT spending to reach $1.57 trillion in 2027, with a 9.9% growth. The fastest-growing categories are datacenter systems and infrastructure as a service. Despite new EU rules to favor sovereign technology, analysts doubt this will significantly shift spending, as CIOs prioritize functionality over origin."
+      },
+      "newsId": "evt_88a16261f953f981",
+      "storyKey": "evt_88a16261f953f981",
+      "topic": "ai_software",
+      "source": "The Register AI & ML",
+      "link": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120",
+      "image": "https://image.theregister.com/5240668.jpg?croph=100&cropw=100&height=683&imageId=5240668&panoh=100&panow=100&panox=0&panoy=0&width=1200&x=0&y=0",
+      "score": 7.65,
+      "publishedAt": "2026-11-27T11:32:00.000Z",
+      "evidence": [
+        {
+          "claim": "Gartner forecasts European IT spending of $1.57 trillion in 2027, up 9.9 percent from 2026, compared with worldwide growth of 15 percent to $7.35 trillion.",
+          "source": "d2c4e5cb30879681"
+        },
+        {
+          "claim": "The world seems to be racing towards this AI goal of where the large language model provider is going to be, and the race seems to be between North American-based providers and some Asia Pacific providers.",
+          "source": "d2c4e5cb30879681"
+        },
+        {
+          "claim": "Europe's fastest growing categories are datacenter systems, forecast to grow 29.7 percent in 2027, and infrastructure as a service, at 26.7 percent.",
+          "source": "d2c4e5cb30879681"
+        },
+        {
+          "claim": "The European Union has introduced new rules to encourage tech buyers to favor sovereign tech over the dominant tech vendors, but Lovelock doubts they will move spending much.",
+          "source": "d2c4e5cb30879681"
+        },
+        {
+          "claim": "Sovereignty is a wonderful flag that we fly on the front of a building. IT is running in the basement. CIOs are not going to buy a second-best solution that costs more simply because it's sovereign.",
+          "source": "d2c4e5cb30879681"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Register AI & ML",
+          "link": "https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_cb62854db70cde0b",
+      "title": {
+        "es": "El HomePod mini de Product(Red) aparece en tiendas antes de su anuncio",
+        "en": "Product(Red) HomePod mini leaks onto store shelves early"
+      },
+      "body": {
+        "es": "Algunas tiendas han comenzado a vender el HomePod mini 2 en la edición especial Product(Red) antes del anuncio oficial, que se esperaba para el 1 de diciembre. Se rumorea que Apple lanzará otras ediciones especiales, incluyendo AirPods Max 2 y correas para Apple Watch. Parte de las ganancias de estas ediciones se destina a programas contra el SIDA.",
+        "en": "Some stores have begun selling the Product(Red) special edition HomePod mini 2 ahead of the official announcement, which was expected around December 1. Rumors suggest Apple will launch other special editions, including AirPods Max 2 and Apple Watch bands. A portion of the profits from these editions goes to AIDS programs."
+      },
+      "newsId": "evt_cb62854db70cde0b",
+      "storyKey": "evt_cb62854db70cde0b",
+      "topic": "apple",
+      "source": "AppleInsider",
+      "link": "https://appleinsider.com/articles/26/11/28/productred-homepod-mini-leaks-onto-store-shelves-early",
+      "image": "https://media.appleinsider.com/gallery/70047-147640-redminigurman-xl.jpg",
+      "score": 6.050000000000001,
+      "publishedAt": "2026-11-28T12:58:50.000Z",
+      "evidence": [
+        {
+          "claim": "Apple's Product(Red) HomePod mini 2 has leaked onto store shelves early.",
+          "source": "1a201e35f660c3df"
+        },
+        {
+          "claim": "The special-colored HomePod mini 2 has a red version of the HomePod mini and similarly-colored branding.",
+          "source": "1a201e35f660c3df"
+        },
+        {
+          "claim": "Apple is expected to bring out other Product(Red) special editions including AirPods Max 2, AirPods Wrist Strap, and Apple Watch Sport band.",
+          "source": "1a201e35f660c3df"
+        },
+        {
+          "claim": "The shelf appearance of the HomePod mini 2 is earlier than expected, with reports suggesting it would be introduced on or around December 1.",
+          "source": "1a201e35f660c3df"
+        },
+        {
+          "claim": "A portion of the profits from Product(Red) editions is used to finance AIDS programs.",
+          "source": "1a201e35f660c3df"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AppleInsider",
+          "link": "https://appleinsider.com/articles/26/11/28/productred-homepod-mini-leaks-onto-store-shelves-early"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_1a2f888b0b6e40d3",
+      "title": {
+        "es": "Kodak lanza SlideTag, un rastreador con pantalla E Ink compatible con Find My",
+        "en": "Kodak Launches SlideTag, a Find My-compatible tracker with E Ink display"
+      },
+      "body": {
+        "es": "Reto, licenciado de Kodak, ha presentado el SlideTag, un rastreador de objetos de 34,99 dólares que incluye una pantalla E Ink a color para mostrar fotos personales. Es compatible con la red Find My de Apple y también con Find Hub de Google. Los usuarios pueden gestionar las fotos a través de la app Kodak Memory Link, separando la función de rastreo de la de galería.",
+        "en": "Reto, a Kodak licensee, has introduced the SlideTag, a $34.99 item tracker featuring a color E Ink screen for displaying personal photos. It is compatible with Apple's Find My network and also supports Google's Find Hub. Users can manage photos through the Kodak Memory Link app, separating the tracking function from the gallery."
+      },
+      "newsId": "evt_1a2f888b0b6e40d3",
+      "storyKey": "evt_1a2f888b0b6e40d3",
+      "topic": "tech",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/11/26/kodak-launches-airtag-rival",
+      "image": "https://images.macrumors.com/article-new/2026/11/kodak-slidetag.jpg",
+      "score": 6.050000000000001,
+      "publishedAt": "2026-11-26T14:00:32.000Z",
+      "evidence": [
+        {
+          "claim": "Kodak licensee Reto introduced the SlideTag, a $34.99 Find My-compatible item tracker with a color E Ink screen for displaying personal photos.",
+          "source": "db3f4f4ff795637d"
+        },
+        {
+          "claim": "Users can manage photos through the Kodak Memory Link app for iOS and Android, separately from the accessory's tracking features.",
+          "source": "db3f4f4ff795637d"
+        },
+        {
+          "claim": "The SlideTag can be located through the Find My network and also supports Google's Find Hub.",
+          "source": "db3f4f4ff795637d"
+        },
+        {
+          "claim": "AirTag, but slightly thinner. Apple's tracker measures 31.9mm in diameter and 8mm thick, and weighs 11.8 grams.",
+          "source": "db3f4f4ff795637d"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "link": "https://www.macrumors.com/2026/11/26/kodak-launches-airtag-rival"
+        }
+      ],
+      "what_changed": []
+    }
+  ],
+  "quick_reads": [
+    {
+      "id": "evt_edb21604725d6500",
+      "title": {
+        "es": "Federico libera CLIs para Apple Mail y Photos, y la beta final de NotesCTL",
+        "en": "Federico Releases CLIs for Apple Mail and Photos, plus Final NotesCTL Beta"
+      },
+      "text": {
+        "es": "Federico ha lanzado betas de herramientas de línea de comandos para Apple Mail y Photos, y ha iniciado la fase beta final de NotesCTL para miembros de Club MacStories. Estas herramientas permiten automatizar y gestionar aplicaciones nativas de Apple desde la terminal, un recurso valioso para ingenieros de macOS.",
+        "en": "Federico has released betas of command-line tools for Apple Mail and Photos, and started the final beta phase of NotesCTL for Club MacStories members. These tools allow automating and managing native Apple apps from the terminal, a valuable resource for macOS engineers."
+      },
+      "newsId": "evt_edb21604725d6500",
+      "storyKey": "evt_edb21604725d6500",
+      "topic": "apple",
+      "source": "MacStories",
+      "link": "https://www.macstories.net/news/federico-releases-two-new-clis-for-apple-mail-and-photos-plus-the-final-notesctl-beta-for-club-macstories-members",
+      "image": "https://cdn.macstories.net/images/uploads/2026/11/27/shortcut-upload-1795803034179-4676b6ee02.png",
+      "score": 7.65,
+      "publishedAt": "2026-11-28T17:04:11.000Z",
+      "evidence": [
+        {
+          "claim": "Federico has been working on building comprehensive command line tools for Apple’s core system apps.",
+          "source": "dd803be8818420d4"
+        },
+        {
+          "claim": "NotesCTL is entering its final beta phase today.",
+          "source": "dd803be8818420d4"
+        },
+        {
+          "claim": "Federico has released betas for two new CLIs for Apple Mail and Photos.",
+          "source": "dd803be8818420d4"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MacStories",
+          "link": "https://www.macstories.net/news/federico-releases-two-new-clis-for-apple-mail-and-photos-plus-the-final-notesctl-beta-for-club-macstories-members"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_0c5c8a57ecfb4395",
+      "title": {
+        "es": "Dentro del mercado de datos de entrenamiento para IA",
+        "en": "Inside the AI Training Data Market"
+      },
+      "text": {
+        "es": "Gabe Greenberg de G2i explica cómo los laboratorios de IA deciden el precio de los datos de entrenamiento basándose en la exclusividad. Un laboratorio fronterizo puede pagar más por datos exclusivos o obtener un descuento si otros laboratorios también pueden comprarlos. Esto revela la dinámica de mercado subyacente en la construcción de modelos.",
+        "en": "Gabe Greenberg from G2i explains how AI labs decide training data pricing based on exclusivity. A frontier lab can pay more for exclusive data or get a discount if other labs can also buy it. This reveals the underlying market dynamics in model building."
+      },
+      "newsId": "evt_0c5c8a57ecfb4395",
+      "storyKey": "evt_0c5c8a57ecfb4395",
+      "topic": "ai_software",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i",
+      "image": "https://i.ytimg.com/vi/lCtMq8jegvo/maxresdefault.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-11-27T22:19:18.000Z",
+      "evidence": [
+        {
+          "claim": "A frontier lab can pay more for training data it gets to keep exclusive.",
+          "source": "aa166249fe7478d7"
+        },
+        {
+          "claim": "Labs make decisions on data pricing based on exclusivity.",
+          "source": "aa166249fe7478d7"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Latent Space",
+          "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_a25d7f1e07a47cd6",
+      "title": {
+        "es": "Cómo Clay construye agentes GTM",
+        "en": "How Clay Builds GTM Agents"
+      },
+      "text": {
+        "es": "Jeff Barg, Head of AI en Clay, señala que el uso de sus agentes está dividido casi 50/50 entre el agente de Clay y los arneses externos. Esto indica una madurez en la integración de agentes de IA en flujos de trabajo de ventas y marketing, donde la flexibilidad de integración es clave.",
+        "en": "Jeff Barg, Head of AI at Clay, notes that usage of their agents is split close to 50/50 between Clay’s agent and outside harnesses. This indicates maturity in integrating AI agents into sales and marketing workflows, where integration flexibility is key."
+      },
+      "newsId": "evt_a25d7f1e07a47cd6",
+      "storyKey": "evt_a25d7f1e07a47cd6",
+      "topic": "ai_software",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
+      "image": "https://i.ytimg.com/vi/qjPcaZf_plo/maxresdefault.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-11-26T22:44:44.000Z",
+      "evidence": [
+        {
+          "claim": "Clay's agent and outside harnesses are used equally.",
+          "source": "ec0e9e1b82ed2cf7"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Latent Space",
+          "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai"
+        },
+        {
+          "name": "Latent Space",
+          "link": "https://latent.space/p/how_clay_builds_gtm_agents_jeff_barg_head_of_ai"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_bc2f2e13e57f47b1",
+      "title": {
+        "es": "Configuraciones de seguridad de iCloud que deberías usar",
+        "en": "iCloud security settings you should be using"
+      },
+      "text": {
+        "es": "Un recurso reciente destaca la importancia de revisar las configuraciones de seguridad de iCloud, dado que es la clave de la vida digital para los usuarios de Apple. También advierte sobre el uso de herramientas como Gemini, que pueden exponer más información personal de la esperada al procesar datos sensibles.",
+        "en": "A recent resource highlights the importance of reviewing iCloud security settings, given that it is the key to digital life for Apple users. It also warns about using tools like Gemini, which can expose more personal information than expected when processing sensitive data."
+      },
+      "newsId": "evt_bc2f2e13e57f47b1",
+      "storyKey": "evt_bc2f2e13e57f47b1",
+      "topic": "tech",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2326056/icloud-security-settings-most-important-use",
+      "image": "https://www.engadget.com/img/gallery/the-important-icloud-security-settings-you-should-be-using/l-intro-1795196347.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-11-28T14:45:00.000Z",
+      "evidence": [
+        {
+          "claim": "iCloud is the key to your digital life for Apple users.",
+          "source": "6903693524d0d767"
+        },
+        {
+          "claim": "Using Gemini can expose more personal information than expected.",
+          "source": "efdf71320f2f07d0"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Engadget",
+          "link": "https://www.engadget.com/2326056/icloud-security-settings-most-important-use"
+        },
+        {
+          "name": "Engadget",
+          "link": "https://www.engadget.com/2325814/important-gemini-security-settings-should-be-using"
+        }
+      ],
+      "what_changed": []
+    }
+  ],
+  "trending_repos": [
+    {
+      "id": "Derrors/iphone-control",
+      "repoKey": "Derrors/iphone-control",
+      "name": "iphone-control",
+      "full_name": "Derrors/iphone-control",
+      "link": "https://github.com/Derrors/iphone-control",
+      "description": "Control a real USB-connected iPhone from Linux (no Mac, no paid developer account) and expose it to AI agents as MCP tools",
+      "language": "Rust",
+      "stars": 128,
+      "stars_today": 31,
+      "stars_per_day_estimate": 31.021734962105683,
+      "trend_basis": "observed_about_24h",
+      "trend_score": 7.981451953124983,
+      "default_branch": "main",
+      "created_at": "2026-11-01T15:37:29Z",
+      "pushed_at": "2026-11-28T20:40:10Z",
+      "why_it_matters": {
+        "es": "Permite a los agentes de IA controlar un iPhone real conectado por USB desde Linux o macOS sin necesidad de Xcode o cuenta de desarrollador de pago. Utiliza un solo binario Rust y soporta iOS 27 con control nativo, lo que facilita la automatización de pruebas y tareas en dispositivos Apple.",
+        "en": "Allows AI agents to control a real USB-connected iPhone from Linux or macOS without Xcode or a paid developer account. It uses a single Rust binary and supports iOS 27 with native control, facilitating automation of tests and tasks on Apple devices."
+      }
+    },
+    {
+      "id": "DIYgod/pinky",
+      "repoKey": "DIYgod/pinky",
+      "name": "pinky",
+      "full_name": "DIYgod/pinky",
+      "link": "https://github.com/DIYgod/pinky",
+      "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
+      "language": "Go",
+      "stars": 2868,
+      "stars_today": 31,
+      "stars_per_day_estimate": 31.021734962105683,
+      "trend_basis": "observed_about_24h",
+      "trend_score": 7.942535286458316,
+      "default_branch": "main",
+      "created_at": "2026-11-06T16:53:14Z",
+      "pushed_at": "2026-11-28T15:59:58Z",
+      "why_it_matters": {
+        "es": "Una aplicación multiplataforma que permite a cualquier agente MCP operar un iPhone o Android con supervisión humana. Destaca por su ligereza (sin Electron) y su capacidad para ejecutar tareas directamente en el teléfono, lo que lo convierte en una herramienta práctica para la interacción humano-IA en dispositivos móviles.",
+        "en": "A cross-platform app that allows any MCP agent to operate an iPhone or Android with human oversight. It stands out for its lightweight design (no Electron) and ability to run tasks directly on the phone, making it a practical tool for human-AI interaction on mobile devices."
+      }
+    },
+    {
+      "id": "imsai-sh/fish-pocket",
+      "repoKey": "imsai-sh/fish-pocket",
+      "name": "fish-pocket",
+      "full_name": "imsai-sh/fish-pocket",
+      "link": "https://github.com/imsai-sh/fish-pocket",
+      "description": "DSH iOS 移动版：在 iPhone 和 iPad 上本机运行 DeepSeek Harness，界面完全原生，不连电脑和服务器。Run DSH (DeepSeek Harness) natively on iPhone and iPad: no computer, no server.",
+      "language": "Swift",
+      "stars": 469,
+      "stars_today": 11,
+      "stars_per_day_estimate": 11.007712405908467,
+      "trend_basis": "observed_about_24h",
+      "trend_score": 6.557361805643692,
+      "default_branch": "main",
+      "created_at": "2026-11-05T01:10:38Z",
+      "pushed_at": "2026-11-28T19:35:22Z",
+      "why_it_matters": {
+        "es": "Ejecuta DeepSeek Harness nativamente en iPhone y iPad sin necesidad de un servidor externo. Ofrece una interfaz completamente en SwiftUI y permite a los agentes acceder a funciones nativas como calendario, recordatorios y salud, además de controlar otras apps, lo que es relevante para desarrolladores de iOS interesados en agentes locales.",
+        "en": "Runs DeepSeek Harness natively on iPhone and iPad without an external server. It offers a fully SwiftUI interface and allows agents to access native features like calendar, reminders, and health, plus control other apps, which is relevant for iOS developers interested in local agents."
+      }
+    },
+    {
+      "id": "BerriAI/litellm",
+      "repoKey": "BerriAI/litellm",
+      "name": "litellm",
+      "full_name": "BerriAI/litellm",
+      "link": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "stars": 64081,
+      "stars_today": null,
+      "stars_per_day_estimate": 57.33272660621496,
+      "trend_basis": "normalized_72.0h",
+      "trend_score": 8.865606450417031,
+      "default_branch": "main",
+      "created_at": "2023-07-27T00:09:52Z",
+      "pushed_at": "2026-11-28T22:56:15Z",
+      "why_it_matters": {
+        "es": "Una pasarela de IA de código abierto que unifica la llamada a más de 100 LLMs mediante el formato OpenAI. Su núcleo en Rust y SDK en Python la hacen rápida y eficiente, ideal para equipos que necesitan gestionar múltiples proveedores de modelos con seguimiento de costes y guardarrailas.",
+        "en": "An open-source AI gateway that unifies calls to 100+ LLMs using the OpenAI format. Its Rust core and Python SDK make it fast and efficient, ideal for teams needing to manage multiple model providers with cost tracking and guardrails."
+      }
+    }
+  ],
+  "developer_signals": [
+    {
+      "id": "2126756426693435731",
+      "newsId": "2126756426693435731",
+      "author": "lateinteraction",
+      "source": "X · @lateinteraction",
+      "link": "https://x.com/lateinteraction/status/2126756426693435731",
+      "publishedAt": "2026-11-28T19:13:40.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "80/20 rule except that the Riemann hypothesis is in the easy 80% https://t.co/B4NqflRVr6",
+      "linkedUrls": [
+        "https://twitter.com/martin_casado/status/2126750247309426780"
+      ],
+      "public_metrics": {
+        "bookmark_count": 43,
+        "impression_count": 10964,
+        "like_count": 110,
+        "quote_count": 1,
+        "reply_count": 9,
+        "retweet_count": 7
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "Martin Casado detalla los problemas persistentes de los agentes de IA para tareas largas: degradación del contexto, olvidos de memoria, tareas programadas inestables e integraciones de terceros frágiles. A pesar de ser un gran defensor de los agentes, argumenta que aún no están listos para producción generalizada sin innovaciones clave.",
+        "en": "Martin Casado details persistent issues with AI agents for long-running tasks: context rot, memory forgetfulness, unstable scheduled tasks, and flaky third-party integrations. Despite being a strong agent advocate, he argues they are not yet production-ready for generalized use without key innovations."
+      }
+    },
+    {
+      "id": "2126853663989887400",
+      "newsId": "2126853663989887400",
+      "author": "simonw",
+      "source": "X · @simonw",
+      "link": "https://x.com/simonw/status/2126853663989887400",
+      "publishedAt": "2026-11-29T01:40:03.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "Round tripping vector graphics through an image model to add details for the final version is a neat trick - I've heard similar tips for rendering a 3D environment (a virtual studio) in Blender and then using those to guide a video generation model https://t.co/qGokDstgmi",
+      "linkedUrls": [
+        "https://twitter.com/laughlincalvin/status/2126840216224997705"
+      ],
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 2864,
+        "like_count": 12,
+        "quote_count": 1,
+        "reply_count": 15,
+        "retweet_count": 1
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "Simon Willison comparte una técnica para mejorar ilustraciones generadas por código: usar un modelo de imagen para añadir detalles finales. Calvin Laughlin añade que el código ofrece control sobre el diseño, mientras que la difusión actúa como un renderizador barato para la estética final, combinando lo mejor de ambos mundos.",
+        "en": "Simon Willison shares a technique to improve code-generated illustrations: using an image model to add final details. Calvin Laughlin adds that code offers control over layout, while diffusion acts as a cheap renderer for final aesthetics, combining the best of both worlds."
+      }
+    },
+    {
+      "id": "2126816593988731070",
+      "newsId": "2126816593988731070",
+      "author": "rasbt",
+      "source": "X · @rasbt",
+      "link": "https://x.com/rasbt/status/2126816593988731070",
+      "publishedAt": "2026-11-28T23:12:45.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "Whoa. Didn't have Google promoting distillation on my 2026 bingo card.\n\nIf you want a hands-on intro to distillation with working code examples, here's a good place to start:\n\nhttps://t.co/bPRyIU697f https://t.co/jQGTEm1S0S https://t.co/FHuF7ywhAh",
+      "linkedUrls": [
+        "https://github.com/rasbt/reasoning-from-scratch/blob/main/ch08/01_main-chapter-code/ch08_main.ipynb",
+        "https://x.com/rasbt/status/2126816593988731070/photo/1",
+        "https://twitter.com/0x0SojalSec/status/2126477541825540161"
+      ],
+      "public_metrics": {
+        "bookmark_count": 1196,
+        "impression_count": 43009,
+        "like_count": 1360,
+        "quote_count": 10,
+        "reply_count": 64,
+        "retweet_count": 138
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "rasbt señala la promoción de la destilación por parte de Google y comparte un cuaderno Jupyter con ejemplos de código prácticos para introducirse en la destilación de modelos. Es un recurso útil para ingenieros que buscan optimizar modelos grandes mediante modelos más pequeños.",
+        "en": "rasbt notes Google's promotion of distillation and shares a Jupyter notebook with practical code examples for an introduction to model distillation. It is a useful resource for engineers looking to optimize large models using smaller ones."
+      }
+    },
+    {
+      "id": "2126733359149625464",
+      "newsId": "2126733359149625464",
+      "author": "alvarombt",
+      "source": "X · @alvarombt",
+      "link": "https://x.com/alvarombt/status/2126733359149625464",
+      "publishedAt": "2026-11-28T17:42:00.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "Acaba de salir Unkernel: un kernel real de Linux compilado a WebAssembly (solo 3,6 MB) que arranca en una pestaña del navegador en menos de 1 segundo\n\nA diferencia de otros proyectos que emulan un PC entero en JS, aquí han compilado el propio kernel de Linux (ext4, red TCP/IP, gestión real de memoria) y ejecutan binarios ARM64 de Alpine o Debian sin modificar nada\n\nPuedes usar apt, git, curl, disco persistente e incluso gráficos acelerados con WebGPU dentro de una pestaña\n\nWebAssembly está llegando a un nivel absurdo",
+      "linkedUrls": [
+        "https://x.com/alvarombt/status/2126733359149625464/photo/1"
+      ],
+      "public_metrics": {
+        "bookmark_count": 508,
+        "impression_count": 32226,
+        "like_count": 869,
+        "quote_count": 5,
+        "reply_count": 15,
+        "retweet_count": 97
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "Alvaro comparte la noticia de Unkernel, un kernel de Linux real compilado a WebAssembly (3,6 MB) que arranca en el navegador en menos de 1 segundo. Ejecuta binarios ARM64 de Alpine o Debian sin modificaciones, permitiendo usar apt, git y gráficos WebGPU, demostrando el avance de WebAssembly.",
+        "en": "Alvaro shares news of Unkernel, a real Linux kernel compiled to WebAssembly (3.6 MB) that boots in the browser in under 1 second. It runs unmodified ARM64 binaries from Alpine or Debian, allowing use of apt, git, and WebGPU graphics, demonstrating WebAssembly's progress."
+      }
+    },
+    {
+      "id": "2126714736322490687",
+      "newsId": "2126714736322490687",
+      "author": "alvarombt",
+      "source": "X · @alvarombt",
+      "link": "https://x.com/alvarombt/status/2126714736322490687",
+      "publishedAt": "2026-11-28T16:28:00.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "Según el último informe de Situational Awareness (el fondo de un ex-investigador de OpenAI), Anthropic ya se gasta unos 420M$ al mes solo en su propio uso interno de Claude\n\nHace unos meses eran 44M$, casi 10x menos\n\nEs decir, una sola empresa consume internamente más de un tercio de todo el uso mundial de Claude (420M$ internos frente a 961M$ para servir a todos los usuarios externos)\n\nDa bastante perspectiva de hasta qué punto ya están usando sus propios modelos para investigar y desarrollar los siguientes",
+      "linkedUrls": [
+        "https://x.com/alvarombt/status/2126714736322490687/photo/1"
+      ],
+      "public_metrics": {
+        "bookmark_count": 12,
+        "impression_count": 3746,
+        "like_count": 49,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "Alvaro cita un informe de Situational Awareness que indica que Anthropic gasta unos 420 millones de dólares al mes en uso interno de Claude, un aumento de casi 10 veces en pocos meses. Esto representa más de un tercio del uso mundial de Claude, destacando el uso intensivo de IA para desarrollar IA.",
+        "en": "Alvaro cites a Situational Awareness report indicating Anthropic spends about $420 million monthly on internal Claude use, a nearly 10x increase in a few months. This represents over a third of global Claude usage, highlighting intensive AI use for developing AI."
+      }
+    },
+    {
+      "id": "2126749462735564814",
+      "newsId": "2126749462735564814",
+      "author": "HamelHusain",
+      "source": "X · @HamelHusain",
+      "link": "https://x.com/HamelHusain/status/2126749462735564814",
+      "publishedAt": "2026-11-28T18:45:59.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "Instead of playing GTA I created a video game with using Astra 6.2  featuring some of my friends as characters\n\n\"Data Fighter\" based on Street fighter\n\nThe combatants are @charles_irl  @sh_reya @BEBischof @chrisalbon @hugobowne  myself .... adding more  people still.   \n\nGitHub: https://t.co/zp1ofqGCSo",
+      "linkedUrls": [
+        "https://github.com/hamelsmu/data-fighter"
+      ],
+      "public_metrics": {
+        "bookmark_count": 15,
+        "impression_count": 6675,
+        "like_count": 53,
+        "quote_count": 3,
+        "reply_count": 33,
+        "retweet_count": 5
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Hamel Husain presenta 'Data Fighter', un juego de lucha en el navegador creado con Astra 6.2 que incluye a varios científicos de datos como personajes. El repositorio incluye instrucciones para ejecutarlo localmente o en línea, mostrando una aplicación creativa de herramientas de IA para el desarrollo de juegos.",
+        "en": "Hamel Husain presents 'Data Fighter', a browser fighting game created with Astra 6.2 featuring several data scientists as characters. The repository includes instructions for running it locally or online, showing a creative application of AI tools for game development."
+      }
+    },
+    {
+      "id": "2126892227586863557",
+      "newsId": "2126892227586863557",
+      "author": "swyx",
+      "source": "X · @swyx",
+      "link": "https://x.com/swyx/status/2126892227586863557",
+      "publishedAt": "2026-11-29T04:13:17.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of \"normal\" app work. \n\na simple intuition is that imagen-for-design has constant-cost for generating new image assets and doing spatial reasoning",
+      "linkedUrls": [
+        "https://x.com/swyx/status/2126892227586863557/photo/1",
+        "https://x.com/swyx/status/2126892227586863557/photo/2",
+        "https://twitter.com/simonw/status/2126735062469370191"
+      ],
+      "public_metrics": {
+        "bookmark_count": 20,
+        "impression_count": 4583,
+        "like_count": 37,
+        "quote_count": 2,
+        "reply_count": 40,
+        "retweet_count": 0
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "swyx discrepa parcialmente con la visión de Simon Willison sobre el diseño por código, argumentando que los modelos de generación de imagen son más 'creativos' y 'estéticos' para iterar sobre UI existente (brownfield). Sostiene que la generación de imágenes tiene un coste constante para crear activos y razonamiento espacial, útil para la mayoría del trabajo de apps.",
+        "en": "swyx partially disagrees with Simon Willison's code-design view, arguing image generation models are more 'creative' and 'aesthetic' for iterating on existing UI (brownfield). He argues image generation has constant-cost for creating assets and spatial reasoning, useful for most app work."
+      }
+    }
+  ],
+  "editorial_stats": {
+    "topics": {
+      "apple": 3,
+      "ai_software": 2,
+      "ai_general": 0,
+      "tech": 1
+    }
+  }
+}
