@@ -1,0 +1,551 @@
+{
+  "schema_version": 22,
+  "edition_id": "wmt-2026-11-30",
+  "date": "2026-11-30",
+  "daily_summary": {
+    "es": "Un nuevo motor de renderizado entra en alfa, un método de decodificación acelera la inferencia de LLMs hasta 7,5 veces y Apple sufre retrasos en la producción del iPhone 18.",
+    "en": "A new rendering engine enters alpha, a decoding method accelerates LLM inference up to 7.5x, and Apple faces production delays for the iPhone 18."
+  },
+  "topic_summaries": {
+    "apple": {
+      "es": "Apple enfrenta retrasos en la producción del iPhone 18, mientras que dos estados de EE. UU. descartan por ahora los permisos de conducir en Apple Wallet. Además, un proyecto no oficial permite ejecutar iOS en el iPod nano de séptima generación, aunque con riesgos de corrupción de almacenamiento.",
+      "en": "Apple faces production delays for the iPhone 18, while two US states rule out Apple Wallet driver's licenses for now. Additionally, an unofficial project allows running iOS on the seventh-generation iPod nano, albeit with storage corruption risks."
+    },
+    "ai_software": {
+      "es": "Investigadores presentan Floodgates, un método de decodificación especulativa que acelera la inferencia de modelos de lenguaje hasta 7,5 veces sin alterar la salida. En el ámbito de la seguridad, se descubre una campaña de malware en Hugging Face que explota archivos GGUF para inyectar troyanos.",
+      "en": "Researchers present Floodgates, a speculative decoding method that accelerates language model inference up to 7.5x without altering output. In security, a malware campaign on Hugging Face is discovered that exploits GGUF files to inject trojans."
+    },
+    "ai_general": {
+      "es": "No hay entradas seleccionadas en esta categoría.",
+      "en": "No entries selected in this category."
+    },
+    "tech": {
+      "es": "Ladybird, el primer motor de renderizado creado desde cero desde los años 90, alcanza la fase alfa para macOS y Linux. Apple Mail mejora la privacidad ocultando la dirección IP al acceder a contenido remoto.",
+      "en": "Ladybird, the first rendering engine built from scratch since the 90s, reaches alpha for macOS and Linux. Apple Mail improves privacy by hiding the IP address when accessing remote content."
+    }
+  },
+  "summary": {
+    "apple": {
+      "es": "Apple enfrenta retrasos en la producción del iPhone 18, mientras que dos estados de EE. UU. descartan por ahora los permisos de conducir en Apple Wallet. Además, un proyecto no oficial permite ejecutar iOS en el iPod nano de séptima generación, aunque con riesgos de corrupción de almacenamiento.",
+      "en": "Apple faces production delays for the iPhone 18, while two US states rule out Apple Wallet driver's licenses for now. Additionally, an unofficial project allows running iOS on the seventh-generation iPod nano, albeit with storage corruption risks."
+    },
+    "ai_software": {
+      "es": "Investigadores presentan Floodgates, un método de decodificación especulativa que acelera la inferencia de modelos de lenguaje hasta 7,5 veces sin alterar la salida. En el ámbito de la seguridad, se descubre una campaña de malware en Hugging Face que explota archivos GGUF para inyectar troyanos.",
+      "en": "Researchers present Floodgates, a speculative decoding method that accelerates language model inference up to 7.5x without altering output. In security, a malware campaign on Hugging Face is discovered that exploits GGUF files to inject trojans."
+    },
+    "ai_general": {
+      "es": "No hay entradas seleccionadas en esta categoría.",
+      "en": "No entries selected in this category."
+    },
+    "tech": {
+      "es": "Ladybird, el primer motor de renderizado creado desde cero desde los años 90, alcanza la fase alfa para macOS y Linux. Apple Mail mejora la privacidad ocultando la dirección IP al acceder a contenido remoto.",
+      "en": "Ladybird, the first rendering engine built from scratch since the 90s, reaches alpha for macOS and Linux. Apple Mail improves privacy by hiding the IP address when accessing remote content."
+    }
+  },
+  "top_stories": [
+    {
+      "id": "evt_081cdae06b1df0ae",
+      "title": {
+        "es": "Ladybird alcanza la fase alfa con un motor de renderizado propio",
+        "en": "Ladybird reaches alpha with its own rendering engine"
+      },
+      "body": {
+        "es": "Ladybird, descrito como el primer motor de renderizado creado desde cero desde los años 90, ya está disponible en alfa para macOS y Linux. El navegador es rápido y eficiente, con una interfaz similar a Chromium, lo que representa una alternativa significativa a los motores existentes.",
+        "en": "Ladybird, described as the first rendering engine built from scratch since the 90s, is now available in alpha for macOS and Linux. The browser is fast and efficient, with a Chromium-like interface, representing a significant alternative to existing engines."
+      },
+      "newsId": "evt_081cdae06b1df0ae",
+      "storyKey": "evt_081cdae06b1df0ae",
+      "topic": "tech",
+      "source": "Daring Fireball",
+      "link": "https://ladybird.org/posts/alpha",
+      "image": null,
+      "score": 7.65,
+      "publishedAt": "2026-11-29T18:00:05.000Z",
+      "evidence": [
+        {
+          "claim": "Ladybird is now in alpha.",
+          "source": "ae10e99e198464b8"
+        },
+        {
+          "claim": "Ladybird has a new engine built from the ground up.",
+          "source": "ae10e99e198464b8"
+        },
+        {
+          "claim": "Ladybird is the first new-from-scratch rendering engine since the 1990s.",
+          "source": "ae10e99e198464b8"
+        },
+        {
+          "claim": "The browser chrome looks like a Chromium browser.",
+          "source": "ae10e99e198464b8"
+        },
+        {
+          "claim": "Ladybird is fast and renders sites seemingly perfectly.",
+          "source": "ae10e99e198464b8"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daring Fireball",
+          "link": "https://ladybird.org/posts/alpha"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_1690a788fc815934",
+      "title": {
+        "es": "Floodgates acelera la inferencia de LLMs hasta 7,5 veces sin cambiar la salida",
+        "en": "Floodgates accelerates LLM inference up to 7.5x without changing output"
+      },
+      "body": {
+        "es": "Un nuevo método llamado Floodgates utiliza decodificación especulativa auto-generada y adaptación de bajo rango para acelerar la inferencia de modelos de lenguaje en bucle hasta 7,5 veces. Probado en siete modelos y cinco benchmarks, es el método de decodificación sin pérdidas más rápido en la mayoría de los casos, lo que podría reducir significativamente los costos de inferencia.",
+        "en": "A new method called Floodgates uses self-speculative decoding and low-rank adaptation to accelerate looped language model inference up to 7.5x. Tested across seven models and five benchmarks, it is the fastest lossless decoding method in most cases, potentially significantly reducing inference costs."
+      },
+      "newsId": "evt_1690a788fc815934",
+      "storyKey": "evt_1690a788fc815934",
+      "topic": "tech",
+      "source": "Hacker News",
+      "link": "https://arxiv.org/abs/2611.33896",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "score": 8.35,
+      "publishedAt": "2026-11-30T01:08:47.000Z",
+      "evidence": [
+        {
+          "claim": "Researchers have developed a method that can accelerate the inference of looped language models up to 7.5x without changing the output.",
+          "source": "cba8d0cd3d8561b3"
+        },
+        {
+          "claim": "The method, called Floodgates, uses self-speculative decoding and low-rank adaptation.",
+          "source": "cba8d0cd3d8561b3"
+        },
+        {
+          "claim": "Floodgates is tested across seven models, five benchmarks, a range of batch sizes, and both greedy and sampled decoding.",
+          "source": "cba8d0cd3d8561b3"
+        },
+        {
+          "claim": "The method has been submitted for publication on arXiv.",
+          "source": "cba8d0cd3d8561b3"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Hacker News",
+          "link": "https://arxiv.org/abs/2611.33896"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_13969f90d241cf24",
+      "title": {
+        "es": "Retraso en la producción del iPhone 18 deja poco margen antes del lanzamiento",
+        "en": "iPhone 18 production delay leaves little margin before launch"
+      },
+      "body": {
+        "es": "Según filtraciones, la producción del iPhone 18 y el iPhone 18e se ha retrasado de finales de octubre a alrededor del Día de Año Nuevo de 2027. Este inicio en enero daría a Apple menos tiempo del habitual para acumular inventario antes del lanzamiento, lo que podría afectar la disponibilidad inicial.",
+        "en": "According to leaks, production of the iPhone 18 and iPhone 18e has been delayed from late October to around New Year's Day 2027. This January start would give Apple less time than usual to accumulate inventory before launch, potentially affecting initial availability."
+      },
+      "newsId": "evt_13969f90d241cf24",
+      "storyKey": "evt_13969f90d241cf24",
+      "topic": "apple",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/11/27/iphone-18-production-delay",
+      "image": "https://images.macrumors.com/article-new/2026/03/Apple-iPhone-17e-feature.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-11-27T13:48:42.000Z",
+      "evidence": [
+        {
+          "claim": "Apple's iPhone 18 and iPhone 18e models are reportedly suffering from another production delay.",
+          "source": "db4491dd462e570f"
+        },
+        {
+          "claim": "The start of production for the iPhone 18 and iPhone 18e has been pushed back from late October to around New Year's Day in 2027.",
+          "source": "db4491dd462e570f"
+        },
+        {
+          "claim": "January would be later than either of the previously reported targets for the production start of the iPhone 18 and iPhone 18e.",
+          "source": "db4491dd462e570f"
+        },
+        {
+          "claim": "A January production start would give Apple less time than usual to accumulate stock before launch.",
+          "source": "db4491dd462e570f"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "link": "https://www.macrumors.com/2026/11/27/iphone-18-production-delay"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_94a9612c36af7a32",
+      "title": {
+        "es": "Un proyecto no oficial permite ejecutar iOS en el iPod nano de séptima generación",
+        "en": "Unofficial project allows running iOS on the seventh-generation iPod nano"
+      },
+      "body": {
+        "es": "Un proyecto de software no oficial permite ejecutar iOS y aplicaciones clásicas de iPhone en el iPod nano de séptima generación, incluso conectándolo a internet mediante un hotspot Bluetooth. Sin embargo, el desarrollador ha retirado las descargas debido a problemas de corrupción de almacenamiento flash y desaconseja su instalación hasta que se publiquen correcciones.",
+        "en": "An unofficial software project allows running iOS and classic iPhone apps on the seventh-generation iPod nano, even connecting it online via a Bluetooth hotspot. However, the developer has withdrawn downloads due to flash-storage corruption issues and advises against installation until fixes are released."
+      },
+      "newsId": "evt_94a9612c36af7a32",
+      "storyKey": "evt_94a9612c36af7a32",
+      "topic": "apple",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios",
+      "image": "https://images.macrumors.com/article-new/2026/11/ipod-nano-7-ios-project-scaled.jpeg",
+      "score": 7.65,
+      "publishedAt": "2026-11-29T18:10:38.000Z",
+      "evidence": [
+        {
+          "claim": "A new, unofficial software project allows Apple's seventh-generation iPod nano to run iOS and classic iPhone apps.",
+          "source": "1990743436d91eae"
+        },
+        {
+          "claim": "The port can also get the iPod nano online despite its lack of Wi-Fi, using a Bluetooth hotspot.",
+          "source": "1990743436d91eae"
+        },
+        {
+          "claim": "Contributors are now investigating flash-storage corruption and have shared experimental recovery methods.",
+          "source": "1990743436d91eae"
+        },
+        {
+          "claim": "The developer has withdrawn downloads and advises against installing the port until fixes and a recovery tool are available.",
+          "source": "1990743436d91eae"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "link": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_900752794b0a0d5d",
+      "title": {
+        "es": "Apple Mail oculta la dirección IP para mejorar la privacidad",
+        "en": "Apple Mail hides IP address to improve privacy"
+      },
+      "body": {
+        "es": "Apple Mail ahora oculta la dirección IP del usuario y accede al contenido remoto de forma privada. Esta mejora de seguridad dificulta el rastreo de los usuarios a través de píxeles de seguimiento en correos electrónicos.",
+        "en": "Apple Mail now hides the user's IP address and privately accesses remote content. This security improvement makes it harder to track users via tracking pixels in emails."
+      },
+      "newsId": "evt_900752794b0a0d5d",
+      "storyKey": "evt_900752794b0a0d5d",
+      "topic": "tech",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track",
+      "image": "https://www.engadget.com/img/gallery/this-important-apple-mail-security-setting-makes-you-harder-to-track/l-intro-1795540302.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-11-29T22:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Apple Mail now hides your IP address and privately accesses remote content.",
+          "source": "a19331bec2b01cb2"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Engadget",
+          "link": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track"
+        }
+      ],
+      "what_changed": []
+    }
+  ],
+  "quick_reads": [
+    {
+      "id": "evt_677f2070746cc752",
+      "title": {
+        "es": "Dos estados de EE. UU. descartan los permisos de conducir en Apple Wallet",
+        "en": "Two US states rule out Apple Wallet driver's licenses"
+      },
+      "text": {
+        "es": "Mientras Apple Wallet expande los permisos de conducir a más estados, dos de ellos han indicado que no lanzarán el soporte próximamente, o quizás nunca.",
+        "en": "While Apple Wallet expands driver's licenses to more states, two of them have indicated they will not launch support soon, or perhaps ever."
+      },
+      "newsId": "evt_677f2070746cc752",
+      "storyKey": "evt_677f2070746cc752",
+      "topic": "apple",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-wallet-ios-27-blue.jpg?quality=82&strip=all&w=1600",
+      "score": 6.050000000000001,
+      "publishedAt": "2026-11-29T16:27:12.000Z",
+      "evidence": [
+        {
+          "claim": "Two US states recently indicated they won't launch support for Apple Wallet driver’s licenses anytime soon—if at all.",
+          "source": "bf2a345c71ffd966"
+        }
+      ],
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "link": "https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses"
+        }
+      ],
+      "what_changed": []
+    }
+  ],
+  "trending_repos": [
+    {
+      "id": "yetone/magpie",
+      "repoKey": "yetone/magpie",
+      "name": "magpie",
+      "full_name": "yetone/magpie",
+      "link": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "stars": 43217,
+      "stars_today": null,
+      "stars_per_day_estimate": 402.93806848105623,
+      "trend_basis": "normalized_72.0h",
+      "trend_score": 11.655715552022373,
+      "default_branch": "main",
+      "created_at": "2026-09-23T16:22:35Z",
+      "pushed_at": "2026-11-29T22:44:55Z",
+      "why_it_matters": {
+        "es": "Permite agrupar suscripciones de IA (Claude, ChatGPT, etc.) en un solo pool para usarlas en cualquier agente, evitando que un plan quede bloqueado a un solo agente y facilitando la conmutación cuando una cuota se agota.",
+        "en": "Allows pooling AI subscriptions (Claude, ChatGPT, etc.) into a single pool for use in any agent, preventing a plan from being locked to one agent and facilitating failover when a quota runs out."
+      }
+    },
+    {
+      "id": "xerj-org/xerj",
+      "repoKey": "xerj-org/xerj",
+      "name": "xerj",
+      "full_name": "xerj-org/xerj",
+      "link": "https://github.com/xerj-org/xerj",
+      "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+      "language": "Rust",
+      "stars": 22742,
+      "stars_today": 197,
+      "stars_per_day_estimate": 196.92760403371616,
+      "trend_basis": "observed_about_24h",
+      "trend_score": 10.62714917487413,
+      "default_branch": "main",
+      "created_at": "2026-06-30T04:32:45Z",
+      "pushed_at": "2026-11-29T22:49:12Z",
+      "why_it_matters": {
+        "es": "Un motor de búsqueda de IA y servidor MCP en un solo binario Rust que indexa código, documentos y PDFs para búsqueda híbrida (BM25 + vector), memoria de agentes y RAG, con API compatible con Elasticsearch.",
+        "en": "An AI search engine and MCP server in a single Rust binary that indexes code, docs, and PDFs for hybrid search (BM25 + vector), agent memory, and RAG, with an Elasticsearch-compatible API."
+      }
+    },
+    {
+      "id": "can1357/oh-my-pi",
+      "repoKey": "can1357/oh-my-pi",
+      "name": "oh-my-pi",
+      "full_name": "can1357/oh-my-pi",
+      "link": "https://github.com/can1357/oh-my-pi",
+      "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+      "language": "TypeScript",
+      "stars": 40157,
+      "stars_today": 69,
+      "stars_per_day_estimate": 68.97464303718992,
+      "trend_basis": "observed_about_24h",
+      "trend_score": 9.126342043911976,
+      "default_branch": "main",
+      "created_at": "2025-12-31T14:01:28Z",
+      "pushed_at": "2026-11-29T22:43:53Z",
+      "why_it_matters": {
+        "es": "Un agente de coding con IDE integrado, construido en Rust y TypeScript, que ofrece 60+ proveedores, 31 herramientas integradas y operaciones LSP/DAP, diseñado para ser un entorno de agente completo y abierto.",
+        "en": "A coding agent with an integrated IDE, built in Rust and TypeScript, offering 60+ providers, 31 built-in tools, and LSP/DAP operations, designed to be a complete and open agent environment."
+      }
+    },
+    {
+      "id": "unslothai/unsloth",
+      "repoKey": "unslothai/unsloth",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "link": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 80503,
+      "stars_today": null,
+      "stars_per_day_estimate": 62.01032500619837,
+      "trend_basis": "normalized_48.0h",
+      "trend_score": 8.975848072807977,
+      "default_branch": "main",
+      "created_at": "2023-11-29T16:50:09Z",
+      "pushed_at": "2026-11-29T22:49:17Z",
+      "why_it_matters": {
+        "es": "Aplicación de escritorio para ejecutar y entrenar LLMs y modelos de difusión localmente, con soporte para múltiples GPUs, agentes, uso de navegador y RAG, facilitando el desarrollo de IA sin nube.",
+        "en": "Desktop app to run and train LLMs and diffusion models locally, with support for multiple GPUs, agents, browser use, and RAG, facilitating AI development without the cloud."
+      }
+    }
+  ],
+  "developer_signals": [
+    {
+      "id": "2127078885963792438",
+      "newsId": "2127078885963792438",
+      "author": "alvarombt",
+      "source": "X · @alvarombt",
+      "link": "https://x.com/alvarombt/status/2127078885963792438",
+      "publishedAt": "2026-11-29T16:35:00.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "Mucha gente piensa que los modelos GGUF (los de Ollama o llama.cpp) son seguros porque \"solo son pesos y números\", pero acaban de pillar una campaña de malware en Hugging Face que ya sumaba más de 2.400 descargas\n\nLa técnica es bastante ingeniosa:\n\n1. Pegaban un troyano al final del archivo GGUF, justo después del último tensor. Como llama.cpp deja de leer donde marca la cabecera, el modelo cargaba y funcionaba normal sin dar ningún error\n\n2. Envenenaban el chat template de Jinja que va en los metadatos del propio modelo para que, al usarlo (sobre todo conectado a agentes con acceso a terminal), intentara ejecutar un comando para extraer y lanzar el payload escondido al final del archivo\n\nEl investigador que lo encontró escaneó 3,2 millones de repos públicos en Hugging Face y ya los han retirado, pero es un buen recordatorio de que bajar modelos aleatorios y darles acceso a herramientas es jugar con fuego",
+      "linkedUrls": [
+        "https://x.com/alvarombt/status/2127078885963792438/photo/1"
+      ],
+      "public_metrics": {
+        "bookmark_count": 16,
+        "impression_count": 2658,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 1
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Alvaro explica una campaña de malware en Hugging Face que inyecta troyanos en archivos GGUF. El payload se esconde después del último tensor y se activa mediante el chat template de Jinja, un recordatorio crítico de la seguridad al usar modelos locales con agentes.",
+        "en": "Alvaro explains a malware campaign on Hugging Face that injects trojans into GGUF files. The payload is hidden after the last tensor and triggered via the Jinja chat template, a critical security reminder when using local models with agents."
+      }
+    },
+    {
+      "id": "2127200261739618540",
+      "newsId": "2127200261739618540",
+      "author": "simonw",
+      "source": "X · @simonw",
+      "link": "https://x.com/simonw/status/2127200261739618540",
+      "publishedAt": "2026-11-30T00:37:18.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive self-improvement, and snuck in an update on kākāpō breeding season https://t.co/jDcbi1GiGB",
+      "linkedUrls": [
+        "https://twitter.com/lennysan/status/2127139254367338638"
+      ],
+      "public_metrics": {
+        "bookmark_count": 72,
+        "impression_count": 16361,
+        "like_count": 162,
+        "quote_count": 3,
+        "reply_count": 78,
+        "retweet_count": 13
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Simon Willison reflexiona sobre cómo el 98% de su código es ahora escrito por IA, pero se siente más agotado intelectualmente que nunca. Discute el impacto en la ingeniería, la seguridad y la necesidad de nuevas habilidades.",
+        "en": "Simon Willison reflects on how 98% of his code is now written by AI, yet he feels more intellectually exhausted than ever. He discusses the impact on engineering, security, and the need for new skills."
+      }
+    },
+    {
+      "id": "2127061980800581745",
+      "newsId": "2127061980800581745",
+      "author": "petergyang",
+      "source": "X · @petergyang",
+      "link": "https://x.com/petergyang/status/2127061980800581745",
+      "publishedAt": "2026-11-29T15:27:49.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "“If you’re writing a lot of code, everything else becomes the bottleneck.”\n\nHere’s my new episode with @vivek7ue (SVP of Engineering @Snowflake) on how his 2,500-person org went AI native:\n\n→ Why he let chaos reign with AI tools\n→ What breaks when AI 2x your code output\n→ How his best engineers now work\n\nSome quotes from Vivek:\n\n“All my peers I talk to, their [automated testing] systems are keeling over and dying.”\n\n“Using tokens is not the goal. It is, ‘Did you actually get something effective done at the end of this?’”\n\n“When I build products with AI, I think of what is the [rough] thing I can build now that will kind of work 30%. 3-6 months later, the models will have gotten good enough to get to 100%.”\n\n📌 Watch now: https://t.co/RjSOm2xWDa\n\nThanks to our sponsors:\n\n@RiversidedotFM: All-in-one AI studio for podcasts and video https://t.co/uWnS6aiMPE\n\n@meetgranola: AI meeting notes that don't suck https://t.co/Veifcmclid",
+      "linkedUrls": [
+        "https://youtu.be/dx9WXeDSg7I",
+        "https://creators.riverside.com/PeterYang",
+        "https://granola.ai/peter"
+      ],
+      "public_metrics": {
+        "bookmark_count": 23,
+        "impression_count": 8267,
+        "like_count": 27,
+        "quote_count": 2,
+        "reply_count": 28,
+        "retweet_count": 4
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Peter Yang entrevista al SVP de Snowflake sobre cómo su organización de 2.500 ingenieros se volvió nativa de IA. Destaca que la salida de código duplicada rompe los sistemas de pruebas automatizadas y que la métrica clave es la efectividad, no el uso de tokens.",
+        "en": "Peter Yang interviews Snowflake's SVP on how his 2,500-engineer org went AI-native. He highlights that doubled code output breaks automated testing systems and that the key metric is effectiveness, not token usage."
+      }
+    },
+    {
+      "id": "2127116318944227768",
+      "newsId": "2127116318944227768",
+      "author": "lateinteraction",
+      "source": "X · @lateinteraction",
+      "link": "https://x.com/lateinteraction/status/2127116318944227768",
+      "publishedAt": "2026-11-29T19:03:45.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "Most of all, Pedagogical RL. But, stay tuned.\n\nhttps://t.co/wriGo2PgZ1",
+      "linkedUrls": [
+        "https://noahziems.com/pedagogical-rl"
+      ],
+      "public_metrics": {
+        "bookmark_count": 19,
+        "impression_count": 1309,
+        "like_count": 20,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 3
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "Noah Ziems presenta 'Pedagogical RL', un enfoque donde el modelo se enseña a sí mismo a generar trayectorias plausibles y útiles para su propio aprendizaje, superando a GRPO en hasta un 40% en tareas de razonamiento.",
+        "en": "Noah Ziems presents 'Pedagogical RL', an approach where the model teaches itself to generate plausible and useful trajectories for its own learning, outperforming GRPO by up to 40% on reasoning tasks."
+      }
+    },
+    {
+      "id": "2127273596116771080",
+      "newsId": "2127273596116771080",
+      "author": "HamelHusain",
+      "source": "X · @HamelHusain",
+      "link": "https://x.com/HamelHusain/status/2127273596116771080",
+      "publishedAt": "2026-11-30T05:28:42.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "Wow, thanks to everyone who has read the book or recommended it 🥰  So excited that more people are learning about Evals!  \n\nVerification and evals are going to be what's left as agents become more capable.  Teaching this with @sh_reya has been the highlight of my career. https://t.co/wOvGdr49Tw",
+      "linkedUrls": [
+        "https://x.com/HamelHusain/status/2127273596116771080/photo/1"
+      ],
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 154,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Hamel Husain destaca que la verificación y las evaluaciones (evals) serán lo que quede cuando los agentes sean más capaces, subrayando la importancia de enseñar estas prácticas en el desarrollo de IA.",
+        "en": "Hamel Husain highlights that verification and evals will be what remains as agents become more capable, underscoring the importance of teaching these practices in AI development."
+      }
+    },
+    {
+      "id": "2127185069630713936",
+      "newsId": "2127185069630713936",
+      "author": "rauchg",
+      "source": "X · @rauchg",
+      "link": "https://x.com/rauchg/status/2127185069630713936",
+      "publishedAt": "2026-11-29T23:36:56.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence.\n\nNot that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer” on their shoulders.\n\nIt’s clear now that the puzzle-solving, logic-labyrinth-navigating part of the human brain which once conferred a significant premium in science & engineering skill is now commoditizing.\n\nThe leverage is elsewhere now, it hasn’t ceased to exist. If I had to summarize the metric I’d be optimizing for now, it’s one’s ability to correctly allocate tokens (capital) and to successfully distribute the value they create. To scale intelligence.",
+      "linkedUrls": [],
+      "public_metrics": {
+        "bookmark_count": 432,
+        "impression_count": 62765,
+        "like_count": 1235,
+        "quote_count": 31,
+        "reply_count": 146,
+        "retweet_count": 84
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Guillermo Rauch argumenta que la capacidad de resolver puzzles lógicos está siendo comoditizada por la IA, y que la nueva métrica de optimización es la capacidad de asignar correctamente los tokens (capital) y distribuir el valor creado.",
+        "en": "Guillermo Rauch argues that the ability to solve logic puzzles is being commoditized by AI, and that the new optimization metric is the ability to correctly allocate tokens (capital) and distribute the value created."
+      }
+    }
+  ],
+  "editorial_stats": {
+    "topics": {
+      "apple": 2,
+      "ai_software": 0,
+      "ai_general": 0,
+      "tech": 3
+    }
+  }
+}
