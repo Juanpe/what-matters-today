@@ -1,0 +1,767 @@
+{
+  "schema_version": 22,
+  "edition_id": "wmt-2026-12-02",
+  "date": "2026-12-02",
+  "daily_summary": {
+    "es": "Anthropic retrasa su próximo modelo por seguridad y lanza Claude para Apple Watch, mientras Ramp detalla su infraestructura de agentes y AWS presenta reglas formales para agentes de IA.",
+    "en": "Anthropic delays its next model for safety and launches Claude for Apple Watch, while Ramp details its agent infrastructure and AWS introduces formal rules for AI agents."
+  },
+  "topic_summaries": {
+    "apple": {
+      "es": "Anthropic ha lanzado la primera app de Claude para Apple Watch, permitiendo interacción por voz y acceso a datos del reloj. Apple también ha anunciado asociaciones con grandes medios para mejorar Siri AI y ha publicado la beta pública 3 de iOS 27.3.",
+      "en": "Anthropic has launched the first Claude app for Apple Watch, enabling voice interaction and access to watch data. Apple also announced partnerships with major media outlets to enhance Siri AI and released the iOS 27.3 public beta 3."
+    },
+    "ai_software": {
+      "es": "Ramp ha documentado su transformación con IA, destacando su agente de codificación Inspect y su infraestructura propia Laminar. AWS ha presentado una herramienta para escribir reglas matemáticamente garantizadas para agentes, y GitHub ha detallado cómo Copilot usa revisores independientes para reducir ruido en la revisión de código.",
+      "en": "Ramp documented its AI transformation, highlighting its coding agent Inspect and in-house infrastructure Laminar. AWS introduced a tool for writing mathematically guaranteed rules for agents, and GitHub detailed how Copilot uses independent reviewers to reduce noise in code review."
+    },
+    "ai_general": {
+      "es": "Anthropic ha retrasado el preentrenamiento de su próximo modelo al menos seis semanas para mejorar la seguridad y el alineamiento. En otro frente, el matemático Timothy Gowers reflexionó sobre el uso de Claude para abordar la hipótesis de Riemann, señalando que el progreso en tareas con evaluación automatizada no se traslada a experimentos del mundo real.",
+      "en": "Anthropic has delayed the pretraining of its next model by at least six weeks to improve safety and alignment. In another development, mathematician Timothy Gowers reflected on the use of Claude to tackle the Riemann hypothesis, noting that progress in tasks with automated evaluation does not transfer to real-world experiments."
+    },
+    "tech": {
+      "es": "Nvidia ha revelado servidores de IA diseñados para los satélites de SpaceX, parte de la iniciativa Starmind. Además, se ha destacado cómo la inferencia de IA está impulsando la infraestructura hacia las instalaciones locales y cómo los agentes de IA generan un 450% más de tráfico de red que los humanos.",
+      "en": "Nvidia revealed AI servers designed for SpaceX satellites, part of the Starmind initiative. Additionally, it was highlighted how AI inference is pushing infrastructure on-premises and how AI agents generate 450% more network traffic than humans."
+    }
+  },
+  "summary": {
+    "apple": {
+      "es": "Anthropic ha lanzado la primera app de Claude para Apple Watch, permitiendo interacción por voz y acceso a datos del reloj. Apple también ha anunciado asociaciones con grandes medios para mejorar Siri AI y ha publicado la beta pública 3 de iOS 27.3.",
+      "en": "Anthropic has launched the first Claude app for Apple Watch, enabling voice interaction and access to watch data. Apple also announced partnerships with major media outlets to enhance Siri AI and released the iOS 27.3 public beta 3."
+    },
+    "ai_software": {
+      "es": "Ramp ha documentado su transformación con IA, destacando su agente de codificación Inspect y su infraestructura propia Laminar. AWS ha presentado una herramienta para escribir reglas matemáticamente garantizadas para agentes, y GitHub ha detallado cómo Copilot usa revisores independientes para reducir ruido en la revisión de código.",
+      "en": "Ramp documented its AI transformation, highlighting its coding agent Inspect and in-house infrastructure Laminar. AWS introduced a tool for writing mathematically guaranteed rules for agents, and GitHub detailed how Copilot uses independent reviewers to reduce noise in code review."
+    },
+    "ai_general": {
+      "es": "Anthropic ha retrasado el preentrenamiento de su próximo modelo al menos seis semanas para mejorar la seguridad y el alineamiento. En otro frente, el matemático Timothy Gowers reflexionó sobre el uso de Claude para abordar la hipótesis de Riemann, señalando que el progreso en tareas con evaluación automatizada no se traslada a experimentos del mundo real.",
+      "en": "Anthropic has delayed the pretraining of its next model by at least six weeks to improve safety and alignment. In another development, mathematician Timothy Gowers reflected on the use of Claude to tackle the Riemann hypothesis, noting that progress in tasks with automated evaluation does not transfer to real-world experiments."
+    },
+    "tech": {
+      "es": "Nvidia ha revelado servidores de IA diseñados para los satélites de SpaceX, parte de la iniciativa Starmind. Además, se ha destacado cómo la inferencia de IA está impulsando la infraestructura hacia las instalaciones locales y cómo los agentes de IA generan un 450% más de tráfico de red que los humanos.",
+      "en": "Nvidia revealed AI servers designed for SpaceX satellites, part of the Starmind initiative. Additionally, it was highlighted how AI inference is pushing infrastructure on-premises and how AI agents generate 450% more network traffic than humans."
+    }
+  },
+  "top_stories": [
+    {
+      "id": "evt_dd50e36b53e29245",
+      "title": {
+        "es": "Anthropic retrasa el lanzamiento de su próximo modelo para reforzar la seguridad",
+        "en": "Anthropic delays next model release to strengthen safety"
+      },
+      "body": {
+        "es": "Anthropic ha decidido retrasar el preentrenamiento de su próximo modelo al menos seis semanas, de noviembre a enero, para mejorar la seguridad y la calidad del alineamiento. La empresa propone principios para el desarrollo responsable de IA, incluyendo evaluaciones de riesgo obligatorias y auditorías por terceros. Este movimiento busca garantizar que los modelos frontier no sean fácilmente malutilizados por actores malintencionados.",
+        "en": "Anthropic has decided to delay the pretraining of its next model by at least six weeks, from November to January, to improve security and alignment quality. The company is proposing principles for responsible AI development, including mandatory risk assessments and third-party audits. This move aims to ensure that frontier models are not easily misused by bad actors."
+      },
+      "newsId": "evt_dd50e36b53e29245",
+      "storyKey": "evt_dd50e36b53e29245",
+      "topic": "ai_software",
+      "source": "AppleInsider",
+      "link": "https://appleinsider.com/articles/26/11/30/anthropic-pauses-advanced-ai-model-release-to-enhance-safety-security",
+      "image": "https://media.appleinsider.com/gallery/70073-147691-66549-139583-Claude-xl-xl.jpg",
+      "score": 8.35,
+      "publishedAt": "2026-11-30T17:42:00.000Z",
+      "evidence": [
+        {
+          "claim": "Anthropic is slowing down the release of new AI models to enhance safety and security.",
+          "source": "25a6a051dae483bb"
+        },
+        {
+          "claim": "Anthropic is implementing risk assessments for AI model training and deployment.",
+          "source": "25a6a051dae483bb"
+        },
+        {
+          "claim": "Anthropic is conducting rigorous testing and auditing of AI models.",
+          "source": "25a6a051dae483bb"
+        },
+        {
+          "claim": "Anthropic is delaying the pretraining of the next model by at least six weeks.",
+          "source": "25a6a051dae483bb"
+        },
+        {
+          "claim": "Anthropic is proposing principles for responsible AI development, including pacing the future of AI.",
+          "source": "25a6a051dae483bb"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AppleInsider",
+          "link": "https://appleinsider.com/articles/26/11/30/anthropic-pauses-advanced-ai-model-release-to-enhance-safety-security"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_fd5dcca8a1a059b8",
+      "title": {
+        "es": "Anthropic lanza la primera app de Claude para Apple Watch",
+        "en": "Anthropic launches first Claude app for Apple Watch"
+      },
+      "body": {
+        "es": "Anthropic ha expandido Claude a Apple Watch, permitiendo a los usuarios hacer preguntas directamente desde la muñeca mediante entrada de voz. La app requiere watchOS 26 o posterior y permite ajustar el modelo, la voz y la velocidad de habla. Claude puede acceder a la ubicación, el calendario y los recordatorios, aunque no puede crear ni modificar eventos.",
+        "en": "Anthropic has expanded Claude to Apple Watch, allowing users to ask questions directly from the wrist using voice input. The app requires watchOS 26 or later and allows users to adjust the model, voice, and speaking speed. Claude can access location, calendar, and reminders, but it cannot create or modify events."
+      },
+      "newsId": "evt_fd5dcca8a1a059b8",
+      "storyKey": "evt_fd5dcca8a1a059b8",
+      "topic": "apple",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch",
+      "image": "https://images.macrumors.com/article-new/2026/12/claude-apple-watch.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-12-01T20:30:23.000Z",
+      "evidence": [
+        {
+          "claim": "Anthropic has expanded Claude to Apple Watch.",
+          "source": "94dcf226c11ce488"
+        },
+        {
+          "claim": "Claude on Apple Watch supports voice input.",
+          "source": "94dcf226c11ce488"
+        },
+        {
+          "claim": "Users can adjust settings for Claude on Apple Watch, including model, voice, language, and speaking speed.",
+          "source": "94dcf226c11ce488"
+        },
+        {
+          "claim": "Claude can access certain watch features like location, calendar, and reminders, but cannot change or create calendar events or reminders.",
+          "source": "94dcf226c11ce488"
+        },
+        {
+          "claim": "watchOS 26 or later and the latest version of the Claude app on an iPhone paired to the watch are required.",
+          "source": "94dcf226c11ce488"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "link": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_e6385d8c457497c0",
+      "title": {
+        "es": "Dentro de la transformación de IA de Ramp: agentes e infraestructura propia",
+        "en": "Inside Ramp's AI Transformation: agents and in-house infrastructure"
+      },
+      "body": {
+        "es": "Ramp ha construido su propio agente de codificación, Inspect, que ha multiplicado por seis las sesiones de codificación iniciadas, y su infraestructura de agentes, Laminar, para abordar la ejecución durable y la observabilidad. La empresa eligió construir toda su infraestructura de IA en casa para evitar el bloqueo de proveedores y controlar su pila de observabilidad. Un enrutador propio, Ramp Router, ayudó a reducir su factura de IA en un 30%.",
+        "en": "Ramp has built its own coding agent, Inspect, which has increased coding sessions sixfold, and its agent infrastructure, Laminar, to address durable execution and observability. The company chose to build all its AI infrastructure in-house to avoid vendor lock-in and control its observability stack. A custom router, Ramp Router, helped cut its AI bill by 30%."
+      },
+      "newsId": "evt_e6385d8c457497c0",
+      "storyKey": "evt_e6385d8c457497c0",
+      "topic": "ai_software",
+      "source": "The Pragmatic Engineer",
+      "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "image": "https://substackcdn.com/image/fetch/$s_!pkPA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc58eda10-fcf6-4831-b962-024934a09a03_1908x1004.png",
+      "score": 8.65,
+      "publishedAt": "2026-12-01T16:17:11.000Z",
+      "evidence": [
+        {
+          "claim": "Ramp built its own coding agent, Inspect, and has seen a sixfold increase in the number of coding sessions started with it.",
+          "source": "d2b83b7e029f0274"
+        },
+        {
+          "claim": "Ramp chose to build all its AI infrastructure in-house, giving it a two-year headstart over other companies.",
+          "source": "d2b83b7e029f0274"
+        },
+        {
+          "claim": "Ramp's AI infrastructure project includes a custom-built managed agent harness called Laminar, which addresses issues like durable execution and observability.",
+          "source": "d2b83b7e029f0274"
+        },
+        {
+          "claim": "Ramp Router, a custom-built router for LLMs, helped Ramp cut its AI bill by 30%.",
+          "source": "d2b83b7e029f0274"
+        },
+        {
+          "claim": "Ramp's decision to build its own AI infrastructure allowed it to avoid vendor lock-in and control its observability stack.",
+          "source": "d2b83b7e029f0274"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Pragmatic Engineer",
+          "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_40e59f1e58b81732",
+      "title": {
+        "es": "AWS apuesta por la lógica formal para mantener a raya a los agentes de IA",
+        "en": "AWS bets on formal logic to keep AI agents in line"
+      },
+      "body": {
+        "es": "AWS ha desarrollado una nueva herramienta que permite a los desarrolladores escribir reglas matemáticamente garantizadas para agentes de IA. Este enfoque busca añadir una capa de seguridad y predictibilidad a los sistemas agénticos, asegurando que los agentes operen dentro de límites estrictamente definidos. La herramienta se presenta como una respuesta a la necesidad de control en despliegues empresariales de IA.",
+        "en": "AWS has developed a new tool that allows developers to write mathematically guaranteed rules for AI agents. This approach aims to add a layer of security and predictability to agentic systems, ensuring agents operate within strictly defined limits. The tool is presented as a response to the need for control in enterprise AI deployments."
+      },
+      "newsId": "evt_40e59f1e58b81732",
+      "storyKey": "evt_40e59f1e58b81732",
+      "topic": "ai_software",
+      "source": "IEEE Spectrum AI",
+      "link": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+      "image": "https://spectrum.ieee.org/media-library/abstract-flowchart-with-pixelated-neon-shapes.jpg?coordinates=0%2C312%2C0%2C313&height=600&id=68805846&width=1200",
+      "score": 8.4,
+      "publishedAt": "2026-12-01T16:30:02.000Z",
+      "evidence": [
+        {
+          "claim": "AWS has developed a new tool that allows developers to write mathematically guaranteed rules for AI agents.",
+          "source": "eede3e474f93c187"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IEEE Spectrum AI",
+          "link": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_3036b9cf7b3a0289",
+      "title": {
+        "es": "La IA ayuda a abordar la hipótesis de Riemann: ¿y ahora qué?",
+        "en": "AI helps crack the Riemann hypothesis: what now?"
+      },
+      "body": {
+        "es": "El matemático Timothy Gowers reflexionó sobre el uso del chatbot Claude por parte de Levent Alpöge, de Anthropic, para ayudar a abordar la hipótesis de Riemann. Gowers señaló que, dado que la hipótesis era considerada el problema número 1, esa línea de progreso podría haber alcanzado su fin. También advirtió que la velocidad de progreso en tareas con evaluación automatizada, como las matemáticas, no se traslada a tareas que requieren experimentos del mundo real.",
+        "en": "Mathematician Timothy Gowers reflected on the use of the Claude chatbot by Levent Alpöge, of Anthropic, to help tackle the Riemann hypothesis. Gowers noted that, given the hypothesis was regarded as the No. 1 problem, that line of progression may have reached its end. He also warned that the speed of progress in tasks with automated evaluation, such as mathematics, does not transfer to tasks requiring real-world experiments."
+      },
+      "newsId": "evt_3036b9cf7b3a0289",
+      "storyKey": "evt_3036b9cf7b3a0289",
+      "topic": "ai_general",
+      "source": "MIT Tech Review AI",
+      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
+      "score": 8.35,
+      "publishedAt": "2026-11-30T18:19:07.000Z",
+      "evidence": [
+        {
+          "claim": "Timothy Gowers, a mathematician at the University of Cambridge, reflected on the news that Levent Alpöge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis.",
+          "source": "f417b2048a10834a"
+        },
+        {
+          "claim": "The Riemann hypothesis was regarded as the No. 1 problem, and Anthropic and OpenAI have been chasing down harder and harder math problems in an apparent attempt to win kudos for their respective models.",
+          "source": "f417b2048a10834a"
+        },
+        {
+          "claim": "Vas Narasimhan, CEO of the pharma giant Novartis, has also poured cold water on the hype, stating that AI won’t cure cancer in the next 10 years.",
+          "source": "f417b2048a10834a"
+        },
+        {
+          "claim": "The speed of progress we’ve seen in games, mathematics, coding, and robot simulation, where evaluation is entirely automated, DOES NOT carry over to tasks in which evaluation involves real-world experiments.",
+          "source": "f417b2048a10834a"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MIT Tech Review AI",
+          "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_795ef7e849fc3762",
+      "title": {
+        "es": "Nvidia revela servidores de IA para satélites de SpaceX",
+        "en": "Nvidia reveals AI servers for SpaceX satellites"
+      },
+      "body": {
+        "es": "Nvidia ha diseñado el sistema Kyber Galaxy AI, un servidor más pequeño con sistemas de refrigeración rediseñados para funcionar en los satélites de datos de SpaceX. Este sistema será parte de la iniciativa Starmind de SpaceX, que planea lanzar una constelación de hasta un millón de satélites de centros de datos de IA. El diseño está optimizado para centros de datos satelitales sin cables y tolerantes a la radiación.",
+        "en": "Nvidia has designed the Kyber Galaxy AI system, a smaller server with redesigned cooling systems to work in SpaceX's data center satellites. This system will be part of SpaceX's Starmind initiative, which plans to launch a constellation of up to 1 million AI data center satellites. The design is optimized for cableless, radiation-tolerant satellite data centers."
+      },
+      "newsId": "evt_795ef7e849fc3762",
+      "storyKey": "evt_795ef7e849fc3762",
+      "topic": "tech",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?crop=0%2C10.732984293194%2C100%2C78.534031413613&quality=90&strip=all&w=1200",
+      "score": 7.65,
+      "publishedAt": "2026-12-01T14:55:32.000Z",
+      "evidence": [
+        {
+          "claim": "Nvidia has designed AI servers for SpaceX satellites.",
+          "source": "dcdbf41cbf5f2494"
+        },
+        {
+          "claim": "The Kyber Galaxy AI setup is smaller and uses redesigned cooling systems.",
+          "source": "dcdbf41cbf5f2494"
+        },
+        {
+          "claim": "The Kyber Galaxy AI system will be part of SpaceX’s Starmind initiative.",
+          "source": "dcdbf41cbf5f2494"
+        },
+        {
+          "claim": "The Kyber Galaxy system is designed for cableless, radiation-tolerant satellite data centers.",
+          "source": "dcdbf41cbf5f2494"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_44071432b56af37c",
+      "title": {
+        "es": "Siri AI mejora su cobertura de noticias con grandes medios",
+        "en": "Siri AI improves news coverage with major media partners"
+      },
+      "body": {
+        "es": "Apple ha anunciado asociaciones con una larga lista de editores, incluyendo Associated Press, BBC, CNN y The Guardian, cuya cobertura de noticias estará disponible en Siri AI. Este movimiento busca mejorar la calidad y la variedad de la información que los usuarios pueden obtener a través de la asistente de voz. Las asociaciones forman parte de la estrategia de Apple para integrar contenido de medios de alta calidad en su ecosistema de IA.",
+        "en": "Apple has announced partnerships with a long list of publishers, including Associated Press, BBC, CNN, and The Guardian, whose news coverage will be available in Siri AI. This move aims to improve the quality and variety of information users can obtain through the voice assistant. The partnerships are part of Apple's strategy to integrate high-quality media content into its AI ecosystem."
+      },
+      "newsId": "evt_44071432b56af37c",
+      "storyKey": "evt_44071432b56af37c",
+      "topic": "apple",
+      "source": "MacStories",
+      "link": "https://www.macstories.net/news/siri-ai-is-getting-better-at-the-news-thanks-to-big-media-partners",
+      "image": "https://www.macstories.net/wp-content/themes/macstories4/images/ms-opengraph.png",
+      "score": 7.65,
+      "publishedAt": "2026-11-30T14:40:11.000Z",
+      "evidence": [
+        {
+          "claim": "Apple has announced partnerships with a long list of publishers.",
+          "source": "fe38f936f420291c"
+        },
+        {
+          "claim": "The Associated Press is among the media companies partnering with Siri AI.",
+          "source": "fe38f936f420291c"
+        },
+        {
+          "claim": "The news coverage from these publishers will be available in Siri AI.",
+          "source": "fe38f936f420291c"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MacStories",
+          "link": "https://www.macstories.net/news/siri-ai-is-getting-better-at-the-news-thanks-to-big-media-partners"
+        }
+      ],
+      "what_changed": []
+    }
+  ],
+  "quick_reads": [
+    {
+      "id": "evt_f7fd8b8d157b93f1",
+      "title": {
+        "es": "Apple publica la beta pública 3 de iOS 27.3",
+        "en": "Apple releases iOS 27.3 public beta 3"
+      },
+      "text": {
+        "es": "La actualización incluye más cambios en Siri AI y nueva información de privacidad para el desbloqueo facial de iPhone Duo. También habilita Siri AI en HomePod mini 2 cuando ambos dispositivos ejecutan la beta 3.",
+        "en": "The update includes more Siri AI changes and new privacy information for iPhone Duo face unlock. It also enables Siri AI on HomePod mini 2 when both devices are running beta 3."
+      },
+      "newsId": "evt_f7fd8b8d157b93f1",
+      "storyKey": "evt_f7fd8b8d157b93f1",
+      "topic": "apple",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/01/apple-releases-ios-27-3-public-beta-3-heres-whats-new",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iOS-27.3-public.jpg?quality=82&strip=all&w=1600",
+      "score": 7.65,
+      "publishedAt": "2026-12-01T18:05:03.000Z",
+      "evidence": [
+        {
+          "claim": "Apple has released iOS 27.3 public beta 3 for iPhone.",
+          "source": "ae0efe8c521f1b3c"
+        },
+        {
+          "claim": "The latest update includes more Siri AI changes.",
+          "source": "ae0efe8c521f1b3c"
+        },
+        {
+          "claim": "It also enables Siri AI on HomePod mini 2 when both devices are running beta 3.",
+          "source": "ae0efe8c521f1b3c"
+        }
+      ],
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "link": "https://9to5mac.com/2026/12/01/apple-releases-ios-27-3-public-beta-3-heres-whats-new"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_e9a92b9636d6ce70",
+      "title": {
+        "es": "GitHub Copilot usa revisores de IA independientes para mejorar la revisión de código",
+        "en": "GitHub Copilot uses independent AI reviewers to improve code review"
+      },
+      "text": {
+        "es": "GitHub ha detallado cómo Copilot combina revisores de IA independientes para encontrar más errores con menos ruido, mejorando la precisión de la revisión de código automatizada.",
+        "en": "GitHub detailed how Copilot combines independent AI reviewers to find more bugs with less noise, improving the accuracy of automated code review."
+      },
+      "newsId": "evt_e9a92b9636d6ce70",
+      "storyKey": "evt_e9a92b9636d6ce70",
+      "topic": "ai_software",
+      "source": "GitHub Blog",
+      "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "image": "https://blog.github.com/wp-content/uploads/2026/11/mixing-benefit-critical-budget.png?resize=1024%2C559",
+      "score": 7.65,
+      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "evidence": [
+        {
+          "claim": "GitHub Copilot code review uses independent AI reviewers to find more bugs with less noise.",
+          "source": "adb21c0f8e3650ab"
+        }
+      ],
+      "sources": [
+        {
+          "name": "GitHub Blog",
+          "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_9adf98b6cba94a9e",
+      "title": {
+        "es": "La IA impulsa la modernización de redes empresariales",
+        "en": "AI drives enterprise network modernization"
+      },
+      "text": {
+        "es": "Los agentes de IA generan un 450% más de tráfico de red que los trabajadores humanos en tareas similares. La inferencia de IA está impulsando la infraestructura hacia las instalaciones locales debido a la sensibilidad a la latencia, y la soberanía de datos creará desafíos para las empresas globales.",
+        "en": "AI agents generate 450% more network traffic than human workers in similar tasks. AI inference is pushing infrastructure on-premises due to latency sensitivity, and data sovereignty will create challenges for global enterprises."
+      },
+      "newsId": "evt_9adf98b6cba94a9e",
+      "storyKey": "evt_9adf98b6cba94a9e",
+      "topic": "tech",
+      "source": "MIT Tech Review AI",
+      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/TataSocialCard-1200v3.png?resize=1200,600",
+      "score": 8.35,
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "AI agents generate an estimated 450% more network traffic than the same tasks done by human workers.",
+          "source": "fe006c6c6fd3b08c"
+        },
+        {
+          "claim": "AI inference is pushing infrastructure back on premises.",
+          "source": "fe006c6c6fd3b08c"
+        },
+        {
+          "claim": "Network modernization is an ongoing project that requires a holistic approach.",
+          "source": "fe006c6c6fd3b08c"
+        },
+        {
+          "claim": "Data sovereignty and sovereign AI will create infrastructure challenges for global enterprises.",
+          "source": "fe006c6c6fd3b08c"
+        },
+        {
+          "claim": "AI may force companies to shift from a cloud-first approach to routing workloads.",
+          "source": "fe006c6c6fd3b08c"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MIT Tech Review AI",
+          "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_e3fabd6dc093cbf1",
+      "title": {
+        "es": "La criptografía post-cuántica sigue siendo segura por ahora",
+        "en": "Post-quantum cryptography remains safe for now"
+      },
+      "text": {
+        "es": "Un nuevo paper descubre estrategias para abordar los problemas matemáticos de retículos que sustentan ML-DSA y ML-KEM. Sin embargo, el hardware necesario para romper estos algoritmos no existe aún, requiriendo billones de qubits lógicos frente a los miles actuales.",
+        "en": "A new paper uncovers strategies to tackle the lattice-based math problems underpinning ML-DSA and ML-KEM. However, the hardware needed to break these algorithms does not yet exist, requiring billions of logical qubits compared to the thousands currently available."
+      },
+      "newsId": "evt_e3fabd6dc093cbf1",
+      "storyKey": "evt_e3fabd6dc093cbf1",
+      "topic": "tech",
+      "source": "Cloudflare Blog",
+      "link": "https://blog.cloudflare.com/pq-is-still-safe",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJ2BNEMDMP808PM28XP20T.01M8QJ2BY9QBVTW97FQN9CP9NG.webp",
+      "score": 7.65,
+      "publishedAt": "2026-12-01T01:04:14.000Z",
+      "evidence": [
+        {
+          "claim": "The main paper uncovers new strategies that may help tackle the lattice-based math problems that underpin widely used post-quantum cryptography algorithms, ML-DSA and ML-KEM.",
+          "source": "ec0c2f2c8417f9e2"
+        },
+        {
+          "claim": "An efficient solver for Module-LWE or Module-SIS would undermine ML-DSA’s security, while ML-KEM only relies on Module-LWE.",
+          "source": "ec0c2f2c8417f9e2"
+        },
+        {
+          "claim": "The hardware does not exist for the quantum algorithms to break ML-DSA or ML-KEM.",
+          "source": "ec0c2f2c8417f9e2"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cloudflare Blog",
+          "link": "https://blog.cloudflare.com/pq-is-still-safe"
+        }
+      ],
+      "what_changed": []
+    }
+  ],
+  "trending_repos": [
+    {
+      "id": "morluto/rea",
+      "repoKey": "morluto/rea",
+      "name": "rea",
+      "full_name": "morluto/rea",
+      "link": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "language": "TypeScript",
+      "stars": 486040,
+      "stars_today": null,
+      "stars_per_day_estimate": 1374.667212601366,
+      "trend_basis": "normalized_48.0h",
+      "trend_score": 13.425907975376298,
+      "default_branch": "main",
+      "created_at": "2026-04-14T00:51:32Z",
+      "pushed_at": "2026-12-01T23:02:59Z",
+      "why_it_matters": {
+        "es": "Permite a los desarrolladores usar agentes para ingeniería inversa de aplicaciones y binarios nativos, facilitando la comprensión de cómo funcionan las funciones a nivel de binario.",
+        "en": "Allows developers to use agents to reverse engineer applications and native binaries, facilitating understanding of how features work at the binary level."
+      }
+    },
+    {
+      "id": "erkamyaman/rust-anything",
+      "repoKey": "erkamyaman/rust-anything",
+      "name": "rust-anything",
+      "full_name": "erkamyaman/rust-anything",
+      "link": "https://github.com/erkamyaman/rust-anything",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+      "language": "Rust",
+      "stars": 12637,
+      "stars_today": null,
+      "stars_per_day_estimate": 546.1691251811316,
+      "trend_basis": "normalized_48.0h",
+      "trend_score": 12.095684733708186,
+      "default_branch": "main",
+      "created_at": "2026-11-16T12:10:36Z",
+      "pushed_at": "2026-12-01T23:01:54Z",
+      "why_it_matters": {
+        "es": "Facilita la migración de aplicaciones a Rust verificando el comportamiento contra el original en cada paso, soportando múltiples lenguajes de origen como TypeScript y Python.",
+        "en": "Facilitates migrating applications to Rust by verifying behavior against the original at every step, supporting multiple source languages like TypeScript and Python."
+      }
+    },
+    {
+      "id": "n8n-io/nod",
+      "repoKey": "n8n-io/nod",
+      "name": "nod",
+      "full_name": "n8n-io/nod",
+      "link": "https://github.com/n8n-io/nod",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "stars": 5973,
+      "stars_today": 337,
+      "stars_per_day_estimate": 336.4737923747029,
+      "trend_basis": "observed_about_24h",
+      "trend_score": 11.395376154481523,
+      "default_branch": "main",
+      "created_at": "2026-09-25T13:46:42Z",
+      "pushed_at": "2026-12-01T22:39:36Z",
+      "why_it_matters": {
+        "es": "Un agente personal de código abierto que ejecuta tareas en sitios web reales, como perseguir facturas o cancelar suscripciones, ejecutándose localmente con el modelo de IA que elija el usuario.",
+        "en": "An open-source personal agent that performs tasks on real websites, such as chasing invoices or canceling subscriptions, running locally with the user's chosen AI model."
+      }
+    },
+    {
+      "id": "a2ui-project/a2ui",
+      "repoKey": "a2ui-project/a2ui",
+      "name": "a2ui",
+      "full_name": "a2ui-project/a2ui",
+      "link": "https://github.com/a2ui-project/a2ui",
+      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "language": "TypeScript",
+      "stars": 19162,
+      "stars_today": 62,
+      "stars_per_day_estimate": 61.90319028852101,
+      "trend_basis": "observed_about_24h",
+      "trend_score": 8.974949297529623,
+      "default_branch": "main",
+      "created_at": "2025-09-24T23:14:02Z",
+      "pushed_at": "2026-12-01T23:02:14Z",
+      "why_it_matters": {
+        "es": "Un marco de UI generativa de código abierto que permite a los agentes transmitir datos de diseño y que las aplicaciones los rendericen con componentes nativos en React, SwiftUI y otros frameworks.",
+        "en": "An open-source generative UI framework that allows agents to stream layout data and apps to render it with native components in React, SwiftUI, and other frameworks."
+      }
+    }
+  ],
+  "developer_signals": [
+    {
+      "id": "2127886875285463080",
+      "newsId": "2127886875285463080",
+      "author": "swyx",
+      "source": "X · @swyx",
+      "link": "https://x.com/swyx/status/2127886875285463080",
+      "publishedAt": "2026-12-01T22:05:39.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "reasons why your app is slow\n\nAcross full-stack AI/media apps (especially edge/serverless ones like this), performance issues almost always fall into **8 recurring patterns**:\n\n### 1. Over-eager code splitting (\"click-time waterfalls\")\n- **Symptom:** Tiny dialogs or tabs (`4–10 KB`) wrapped in `React.lazy` with no preloading show a spinner on click. Worse, if the chunk imports CSS, the bundler gates JS evaluation on CSS load — turning a click into a multi-step network waterfall.\n- **Rule of thumb:** Only lazy-load genuinely heavy routes/libraries (editors, charts, PDF/canvas engines), and preload them on hover/focus. Bundle small interactive dialogs statically.\n\n### 2. Auth & DB middleware taxing every byte\n- **Symptom:** Putting Worker auth (`run_worker_first`), crypto JWT verification, and a DB lookup in front of every JS chunk, image, and MP4 `206 Range` scrub chunk multiplies latency 50× on media-heavy screens.\n- **Rule of thumb:** Cache verified JWT claims briefly in-isolate (clamped to `exp`), cache immutable `id → storageKey` lookups in an in-isolate LRU, and push static hashed assets to immutable browser caching.\n\n### 3. Treating immutable media as mutable\n- **Symptom:** Defaulting to `private, no-cache` out of security caution forces `304` revalidations on every reload, scroll, and video seek.\n- **Rule of thumb:** Separate *privacy* (`private`, `Vary: Cookie` — never shared-CDN cached) from *freshness* (`max-age=..., immutable` on completed outputs and `?v=<rev>` versioned URLs).\n\n### 4. Startup fan-out & accidental reactive polling loops\n- **Symptom:** Mounting a page fires 6–10 independent `useEffect` calls; active-item polling re-fetches entire list endpoints instead of just the active ID; derived hooks (like a badge count keyed on `items.length`) accidentally re-fire on every background page load.\n- **Rule of thumb:** Collapse initial boot into one batched `/api/bootstrap` call, poll only active IDs at higher frequency, and keep pagination state decoupled from live-delta watchers.\n\n### 5. Background traffic starving foreground interactions\n- **Symptom:** Eager full-history pagination, unbounded `for` loops of `fetch()`, or `<video preload=\"metadata\">` inside thumbnail strips saturate the same origin's connection pool and main thread right when the user clicks something.\n- **Rule of thumb:** Pause or throttle background sync while active jobs or modals are open, cap concurrency (e.g. 3–4) + batch state updates, never mount `<video>` for thumbnails, and use `content-visibility: auto` + `decoding=\"async\"` on long grids.\n\n### 6. Serial I/O & cold starts inside AI/inference pipelines\n- **Symptom:** Uploading inputs in a sequential `for` loop, awaiting DB writes on every stream progress tick, paying durable Workflow checkpoint overhead for no-op steps, and waiting until *Submit* to boot a cold browser/sandbox/model container.\n- **Rule of thumb:** Parallelize independent prep reads/uploads, batch DB writes, throttle non-critical progress writes, fold idempotent steps, and **pre-warm heavy infrastructure on user intent** (e.g. focusing the composer).\n\n### 7. Re-paying multimodal/extraction costs on the hot path\n- **Symptom:** Reading megabytes from object storage, base64-encoding, and sending full images to a vision model on every generation instead of once.\n- **Rule of thumb:** Extract structured text descriptors asynchronously on upload/import (`waitUntil`), so generation-time inference runs on a fast text-only path.\n\n### 8. Missing perceived-performance scaffolding\n- **Symptom:** Even a 300ms API feels slow if every reload shows a blank spinner, every toggle freezes until the server responds, images pop in with layout shift, and long AI jobs hide intermediate output until 100%.\n- **Rule of thumb:**\n  - **Stale-while-revalidate caches** (`localStorage` for boot, module memory for dialogs) → 0 ms repeat opens.\n  - **Optimistic UI** with rollback on toggles, deletes, and submits.\n  - **Progressive output** (surface 50% pr",
+      "linkedUrls": [],
+      "public_metrics": {
+        "bookmark_count": 12,
+        "impression_count": 2475,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "swyx detalla 8 patrones recurrentes de rendimiento en aplicaciones full-stack de IA, incluyendo el over-splitting de código, el middleware de autenticación costoso y la serialización de I/O en pipelines de inferencia, ofreciendo reglas prácticas para cada uno.",
+        "en": "swyx details 8 recurring performance patterns in full-stack AI apps, including over-eager code splitting, costly auth middleware, and serial I/O in inference pipelines, providing practical rules for each."
+      }
+    },
+    {
+      "id": "2127830757557338305",
+      "newsId": "2127830757557338305",
+      "author": "petergyang",
+      "source": "X · @petergyang",
+      "link": "https://x.com/petergyang/status/2127830757557338305",
+      "publishedAt": "2026-12-01T18:22:40.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "Some takeaways if you want to build @ClaudeAI desktop apps:\n\n1. They're built from Claude Artifacts. Just tap Share → Install as app to install them on your machine.\n\n2. Because of #1, you need to be online and signed in to Claude to use your desktop apps.\n\n3. For security reasons, these apps are locked down by default and don't have file or web access. You can grant access for your own apps, but not other apps.\n\n4. Since Claude is built into these apps, you can (and should!) think through how you can personalize them with Claude. For example, in my recipe box app, users can simply ask Claude to generate a recipe and add it to their list.\n\n📌 Watch my breakdown of Claude desktop apps here and I've included links to all 6 apps I built in the video description: https://t.co/7lOuOzH5Uj",
+      "linkedUrls": [
+        "https://youtu.be/QZCmYQAquXY"
+      ],
+      "public_metrics": {
+        "bookmark_count": 41,
+        "impression_count": 6331,
+        "like_count": 36,
+        "quote_count": 2,
+        "reply_count": 9,
+        "retweet_count": 1
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "petergyang comparte consejos para construir apps de escritorio con Claude Artifacts, destacando que requieren conexión a internet, están bloqueadas por defecto por seguridad y permiten personalización mediante Claude.",
+        "en": "petergyang shares tips for building desktop apps with Claude Artifacts, noting they require an internet connection, are locked down by default for security, and allow personalization through Claude."
+      }
+    },
+    {
+      "id": "2127892684211880258",
+      "newsId": "2127892684211880258",
+      "author": "GergelyOrosz",
+      "source": "X · @GergelyOrosz",
+      "link": "https://x.com/GergelyOrosz/status/2127892684211880258",
+      "publishedAt": "2026-12-01T22:28:44.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "A dev at an agency asking for advice on how to level up in their career:\n\n\"To be honest I'm alone, I'm in the bench right now, waiting for the worst but hoping I can be assigned to a project.\"\n\nThis stuff kills me. This dev is fidgeting and *hoping* to be assigned a project to do some work. Not building anything useful, not doing stuff on the side, not building with AI and these new tools.\n\nI recommended they take charge of learning how to use these new technologies ASAP - at work, outside work, wherever - because if he does not, he won't have a job soon. Their employer won't train him (he's on the bench!!) and they won't be in-demand unless demonstrating that they have become an expert in *the thing* everyone is looking for experts in: buildig AI infra / LLM-powered products.\n\nThis article is now 1.5 years old, but stil... if you're not doing any AI engineering, you're signing out from being in-demand from a good chunk of the industry: https://t.co/7yQfhazrJE",
+      "linkedUrls": [
+        "https://newsletter.pragmaticengineer.com/p/ai-engineering-in-the-real-world"
+      ],
+      "public_metrics": {
+        "bookmark_count": 393,
+        "impression_count": 27675,
+        "like_count": 392,
+        "quote_count": 4,
+        "reply_count": 36,
+        "retweet_count": 30
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "GergelyOrosz recomienda a los desarrolladores en paro que aprendan rápidamente a construir infraestructura de IA y productos con LLM, señalando que es la habilidad más demandada actualmente en la industria.",
+        "en": "GergelyOrosz recommends developers on the bench quickly learn to build AI infrastructure and LLM-powered products, noting it is the most in-demand skill in the industry right now."
+      }
+    },
+    {
+      "id": "2127953419788865985",
+      "newsId": "2127953419788865985",
+      "author": "rauchg",
+      "source": "X · @rauchg",
+      "link": "https://x.com/rauchg/status/2127953419788865985",
+      "publishedAt": "2026-12-02T02:30:05.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "PSA: You should run this in your code bases. You will most likely be shocked about what it reveals, and you will immediately make security the top priority for your company https://t.co/z1RoSVqoNk",
+      "linkedUrls": [
+        "https://twitter.com/vercel_dev/status/2127881504772817312"
+      ],
+      "public_metrics": {
+        "bookmark_count": 265,
+        "impression_count": 22928,
+        "like_count": 249,
+        "quote_count": 3,
+        "reply_count": 30,
+        "retweet_count": 11
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "rauchg recomienda ejecutar Vercel Security Review en las bases de código para descubrir vulnerabilidades, advirtiendo que los resultados suelen ser sorprendentes y deberían hacer de la seguridad una prioridad.",
+        "en": "rauchg recommends running Vercel Security Review on codebases to uncover vulnerabilities, warning that results are often shocking and should make security a top priority."
+      }
+    },
+    {
+      "id": "2127969054787084687",
+      "newsId": "2127969054787084687",
+      "author": "HamelHusain",
+      "source": "X · @HamelHusain",
+      "link": "https://x.com/HamelHusain/status/2127969054787084687",
+      "publishedAt": "2026-12-02T03:32:13.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "If you are building benchmarks or datasets, I highly recommend collaborating with @xeophon.  He's audited 100's of benchmarks and has looked at thousands of agent trajectories, more than anyone I know.\n\nHe has a special nose for issues b/c he's done so many reps.\n\nHe's also a super friendly and approachable.  People are sleeping on this guy IMO, especially since datasets are increasingly valuable.\n\nHere's the interview we did with him.  BTW I'm referring to him as Benchlord going forward \n\nhttps://t.co/FpYFaJvbJC",
+      "linkedUrls": [
+        "https://youtu.be/U_lvjXwg19g?si=GZTEKxk8Gb2F7W7i"
+      ],
+      "public_metrics": {
+        "bookmark_count": 42,
+        "impression_count": 3876,
+        "like_count": 52,
+        "quote_count": 2,
+        "reply_count": 8,
+        "retweet_count": 4
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "HamelHusain recomienda colaborar con xeophon para construir benchmarks o datasets, destacando su experiencia auditando cientos de benchmarks y miles de trayectorias de agentes.",
+        "en": "HamelHusain recommends collaborating with xeophon for building benchmarks or datasets, highlighting his experience auditing hundreds of benchmarks and thousands of agent trajectories."
+      }
+    },
+    {
+      "id": "2127885460110524899",
+      "newsId": "2127885460110524899",
+      "author": "zachlloydtweets",
+      "source": "X · @zachlloydtweets",
+      "link": "https://x.com/zachlloydtweets/status/2127885460110524899",
+      "publishedAt": "2026-12-01T22:00:02.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "The term “software factory” conjures a mechanized, non-creative process of putting work through an assembly line.\n\nWorking on an assembly line isn’t what I signed up for as a developer, and if that’s the vision of factories that we are presenting to development teams, naturally they are not going to get excited.\n\nI propose a different vision: the job of an engineer going forward is not working on the line – it’s designing the factory. You aren’t suiting up in a blue jumpsuit every day to push slop out the door; you’re trying to engineer a state-of-the-art Tesla factory, but for useful software.\n\nAnd this factory does not just produce one kind of thing. It’s a factory that produces bespoke, useful software for your customers.",
+      "linkedUrls": [],
+      "public_metrics": {
+        "bookmark_count": 15,
+        "impression_count": 2253,
+        "like_count": 16,
+        "quote_count": 1,
+        "reply_count": 6,
+        "retweet_count": 0
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "zachlloydtweets propone una nueva visión de la 'fábrica de software': el trabajo del ingeniero no es trabajar en la línea de ensamblaje, sino diseñar la fábrica que produce software útil y a medida.",
+        "en": "zachlloydtweets proposes a new vision of the 'software factory': the engineer's job is not working on the assembly line, but designing the factory that produces useful, bespoke software."
+      }
+    }
+  ],
+  "editorial_stats": {
+    "topics": {
+      "apple": 2,
+      "ai_software": 3,
+      "ai_general": 1,
+      "tech": 1
+    }
+  }
+}
