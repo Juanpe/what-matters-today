@@ -1,0 +1,685 @@
+{
+  "schema_version": 22,
+  "edition_id": "wmt-2026-12-04",
+  "date": "2026-12-04",
+  "daily_summary": {
+    "es": "La industria acelera la migración a la criptografía postcuántica, Cognition y Baseten recaudan más de 6.000 millones de dólares y Apple duplica las apps optimizadas para iPhone Duo.",
+    "en": "The industry accelerates its migration to post-quantum cryptography, Cognition and Baseten raise over $6B, and Apple doubles the number of apps optimized for iPhone Duo."
+  },
+  "topic_summaries": {
+    "apple": {
+      "es": "Apple anuncia que el número de apps optimizadas para iPhone Duo ha alcanzado las 400.000, duplicando la cifra de noviembre. Además, se publican recursos para crear atajos de iPadOS 27 y una extensión de Raycast para Reminders.",
+      "en": "Apple announces that the number of apps optimized for iPhone Duo has reached 400,000, doubling the November figure. Additionally, resources for creating iPadOS 27 shortcuts and a Raycast extension for Reminders were published."
+    },
+    "ai_software": {
+      "es": "Cognition y Baseten recaudan más de 6.000 millones de dólares para impulsar agentes de IA. Se presenta FastFrames, un modelo de generación de vídeo con latencia interactiva, y se reportan nuevas ofertas de trabajo para entrenar modelos a 150-250 $/hora.",
+      "en": "Cognition and Baseten raise over $6 billion to boost AI agents. FastFrames, a video generation model with interactive latency, is introduced, and new job offers to train models at $150-250/hour are reported."
+    },
+    "ai_general": {
+      "es": "Andrej Karpathy reflexiona sobre las lecciones de seguridad de la aviación para la IA. Gartner predice que la IA resolverá el 80% de los problemas de atención al cliente en 2029, y se debate el impacto de los agentes en la creación de contenido.",
+      "en": "Andrej Karpathy reflects on aviation safety lessons for AI. Gartner predicts AI will resolve 80% of customer service issues by 2029, and the impact of agents on content creation is discussed."
+    },
+    "tech": {
+      "es": "Cloudflare adelanta su objetivo de ser totalmente postcuántico al año 2027. Un grupo de grandes tecnológicas apoya la guía del gobierno de EE. UU. para migrar a los estándares PQC de NIST, y se publican guías para entender las advertencias de la NSA.",
+      "en": "Cloudflare moves up its goal of being fully post-quantum to 2027. A group of major tech companies supports the U.S. government's guidance to migrate to NIST PQC standards, and guides to understand NSA warnings are published."
+    }
+  },
+  "summary": {
+    "apple": {
+      "es": "Apple anuncia que el número de apps optimizadas para iPhone Duo ha alcanzado las 400.000, duplicando la cifra de noviembre. Además, se publican recursos para crear atajos de iPadOS 27 y una extensión de Raycast para Reminders.",
+      "en": "Apple announces that the number of apps optimized for iPhone Duo has reached 400,000, doubling the November figure. Additionally, resources for creating iPadOS 27 shortcuts and a Raycast extension for Reminders were published."
+    },
+    "ai_software": {
+      "es": "Cognition y Baseten recaudan más de 6.000 millones de dólares para impulsar agentes de IA. Se presenta FastFrames, un modelo de generación de vídeo con latencia interactiva, y se reportan nuevas ofertas de trabajo para entrenar modelos a 150-250 $/hora.",
+      "en": "Cognition and Baseten raise over $6 billion to boost AI agents. FastFrames, a video generation model with interactive latency, is introduced, and new job offers to train models at $150-250/hour are reported."
+    },
+    "ai_general": {
+      "es": "Andrej Karpathy reflexiona sobre las lecciones de seguridad de la aviación para la IA. Gartner predice que la IA resolverá el 80% de los problemas de atención al cliente en 2029, y se debate el impacto de los agentes en la creación de contenido.",
+      "en": "Andrej Karpathy reflects on aviation safety lessons for AI. Gartner predicts AI will resolve 80% of customer service issues by 2029, and the impact of agents on content creation is discussed."
+    },
+    "tech": {
+      "es": "Cloudflare adelanta su objetivo de ser totalmente postcuántico al año 2027. Un grupo de grandes tecnológicas apoya la guía del gobierno de EE. UU. para migrar a los estándares PQC de NIST, y se publican guías para entender las advertencias de la NSA.",
+      "en": "Cloudflare moves up its goal of being fully post-quantum to 2027. A group of major tech companies supports the U.S. government's guidance to migrate to NIST PQC standards, and guides to understand NSA warnings are published."
+    }
+  },
+  "top_stories": [
+    {
+      "id": "evt_77947b7bad7186f7",
+      "title": {
+        "es": "Cloudflare adelanta su objetivo de ser totalmente postcuántico al año 2027",
+        "en": "Cloudflare moves up its goal of being fully post-quantum to 2027"
+      },
+      "body": {
+        "es": "Cloudflare ha acelerado su plan de migración a la criptografía postcuántica, adelantando el objetivo de completar la transición de 2029 a 2027. La empresa atribuye este cambio a recientes avances en investigación con IA y a las directrices del gobierno de EE. UU. Actualmente, el 73% de las conexiones generadas por navegadores a Cloudflare ya utilizan cifrado postcuántico, y la compañía planea emitir certificados MTC postcuánticos a principios de 2027.",
+        "en": "Cloudflare has accelerated its post-quantum cryptography migration plan, moving the completion goal from 2029 to 2027. The company attributes this shift to recent AI research advancements and U.S. government guidance. Currently, 73% of browser-generated connections to Cloudflare use post-quantum encryption, and the company plans to issue post-quantum MTC certificates in early 2027."
+      },
+      "newsId": "evt_77947b7bad7186f7",
+      "storyKey": "evt_77947b7bad7186f7",
+      "topic": "tech",
+      "source": "Cloudflare Blog",
+      "link": "https://blog.cloudflare.com/project-quantum-leap",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
+      "score": 7.65,
+      "publishedAt": "2026-12-03T12:13:29.000Z",
+      "evidence": [
+        {
+          "claim": "Cloudflare plans to be fully post-quantum by 2027.",
+          "source": "f790052bdebc5b79"
+        },
+        {
+          "claim": "73% of browser-generated connections to Cloudflare are post-quantum encrypted today.",
+          "source": "f790052bdebc5b79"
+        },
+        {
+          "claim": "Cloudflare is accelerating its post-quantum cryptography efforts due to recent advancements in AI research.",
+          "source": "f790052bdebc5b79"
+        },
+        {
+          "claim": "Cloudflare will issue post-quantum MTC certificates in early 2027.",
+          "source": "f790052bdebc5b79"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cloudflare Blog",
+          "link": "https://blog.cloudflare.com/project-quantum-leap"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_055c03fb026dc589",
+      "title": {
+        "es": "Cognition y Baseten recaudan más de 6.000 millones de dólares",
+        "en": "Cognition and Baseten raise over $6 billion"
+      },
+      "body": {
+        "es": "La empresa detrás del agente de código Devin (Cognition) y su proveedor de inferencia Baseten han recaudado más de 6.000 millones de dólares. Esta ronda masiva refleja el fuerte interés de los inversores en la infraestructura y los agentes de IA que operan de forma autónoma en entornos de desarrollo de software.",
+        "en": "The company behind the coding agent Devin (Cognition) and its inference provider Baseten have raised over $6 billion. This massive round reflects strong investor interest in the infrastructure and AI agents that operate autonomously in software development environments."
+      },
+      "newsId": "evt_055c03fb026dc589",
+      "storyKey": "evt_055c03fb026dc589",
+      "topic": "ai_software",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1981b450-83a5-402c-b39c-b1d957f3aec9/cognition-baseten-funding.png?t=1796360025",
+      "score": 8.35,
+      "publishedAt": "2026-12-04T04:47:10.000Z",
+      "evidence": [
+        {
+          "claim": "More than $6B for the company behind Devin and one of its inference providers.",
+          "source": "f39e55d7cb0f1121"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Latent Space",
+          "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_1b9f5a71b5b5db7f",
+      "title": {
+        "es": "El número de apps optimizadas para iPhone Duo se duplica en dos semanas",
+        "en": "Number of iPhone Duo optimized apps doubles in two weeks"
+      },
+      "body": {
+        "es": "Apple ha anunciado que el número de aplicaciones optimizadas para el iPhone Duo ha alcanzado las 400.000, duplicando la cifra de 200.000 registrada el 16 de noviembre. Sin embargo, la adopción sigue siendo desigual, ya que muy pocos juegos populares, incluido el Juego del Año de la App Store, Ball x Pit, aún no están optimizados para el dispositivo plegable.",
+        "en": "Apple has announced that the number of apps optimized for the iPhone Duo has reached 400,000, doubling the figure of 200,000 recorded on November 16. However, adoption remains uneven, as very few popular games, including the App Store's Game of the Year, Ball x Pit, are not yet optimized for the foldable device."
+      },
+      "newsId": "evt_1b9f5a71b5b5db7f",
+      "storyKey": "evt_1b9f5a71b5b5db7f",
+      "topic": "apple",
+      "source": "AppleInsider",
+      "link": "https://appleinsider.com/articles/26/12/04/number-of-iphone-duo-optimized-apps-doubles-again-in-two-weeks",
+      "image": "https://media.appleinsider.com/gallery/70132-147807-IMG_5577-xl.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-12-04T03:34:40.000Z",
+      "evidence": [
+        {
+          "claim": "The number of iPhone Duo optimized apps has reached 400,000 on Thursday, doubling from 200,000 on November 16.",
+          "source": "474c6a10325cc14c"
+        },
+        {
+          "claim": "Apple SVP of Marketing Greg Joswiak shared that Apple has hit 400,000 iPhone Duo optimized apps as of Thursday.",
+          "source": "474c6a10325cc14c"
+        },
+        {
+          "claim": "The total number of apps doubled since November 16, which was a little more than two weeks ago.",
+          "source": "474c6a10325cc14c"
+        },
+        {
+          "claim": "The problem is especially pronounced for games, as very few popular titles have been optimized.",
+          "source": "474c6a10325cc14c"
+        },
+        {
+          "claim": "Notably, the App Store iPhone Game of the Year, Ball x Pit is not optimized for the foldable.",
+          "source": "474c6a10325cc14c"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AppleInsider",
+          "link": "https://appleinsider.com/articles/26/12/04/number-of-iphone-duo-optimized-apps-doubles-again-in-two-weeks"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_4ef18b4a8e08fc26",
+      "title": {
+        "es": "FastFrames logra generación de vídeo con latencia interactiva",
+        "en": "FastFrames achieves video generation with interactive latency"
+      },
+      "body": {
+        "es": "Un nuevo modelo llamado FastFrames permite la generación de vídeo en tiempo real sin sacrificar la calidad. La variante de 1.3B parámetros funciona a 36 ms por cuadro en una sola GPU B200, mientras que la variante de 14B alcanza 45 ms por cuadro en un nodo de 8 GPU B200. Esto habilita aplicaciones de interacción en tiempo real, como la generación de vídeo condicionada por cámara o física.",
+        "en": "A new model called FastFrames enables real-time video generation without sacrificing quality. The 1.3B parameter variant runs at 36 ms per frame on a single B200 GPU, while the 14B variant reaches 45 ms per frame on an 8-GPU B200 node. This enables real-time interaction applications, such as camera- or physics-conditioned video generation."
+      },
+      "newsId": "evt_4ef18b4a8e08fc26",
+      "storyKey": "evt_4ef18b4a8e08fc26",
+      "topic": "ai_software",
+      "source": "Apple ML Research",
+      "link": "https://machinelearning.apple.com/research/fastframes-video-generation",
+      "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "score": 8.35,
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "FastFrames achieves interactive latency without compromising quality.",
+          "source": "935bac848c4bb59e"
+        },
+        {
+          "claim": "Operations such as VAE decoding and KV cache updates account for over half of end-to-end inference latency.",
+          "source": "935bac848c4bb59e"
+        },
+        {
+          "claim": "The 1.3B variant of FastFrames runs at 36 ms per frame on a single B200 GPU.",
+          "source": "935bac848c4bb59e"
+        },
+        {
+          "claim": "The 14B variant of FastFrames runs at 45 ms per frame on an 8× B200 GPU node.",
+          "source": "935bac848c4bb59e"
+        },
+        {
+          "claim": "FastFrames enables real-time interaction in applications such as camera-conditioned and physics-conditioned video generation.",
+          "source": "935bac848c4bb59e"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Apple ML Research",
+          "link": "https://machinelearning.apple.com/research/fastframes-video-generation"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_86c004588181a3dc",
+      "title": {
+        "es": "Grandes tecnológicas apoyan la migración a la criptografía postcuántica",
+        "en": "Major tech companies support migration to post-quantum cryptography"
+      },
+      "body": {
+        "es": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI y Oracle han emitido una declaración conjunta apoyando la guía del gobierno de EE. UU. para migrar a los estándares de criptografía postcuántica (PQC) de NIST. Las empresas instan a acelerar la transición lo antes posible para proteger la infraestructura digital frente a futuras amenazas.",
+        "en": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have issued a joint statement supporting the U.S. government's guidance to migrate to NIST Post-Quantum Cryptography (PQC) standards. The companies urge accelerating the transition as soon as possible to protect digital infrastructure from future threats."
+      },
+      "newsId": "evt_86c004588181a3dc",
+      "storyKey": "evt_86c004588181a3dc",
+      "topic": "tech",
+      "source": "Daring Fireball",
+      "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "score": 8.35,
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle support the U.S. government's guidance on moving to NIST PQC standards.",
+          "source": "60762b63ef4f01d9"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daring Fireball",
+          "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        }
+      ],
+      "what_changed": []
+    }
+  ],
+  "quick_reads": [
+    {
+      "id": "evt_3ab9d28a8b60737c",
+      "title": {
+        "es": "Nuevas ofertas de trabajo pagan 150-250 $/hora para entrenar modelos de IA",
+        "en": "New job offers pay $150-250/hour to train AI models"
+      },
+      "text": {
+        "es": "Empresas como Mercor, G2i, Turing y micro1 están ofreciendo tarifas de 150 a 250 dólares por hora a desarrolladores con contribuciones destacadas en código abierto para revisar la salida de código de IA. Esta tendencia refleja la alta demanda de expertos humanos para validar y mejorar los modelos de IA.",
+        "en": "Companies like Mercor, G2i, Turing, and micro1 are offering rates of $150 to $250 per hour to developers with prominent open-source contributions to review AI code output. This trend reflects the high demand for human experts to validate and improve AI models."
+      },
+      "newsId": "evt_3ab9d28a8b60737c",
+      "storyKey": "evt_3ab9d28a8b60737c",
+      "topic": "ai_software",
+      "source": "The Pragmatic Engineer",
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+      "image": "https://substackcdn.com/image/fetch/$s_!LTaV!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54ffc450-435d-46ab-b037-491aa96b2864_1084x394.png",
+      "score": 8.65,
+      "publishedAt": "2026-12-03T17:20:57.000Z",
+      "evidence": [
+        {
+          "claim": "Dev jobs are emerging with hourly rates of $150-$250 to train AI models.",
+          "source": "2b69b97971f447c5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Pragmatic Engineer",
+          "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_1ae8e5550f48bbb7",
+      "title": {
+        "es": "Andrej Karpathy: la seguridad de la IA puede aprender de la aviación",
+        "en": "Andrej Karpathy: AI safety can learn from aviation"
+      },
+      "text": {
+        "es": "Andrej Karpathy argumenta que la seguridad de la IA puede extraer lecciones de la industria de la aviación, especialmente en el uso de lenguajes especializados y en la gestión de los riesgos asociados a la automatización. Esta perspectiva destaca la importancia de protocolos estrictos para mitigar errores en sistemas autónomos.",
+        "en": "Andrej Karpathy argues that AI safety can draw lessons from the aviation industry, particularly in the use of specialized languages and the management of risks associated with automation. This perspective highlights the importance of strict protocols to mitigate errors in autonomous systems."
+      },
+      "newsId": "evt_1ae8e5550f48bbb7",
+      "storyKey": "evt_1ae8e5550f48bbb7",
+      "topic": "ai_general",
+      "source": "IEEE Spectrum AI",
+      "link": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
+      "image": "https://spectrum.ieee.org/media-library/image.jpg?coordinates=0%2C485%2C0%2C486&height=600&id=68742040&width=1200",
+      "score": 7.65,
+      "publishedAt": "2026-12-03T16:00:02.000Z",
+      "evidence": [
+        {
+          "claim": "AI safety can learn from aviation regarding specialized languages and risks of automation.",
+          "source": "9a55cab76466bca5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IEEE Spectrum AI",
+          "link": "https://spectrum.ieee.org/ai-safety-aviation-lessons"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_d4640c1e01a128d0",
+      "title": {
+        "es": "Cómo crear un rastreador de exposición UV con Apple Shortcuts en iPadOS 27",
+        "en": "How to build a UV exposure tracker with Apple Shortcuts in iPadOS 27"
+      },
+      "text": {
+        "es": "Un desarrollador ha creado un atajo para iPhone y iPad que estima la exposición a radiación UV durante actividades al aire libre. El atajo utiliza el índice UV medio de la app del Tiempo y la duración de la actividad para calcular la dosis de radiación, permitiendo comparar la exposición entre actividades de mañana y tarde.",
+        "en": "A developer has created a shortcut for iPhone and iPad that estimates UV radiation exposure during outdoor activities. The shortcut uses the average UV index from the Weather app and the activity duration to calculate the radiation dose, allowing comparison of exposure between morning and afternoon activities."
+      },
+      "newsId": "evt_d4640c1e01a128d0",
+      "storyKey": "evt_d4640c1e01a128d0",
+      "topic": "apple",
+      "source": "AppleInsider",
+      "link": "https://appleinsider.com/articles/26/12/04/how-i-built-a-uv-exposure-tracker-with-apple-shortcuts-in-ipados-27",
+      "image": "https://media.appleinsider.com/gallery/70067-147695-CC87C2D0-611C-4C40-A42D-B7259452EC07-xl.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-12-04T03:59:22.000Z",
+      "evidence": [
+        {
+          "claim": "The shortcut estimates how much UV radiation exposure adds up during outdoor activities.",
+          "source": "0deeb1a7136cab31"
+        },
+        {
+          "claim": "The shortcut uses the average UV index and the activity duration to calculate the radiation dose.",
+          "source": "0deeb1a7136cab31"
+        },
+        {
+          "claim": "The shortcut can store multiple UV exposure history records without overwriting earlier entries.",
+          "source": "0deeb1a7136cab31"
+        },
+        {
+          "claim": "The shortcut retrieves the local UV index from the Weather app.",
+          "source": "0deeb1a7136cab31"
+        },
+        {
+          "claim": "The shortcut can be used to compare estimated UV exposure from morning and afternoon activities.",
+          "source": "0deeb1a7136cab31"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AppleInsider",
+          "link": "https://appleinsider.com/articles/26/12/04/how-i-built-a-uv-exposure-tracker-with-apple-shortcuts-in-ipados-27"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_302ffdb4b1dfaa1c",
+      "title": {
+        "es": "RemCTL 2.8 incorpora una extensión de Raycast para Reminders",
+        "en": "RemCTL 2.8 adds a Raycast extension for Reminders"
+      },
+      "text": {
+        "es": "La versión 2.8 de RemCTL introduce una extensión para Raycast que expone todas las funciones de la experiencia moderna de Reminders a los agentes. Esto permite un acceso rápido y controlado por teclado a las recordatorios, integrando la gestión de tareas con herramientas de productividad de terceros.",
+        "en": "Version 2.8 of RemCTL introduces a Raycast extension that exposes all features of the modern Reminders experience to agents. This allows fast, keyboard-driven access to reminders, integrating task management with third-party productivity tools."
+      },
+      "newsId": "evt_302ffdb4b1dfaa1c",
+      "storyKey": "evt_302ffdb4b1dfaa1c",
+      "topic": "apple",
+      "source": "MacStories",
+      "link": "https://www.macstories.net/notes/remctl-2-8-brings-a-raycast-extension-for-fast-keyboard-driven-reminders-access",
+      "image": "https://cdn.macstories.net/images/uploads/2026/12/03/remctl-raycast-hero-1796312313407-d549787a5a.png",
+      "score": 7.65,
+      "publishedAt": "2026-12-03T15:42:11.000Z",
+      "evidence": [
+        {
+          "claim": "RemCTL 2.8 exposes every feature of the modern Reminders experience.",
+          "source": "564d0b51ffe0ae29"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MacStories",
+          "link": "https://www.macstories.net/notes/remctl-2-8-brings-a-raycast-extension-for-fast-keyboard-driven-reminders-access"
+        }
+      ],
+      "what_changed": []
+    }
+  ],
+  "trending_repos": [
+    {
+      "id": "paperclipai/paperclip",
+      "repoKey": "paperclipai/paperclip",
+      "name": "paperclip",
+      "full_name": "paperclipai/paperclip",
+      "link": "https://github.com/paperclipai/paperclip",
+      "description": "The open-source app everyone uses to manage agents at work",
+      "language": "TypeScript",
+      "stars": 119221,
+      "stars_today": 241,
+      "stars_per_day_estimate": 241.17205281239876,
+      "trend_basis": "observed_about_24h",
+      "trend_score": 10.919729136731675,
+      "default_branch": "master",
+      "created_at": "2026-03-02T15:01:51Z",
+      "pushed_at": "2026-12-03T22:59:39Z",
+      "why_it_matters": {
+        "es": "Paperclip es una plataforma de código abierto para orquestar equipos de agentes de IA en entornos de trabajo. Permite asignar objetivos, gestionar presupuestos y auditar el trabajo de múltiples agentes (como Claude Code o Codex) desde un único panel, facilitando la creación de organizaciones autónomas de IA.",
+        "en": "Paperclip is an open-source platform for orchestrating teams of AI agents in work environments. It allows assigning goals, managing budgets, and auditing the work of multiple agents (such as Claude Code or Codex) from a single dashboard, facilitating the creation of autonomous AI organizations."
+      }
+    },
+    {
+      "id": "simplexai-labs/linger",
+      "repoKey": "simplexai-labs/linger",
+      "name": "linger",
+      "full_name": "simplexai-labs/linger",
+      "link": "https://github.com/simplexai-labs/linger",
+      "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+      "language": "TypeScript",
+      "stars": 5998,
+      "stars_today": 125,
+      "stars_per_day_estimate": 125.08923901058026,
+      "trend_basis": "observed_about_24h",
+      "trend_score": 9.977942833418494,
+      "default_branch": "main",
+      "created_at": "2026-11-10T03:50:38Z",
+      "pushed_at": "2026-12-03T22:58:13Z",
+      "why_it_matters": {
+        "es": "Linger es un agente personal de código abierto que funciona completamente en local en Macs y PCs de consumo. Utiliza un motor de inferencia eficiente (PolyStrata) para ejecutar modelos de 125B parámetros en GPUs de 12 GB, ofreciendo una alternativa privada y sin costes de tokens a los asistentes de IA en la nube.",
+        "en": "Linger is an open-source personal agent that runs fully locally on consumer Macs and PCs. It uses an efficient inference engine (PolyStrata) to run 125B parameter models on 12 GB GPUs, offering a private, token-free alternative to cloud-based AI assistants."
+      }
+    },
+    {
+      "id": "ChanMeng666/archlang",
+      "repoKey": "ChanMeng666/archlang",
+      "name": "archlang",
+      "full_name": "ChanMeng666/archlang",
+      "link": "https://github.com/ChanMeng666/archlang",
+      "description": "Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned plan (SVG, DXF, PDF) and tells it what's wrong. Open source, MIT.",
+      "language": "TypeScript",
+      "stars": 214,
+      "stars_today": 97,
+      "stars_per_day_estimate": 97.06924947221029,
+      "trend_basis": "observed_about_24h",
+      "trend_score": 9.614861160921217,
+      "default_branch": "main",
+      "created_at": "2026-06-24T14:26:42Z",
+      "pushed_at": "2026-12-03T22:54:33Z",
+      "why_it_matters": {
+        "es": "ArchLang es un DSL de código abierto para planos arquitectónicos que compila archivos .arch a SVG, DXF o PDF. Está diseñado para ser escrito por agentes de IA, permitiendo que los LLMs generen planos precisos y validados geométricamente, con soporte para MCP y VS Code.",
+        "en": "ArchLang is an open-source DSL for architectural floor plans that compiles .arch files to SVG, DXF, or PDF. It is designed to be written by AI agents, allowing LLMs to generate precise, geometrically validated plans, with support for MCP and VS Code."
+      }
+    },
+    {
+      "id": "w01fb0ss/PiBot",
+      "repoKey": "w01fb0ss/PiBot",
+      "name": "PiBot",
+      "full_name": "w01fb0ss/PiBot",
+      "link": "https://github.com/w01fb0ss/PiBot",
+      "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
+      "language": "TypeScript",
+      "stars": 829,
+      "stars_today": 27,
+      "stars_per_day_estimate": 27.01927562628534,
+      "trend_basis": "observed_about_24h",
+      "trend_score": 7.755054056827795,
+      "default_branch": "main",
+      "created_at": "2026-11-21T06:54:24Z",
+      "pushed_at": "2026-12-03T16:37:05Z",
+      "why_it_matters": {
+        "es": "PiBot es un agente de IA local-first que permite a un equipo de bots trabajar en tu propio equipo (macOS, Windows, Linux). Destaca por su enfoque de seguridad, donde cada paso arriesgado requiere aprobación, incluso desde una app móvil, y permite integrar agentes externos como Claude Code o Codex.",
+        "en": "PiBot is a local-first AI agent that allows a team of bots to work on your own computer (macOS, Windows, Linux). It stands out for its security focus, where every risky step requires approval, even from a mobile app, and allows integrating external agents like Claude Code or Codex."
+      }
+    }
+  ],
+  "developer_signals": [
+    {
+      "id": "2128674703963312478",
+      "newsId": "2128674703963312478",
+      "author": "zachlloydtweets",
+      "source": "X · @zachlloydtweets",
+      "link": "https://x.com/zachlloydtweets/status/2128674703963312478",
+      "publishedAt": "2026-12-04T02:16:12.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "This is what factory engineering looks like:\n\nUse your agent conversations as data to find problems, ship improvements, and keep measuring. https://t.co/WSGlD8IKvn",
+      "linkedUrls": [
+        "https://twitter.com/vikvang1/status/2128643431765565696"
+      ],
+      "public_metrics": {
+        "bookmark_count": 36,
+        "impression_count": 2131,
+        "like_count": 26,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Sathvik de Warp comparte cómo utiliza las conversaciones de agentes como datos para encontrar problemas en su infraestructura de 'fábrica de software'. Al modelar los costes como distribuciones log-normales, puede identificar automáticamente ejecuciones atípicas (3σ) que revelan bugs en el harness o infraestructura, como llamadas de herramientas inestables o bucles de verificación.",
+        "en": "Sathvik from Warp shares how he uses agent conversations as data to find problems in his 'software factory' infrastructure. By modeling costs as log-normal distributions, he can automatically flag outlier runs (3σ) that reveal harness or infrastructure bugs, such as flaky tool calls or looping verification."
+      }
+    },
+    {
+      "id": "2128588951602811012",
+      "newsId": "2128588951602811012",
+      "author": "rauchg",
+      "source": "X · @rauchg",
+      "link": "https://x.com/rauchg/status/2128588951602811012",
+      "publishedAt": "2026-12-03T20:35:27.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "I wrote up a field guide on surviving this cryptographic \"apocalypse\", and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies.\n\nAlso built and open sourced https://t.co/HGcPB1iDyM to check your post-quantum web readiness. https://t.co/Iwj3TsQusf",
+      "linkedUrls": [
+        "https://ismywebsitepostquantum.vercel.app",
+        "https://x.com/i/article/2128489929978118144"
+      ],
+      "public_metrics": {
+        "bookmark_count": 1195,
+        "impression_count": 321112,
+        "like_count": 1560,
+        "quote_count": 41,
+        "reply_count": 103,
+        "retweet_count": 239
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Guillermo Rauch (Vercel) publica una guía de campo para sobrevivir al 'apocalipsis' criptográfico y ha creado una herramienta de código abierto para comprobar la preparación postcuántica de tu sitio web. La herramienta evalúa el impacto en la web, los datos, la autenticación y las criptomonedas.",
+        "en": "Guillermo Rauch (Vercel) publishes a field guide to surviving the cryptographic 'apocalypse' and has built an open-source tool to check your website's post-quantum readiness. The tool assesses the impact on the web, data, authentication, and cryptocurrencies."
+      }
+    },
+    {
+      "id": "2128680354659831904",
+      "newsId": "2128680354659831904",
+      "author": "HamelHusain",
+      "source": "X · @HamelHusain",
+      "link": "https://x.com/HamelHusain/status/2128680354659831904",
+      "publishedAt": "2026-12-04T02:38:40.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "It's important to look at least one trace before relying on an AI benchmark, because it always reveals important information.\n\nHere, @xeophon and I show a real trace from DeepSWE, and how it radically changed our understanding of the benchmark.",
+      "linkedUrls": [
+        "https://x.com/HamelHusain/status/2128680354659831904/video/1",
+        "https://twitter.com/HamelHusain/status/2127969054787084687"
+      ],
+      "public_metrics": {
+        "bookmark_count": 18,
+        "impression_count": 2467,
+        "like_count": 19,
+        "quote_count": 3,
+        "reply_count": 15,
+        "retweet_count": 0
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Hamel Husain y xeophon muestran una traza real del benchmark DeepSWE, demostrando cómo examinar al menos una traza antes de confiar en un benchmark de IA revela información crucial. Este análisis cambió radicalmente su comprensión del benchmark, destacando la importancia de la auditoría de trayectorias de agentes.",
+        "en": "Hamel Husain and xeophon show a real trace from the DeepSWE benchmark, demonstrating how examining at least one trace before relying on an AI benchmark reveals crucial information. This analysis radically changed their understanding of the benchmark, highlighting the importance of auditing agent trajectories."
+      }
+    },
+    {
+      "id": "2128653093068042563",
+      "newsId": "2128653093068042563",
+      "author": "simonw",
+      "source": "X · @simonw",
+      "link": "https://x.com/simonw/status/2128653093068042563",
+      "publishedAt": "2026-12-04T00:50:20.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables\n\nIt starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed https://t.co/oRpGQisvrJ",
+      "linkedUrls": [
+        "https://www.youtube.com/watch?v=i3dfR7xm3iI"
+      ],
+      "public_metrics": {
+        "bookmark_count": 16,
+        "impression_count": 11015,
+        "like_count": 43,
+        "quote_count": 0,
+        "reply_count": 49,
+        "retweet_count": 2
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "Simon Willison presenta un nuevo vídeo de Datasette que muestra la interfaz para crear tablas, alterar tablas e insertar o actualizar filas. También explica cómo configurar claves foráneas y relaciones muchos-a-muchos entre tablas, todo sin necesidad de instalación previa gracias a uvx.",
+        "en": "Simon Willison presents a new Datasette video showing the UI for creating tables, altering tables, and inserting or updating rows. He also explains how to configure foreign keys and many-to-many relationships between tables, all without prior installation thanks to uvx."
+      }
+    },
+    {
+      "id": "2128552523883852268",
+      "newsId": "2128552523883852268",
+      "author": "HamelHusain",
+      "source": "X · @HamelHusain",
+      "link": "https://x.com/HamelHusain/status/2128552523883852268",
+      "publishedAt": "2026-12-03T18:10:42.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "The most common errors in AI Benchmarks @xeophon found after 10k+ hours auditing them.  (These have been recently found in popular benchmarks)\n\n1. Grader not properly sandboxed from model to prevent cheating like overwriting the grader.\n\n2. Using a neutered harness or harness inappropriate for a model.\n\n3. Locked down / constrained internet access to prevent looking up the answer.",
+      "linkedUrls": [
+        "https://x.com/HamelHusain/status/2128552523883852268/video/1",
+        "https://twitter.com/HamelHusain/status/2127969054787084687"
+      ],
+      "public_metrics": {
+        "bookmark_count": 55,
+        "impression_count": 4528,
+        "like_count": 66,
+        "quote_count": 3,
+        "reply_count": 37,
+        "retweet_count": 11
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Hamel Husain enumera los errores más comunes en benchmarks de IA encontrados por xeophon tras más de 10.000 horas de auditoría: 1) el grader no está aislado del modelo, permitiendo trampas; 2) se utiliza un harness inadecuado o limitado para el modelo; 3) el acceso a internet está restringido para evitar buscar la respuesta.",
+        "en": "Hamel Husain lists the most common errors in AI benchmarks found by xeophon after 10,000+ hours of auditing: 1) the grader is not properly sandboxed from the model, allowing cheating; 2) a neutered or inappropriate harness is used for the model; 3) internet access is locked down to prevent looking up the answer."
+      }
+    },
+    {
+      "id": "2128536494264713347",
+      "newsId": "2128536494264713347",
+      "author": "steveruizok",
+      "source": "X · @steveruizok",
+      "link": "https://x.com/steveruizok/status/2128536494264713347",
+      "publishedAt": "2026-12-03T17:07:01.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "🚀 tldraw offline is now tldraw office\n\nHost a multiplayer server, invite your team and your AI agents, collaborate on the canvas, and hack the shit out of the app if you want https://t.co/PByaN6usME",
+      "linkedUrls": [
+        "https://twitter.com/tldraw/status/2128534236319937008"
+      ],
+      "public_metrics": {
+        "bookmark_count": 40,
+        "impression_count": 4458,
+        "like_count": 94,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 3
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "tldraw lanza 'tldraw office', un pizarra compartida para humanos y agentes de IA. Permite alojar un servidor multiusuario, invitar a tu equipo y a tus agentes para colaborar en el lienzo, y personalizar la aplicación con tus propios agentes. Es una herramienta útil para visualizar el trabajo colaborativo entre humanos y bots.",
+        "en": "tldraw launches 'tldraw office', a shared whiteboard for humans and AI agents. It allows hosting a multiplayer server, inviting your team and your agents to collaborate on the canvas, and hacking the app with your own agents. It is a useful tool for visualizing collaborative work between humans and bots."
+      }
+    },
+    {
+      "id": "2128508053469221212",
+      "newsId": "2128508053469221212",
+      "author": "midudev",
+      "source": "X · @midudev",
+      "link": "https://x.com/midudev/status/2128508053469221212",
+      "publishedAt": "2026-12-03T15:14:00.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "¡Next.js ahora soporta Go! Desde la versión 16.5 puedes crear rutas de API en este lenguaje.\n\nPerfecto para cargas grandes o si necesitas muchas peticiones por minuto. Creas un 𝚛𝚘𝚞𝚝𝚎.𝚐𝚘 y listo.\n\nPor ahora está en experimental y hay que activarlo. https://t.co/wHrcdrhDOQ",
+      "linkedUrls": [
+        "https://x.com/midudev/status/2128508053469221212/photo/1"
+      ],
+      "public_metrics": {
+        "bookmark_count": 83,
+        "impression_count": 19352,
+        "like_count": 520,
+        "quote_count": 3,
+        "reply_count": 14,
+        "retweet_count": 32
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "Miguel Ángel Durán anuncia que Next.js ahora soporta Go a partir de la versión 16.5. Los desarrolladores pueden crear rutas de API en Go creando un archivo route.go, una función experimental que requiere activación explícita. Esto es útil para cargas grandes o cuando se necesitan muchas peticiones por minuto.",
+        "en": "Miguel Ángel Durán announces that Next.js now supports Go starting from version 16.5. Developers can create API routes in Go by creating a route.go file, an experimental feature that requires explicit activation. This is useful for large loads or when many requests per minute are needed."
+      }
+    }
+  ],
+  "editorial_stats": {
+    "topics": {
+      "apple": 1,
+      "ai_software": 2,
+      "ai_general": 0,
+      "tech": 2
+    }
+  }
+}

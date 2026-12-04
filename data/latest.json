@@ -1,300 +1,248 @@
 {
   "schema_version": 22,
-  "edition_id": "wmt-2026-12-03",
-  "date": "2026-12-03",
+  "edition_id": "wmt-2026-12-04",
+  "date": "2026-12-04",
   "daily_summary": {
-    "es": "Nvidia y SpaceX anuncian centros de datos orbitales, JetBrains parchea vulnerabilidades críticas en TeamCity y MPS, y Ramp detalla su flujo de trabajo con agentes de IA.",
-    "en": "Nvidia and SpaceX announce orbital datacenters, JetBrains patches critical vulnerabilities in TeamCity and MPS, and Ramp details its AI agent workflow."
+    "es": "La industria acelera la migración a la criptografía postcuántica, Cognition y Baseten recaudan más de 6.000 millones de dólares y Apple duplica las apps optimizadas para iPhone Duo.",
+    "en": "The industry accelerates its migration to post-quantum cryptography, Cognition and Baseten raise over $6B, and Apple doubles the number of apps optimized for iPhone Duo."
   },
   "topic_summaries": {
     "apple": {
-      "es": "Apple retiró 19 apps falsas de Meta Ads Manager de la App Store y comenzó la producción de pantallas OLED para el iPad Air de 2027.",
-      "en": "Apple removed 19 fake Meta Ads Manager apps from the App Store and began production of OLED displays for the 2027 iPad Air."
+      "es": "Apple anuncia que el número de apps optimizadas para iPhone Duo ha alcanzado las 400.000, duplicando la cifra de noviembre. Además, se publican recursos para crear atajos de iPadOS 27 y una extensión de Raycast para Reminders.",
+      "en": "Apple announces that the number of apps optimized for iPhone Duo has reached 400,000, doubling the November figure. Additionally, resources for creating iPadOS 27 shortcuts and a Raycast extension for Reminders were published."
     },
     "ai_software": {
-      "es": "Ramp explica cómo su CTO gestiona cientos de PRs con IA y experimenta con despliegues sin intervención humana, mientras JetBrains actualiza MPS para mitigar una vulnerabilidad crítica.",
-      "en": "Ramp explains how its CTO manages hundreds of PRs with AI and experiments with human-free deployments, while JetBrains updates MPS to mitigate a critical vulnerability."
+      "es": "Cognition y Baseten recaudan más de 6.000 millones de dólares para impulsar agentes de IA. Se presenta FastFrames, un modelo de generación de vídeo con latencia interactiva, y se reportan nuevas ofertas de trabajo para entrenar modelos a 150-250 $/hora.",
+      "en": "Cognition and Baseten raise over $6 billion to boost AI agents. FastFrames, a video generation model with interactive latency, is introduced, and new job offers to train models at $150-250/hour are reported."
     },
     "ai_general": {
-      "es": "OpenAI publica una investigación sobre el crecimiento del uso empresarial de modelos de razonamiento de frontera.",
-      "en": "OpenAI publishes research on the growth of business use of frontier reasoning models."
+      "es": "Andrej Karpathy reflexiona sobre las lecciones de seguridad de la aviación para la IA. Gartner predice que la IA resolverá el 80% de los problemas de atención al cliente en 2029, y se debate el impacto de los agentes en la creación de contenido.",
+      "en": "Andrej Karpathy reflects on aviation safety lessons for AI. Gartner predicts AI will resolve 80% of customer service issues by 2029, and the impact of agents on content creation is discussed."
     },
     "tech": {
-      "es": "Nvidia y SpaceX lanzarán centros de datos al espacio, JetBrains alerta de una vulnerabilidad crítica en TeamCity y Varlock se integra en Cloudflare.",
-      "en": "Nvidia and SpaceX will launch datacenters into space, JetBrains warns of a critical vulnerability in TeamCity, and Varlock integrates into Cloudflare."
+      "es": "Cloudflare adelanta su objetivo de ser totalmente postcuántico al año 2027. Un grupo de grandes tecnológicas apoya la guía del gobierno de EE. UU. para migrar a los estándares PQC de NIST, y se publican guías para entender las advertencias de la NSA.",
+      "en": "Cloudflare moves up its goal of being fully post-quantum to 2027. A group of major tech companies supports the U.S. government's guidance to migrate to NIST PQC standards, and guides to understand NSA warnings are published."
     }
   },
   "summary": {
     "apple": {
-      "es": "Apple retiró 19 apps falsas de Meta Ads Manager de la App Store y comenzó la producción de pantallas OLED para el iPad Air de 2027.",
-      "en": "Apple removed 19 fake Meta Ads Manager apps from the App Store and began production of OLED displays for the 2027 iPad Air."
+      "es": "Apple anuncia que el número de apps optimizadas para iPhone Duo ha alcanzado las 400.000, duplicando la cifra de noviembre. Además, se publican recursos para crear atajos de iPadOS 27 y una extensión de Raycast para Reminders.",
+      "en": "Apple announces that the number of apps optimized for iPhone Duo has reached 400,000, doubling the November figure. Additionally, resources for creating iPadOS 27 shortcuts and a Raycast extension for Reminders were published."
     },
     "ai_software": {
-      "es": "Ramp explica cómo su CTO gestiona cientos de PRs con IA y experimenta con despliegues sin intervención humana, mientras JetBrains actualiza MPS para mitigar una vulnerabilidad crítica.",
-      "en": "Ramp explains how its CTO manages hundreds of PRs with AI and experiments with human-free deployments, while JetBrains updates MPS to mitigate a critical vulnerability."
+      "es": "Cognition y Baseten recaudan más de 6.000 millones de dólares para impulsar agentes de IA. Se presenta FastFrames, un modelo de generación de vídeo con latencia interactiva, y se reportan nuevas ofertas de trabajo para entrenar modelos a 150-250 $/hora.",
+      "en": "Cognition and Baseten raise over $6 billion to boost AI agents. FastFrames, a video generation model with interactive latency, is introduced, and new job offers to train models at $150-250/hour are reported."
     },
     "ai_general": {
-      "es": "OpenAI publica una investigación sobre el crecimiento del uso empresarial de modelos de razonamiento de frontera.",
-      "en": "OpenAI publishes research on the growth of business use of frontier reasoning models."
+      "es": "Andrej Karpathy reflexiona sobre las lecciones de seguridad de la aviación para la IA. Gartner predice que la IA resolverá el 80% de los problemas de atención al cliente en 2029, y se debate el impacto de los agentes en la creación de contenido.",
+      "en": "Andrej Karpathy reflects on aviation safety lessons for AI. Gartner predicts AI will resolve 80% of customer service issues by 2029, and the impact of agents on content creation is discussed."
     },
     "tech": {
-      "es": "Nvidia y SpaceX lanzarán centros de datos al espacio, JetBrains alerta de una vulnerabilidad crítica en TeamCity y Varlock se integra en Cloudflare.",
-      "en": "Nvidia and SpaceX will launch datacenters into space, JetBrains warns of a critical vulnerability in TeamCity, and Varlock integrates into Cloudflare."
+      "es": "Cloudflare adelanta su objetivo de ser totalmente postcuántico al año 2027. Un grupo de grandes tecnológicas apoya la guía del gobierno de EE. UU. para migrar a los estándares PQC de NIST, y se publican guías para entender las advertencias de la NSA.",
+      "en": "Cloudflare moves up its goal of being fully post-quantum to 2027. A group of major tech companies supports the U.S. government's guidance to migrate to NIST PQC standards, and guides to understand NSA warnings are published."
     }
   },
   "top_stories": [
     {
-      "id": "evt_63437ae8e712551c",
+      "id": "evt_77947b7bad7186f7",
       "title": {
-        "es": "Nvidia y SpaceX lanzarán centros de datos al espacio",
-        "en": "Nvidia and SpaceX to launch datacenters into space"
+        "es": "Cloudflare adelanta su objetivo de ser totalmente postcuántico al año 2027",
+        "en": "Cloudflare moves up its goal of being fully post-quantum to 2027"
       },
       "body": {
-        "es": "Nvidia ha anunciado una colaboración con SpaceX para desplegar centros de datos en órbita, comenzando con el sistema Kyber Galaxy, una versión reducida del rack Vera Rubin NVL72, prevista para el próximo año. La plataforma incluye herramientas CUDA y modelos de IA para cargas de trabajo de inferencia y agentes geoespaciales. La FCC aprobó recientemente el plan de SpaceX para poner en órbita un millón de centros de datos de IA, con plazos de lanzamiento entre 2033 y 2040.",
-        "en": "Nvidia has announced a partnership with SpaceX to deploy datacenters in orbit, starting with the Kyber Galaxy system, a scaled-down version of the Vera Rubin NVL72 rack, expected to launch next year. The platform includes CUDA tools and AI models for inference workloads and geospatial agents. The FCC recently approved SpaceX's plan to put a million AI datacenters in orbit, with launch deadlines between 2033 and 2040."
+        "es": "Cloudflare ha acelerado su plan de migración a la criptografía postcuántica, adelantando el objetivo de completar la transición de 2029 a 2027. La empresa atribuye este cambio a recientes avances en investigación con IA y a las directrices del gobierno de EE. UU. Actualmente, el 73% de las conexiones generadas por navegadores a Cloudflare ya utilizan cifrado postcuántico, y la compañía planea emitir certificados MTC postcuánticos a principios de 2027.",
+        "en": "Cloudflare has accelerated its post-quantum cryptography migration plan, moving the completion goal from 2029 to 2027. The company attributes this shift to recent AI research advancements and U.S. government guidance. Currently, 73% of browser-generated connections to Cloudflare use post-quantum encryption, and the company plans to issue post-quantum MTC certificates in early 2027."
       },
-      "newsId": "evt_63437ae8e712551c",
-      "storyKey": "evt_63437ae8e712551c",
-      "topic": "tech",
-      "source": "Hacker News",
-      "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "image": "https://image.nextplatform.com/5313884.jpg?croph=100&cropw=100&height=683&imageId=5313884&panoh=100&panow=100&panox=0&panoy=0&width=1200&x=0&y=0",
-      "score": 8.35,
-      "publishedAt": "2026-12-02T00:46:32.000Z",
-      "evidence": [
-        {
-          "claim": "Nvidia is partnering with SpaceX to launch datacenters into space.",
-          "source": "f6a287bcd9b7f576"
-        },
-        {
-          "claim": "Kyber Galaxy, a smaller version of Nvidia's Earth-bound Vera Rubin NVL72 rack system, will launch into orbit next year with SpaceX.",
-          "source": "f6a287bcd9b7f576"
-        },
-        {
-          "claim": "The Space Computing Platform brings in the necessary developer tools and AI models for organizations to push their computing into space.",
-          "source": "f6a287bcd9b7f576"
-        },
-        {
-          "claim": "The Federal Communications Commission approved SpaceX's push to put a million AI datacenters in orbit, with the FCC giving SpaceX until 2033 to launch the first of the satellites and 2040 to have them all up and running.",
-          "source": "f6a287bcd9b7f576"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Hacker News",
-          "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
-        }
-      ],
-      "what_changed": []
-    },
-    {
-      "id": "evt_29a1d7d709741a4f",
-      "title": {
-        "es": "Vulnerabilidad crítica en TeamCity On-Premises requiere actualización inmediata",
-        "en": "Critical vulnerability in TeamCity On-Premises requires immediate update"
-      },
-      "body": {
-        "es": "JetBrains ha identificado una vulnerabilidad crítica (CVE-2026-136858) en TeamCity On-Premises que permite a un atacante no autenticado suplantar agentes de compilación autorizados. Esto podría permitir interceptar compilaciones, acceder a secretos y manipular artefactos sin necesidad de una cuenta de usuario. Se recomienda actualizar a las versiones 2026.1.7, 2026.2.3 o 2026.3 para mitigar el riesgo.",
-        "en": "JetBrains has identified a critical vulnerability (CVE-2026-136858) in TeamCity On-Premises that allows an unauthenticated attacker to impersonate authorized build agents. This could allow intercepting builds, accessing secrets, and tampering with artifacts without needing a user account. Users are advised to update to versions 2026.1.7, 2026.2.3, or 2026.3 to mitigate the risk."
-      },
-      "newsId": "evt_29a1d7d709741a4f",
-      "storyKey": "evt_29a1d7d709741a4f",
-      "topic": "tech",
-      "source": "JetBrains Blog",
-      "link": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858",
-      "image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/TC-social-BlogSocialShare-1280x720-1-1.png",
-      "score": 8.35,
-      "publishedAt": "2026-12-02T16:25:43.000Z",
-      "evidence": [
-        {
-          "claim": "A critical security vulnerability has been identified in TeamCity On-Premises.",
-          "source": "690b3da35e3e3efb"
-        },
-        {
-          "claim": "An unauthenticated attacker who can reach a TeamCity server over HTTP(S) could impersonate an existing authorized build agent.",
-          "source": "690b3da35e3e3efb"
-        },
-        {
-          "claim": "The attacker does not need a TeamCity user account.",
-          "source": "690b3da35e3e3efb"
-        }
-      ],
-      "sources": [
-        {
-          "name": "JetBrains Blog",
-          "link": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858"
-        }
-      ],
-      "what_changed": []
-    },
-    {
-      "id": "evt_d0495aff41ec03e9",
-      "title": {
-        "es": "Ramp detalla su enfoque 'AI-native' y la gestión de PRs con agentes",
-        "en": "Ramp details its 'AI-native' approach and PR management with agents"
-      },
-      "body": {
-        "es": "El CTO de Ramp, Rahul Sengottuvelu, explica que la empresa fusiona entre 100 y 300 PRs al mes, muchos generados por automatizaciones de IA como Inspect. Ramp está experimentando con PRs que se despliegan en producción sin intervención humana para cambios de bajo riesgo. La empresa destaca que un pequeño porcentaje de funciones o modelos concentra la mayor parte del gasto en IA, por lo que optimizaciones bien dirigidas son más efectivas que muchos ajustes menores.",
-        "en": "Ramp's CTO, Rahul Sengottuvelu, explains that the company merges 100-300 PRs per month, many generated by AI automations like Inspect. Ramp is experimenting with PRs that deploy to production without human intervention for low-risk changes. The company notes that a small percentage of features or models accounts for the majority of AI spend, making targeted optimizations more effective than numerous small tweaks."
-      },
-      "newsId": "evt_d0495aff41ec03e9",
-      "storyKey": "evt_d0495aff41ec03e9",
-      "topic": "ai_software",
-      "source": "The Pragmatic Engineer",
-      "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/wFj0jbgSJmU",
-      "score": 8.65,
-      "publishedAt": "2026-12-02T16:56:36.000Z",
-      "evidence": [
-        {
-          "claim": "AI spend has a long tail, so a few well-targeted optimizations beat dozens of small tweaks.",
-          "source": "eb47281cdb5cc504"
-        },
-        {
-          "claim": "Ramp’s CTO merges 100-300 PRs per month.",
-          "source": "eb47281cdb5cc504"
-        },
-        {
-          "claim": "Ramp is experimenting with PRs that push to production without human involvement.",
-          "source": "eb47281cdb5cc504"
-        },
-        {
-          "claim": "Ramp has no engineering manager role, and never has.",
-          "source": "eb47281cdb5cc504"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Pragmatic Engineer",
-          "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai"
-        }
-      ],
-      "what_changed": []
-    },
-    {
-      "id": "evt_03979edbb9c50ba7",
-      "title": {
-        "es": "Apple retira 19 apps falsas de Meta Ads Manager de la App Store",
-        "en": "Apple removes 19 fake Meta Ads Manager apps from the App Store"
-      },
-      "body": {
-        "es": "Apple ha eliminado 19 aplicaciones falsas de Meta Ads Manager de la App Store tras una investigación de seguridad. Dos de estas apps aparecían como anuncios de pago por encima de las aplicaciones oficiales de Meta en los resultados de búsqueda. La retirada busca proteger a los usuarios de posibles fraudes o malware disfrazado de herramientas legítimas de gestión publicitaria.",
-        "en": "Apple has removed 19 fake Meta Ads Manager apps from the App Store following a security investigation. Two of these apps appeared as paid advertisements above Meta's official apps in search results. The removal aims to protect users from potential fraud or malware disguised as legitimate ad management tools."
-      },
-      "newsId": "evt_03979edbb9c50ba7",
-      "storyKey": "evt_03979edbb9c50ba7",
-      "topic": "apple",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/app-store.webp?w=1600",
-      "score": 7.65,
-      "publishedAt": "2026-12-02T20:46:25.000Z",
-      "evidence": [
-        {
-          "claim": "Apple removed 19 fake Meta Ads Manager apps from the App Store.",
-          "source": "9917df3d1a584521"
-        }
-      ],
-      "sources": [
-        {
-          "name": "9to5Mac",
-          "link": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation"
-        }
-      ],
-      "what_changed": []
-    },
-    {
-      "id": "evt_876b96e6dd07f052",
-      "title": {
-        "es": "Producción de pantallas OLED para el iPad Air comienza para el lanzamiento de 2027",
-        "en": "OLED screen production for iPad Air begins for 2027 launch"
-      },
-      "body": {
-        "es": "La producción de las pantallas OLED para la próxima actualización del iPad Air ha comenzado, alineada con un lanzamiento previsto para principios de 2027. Samsung Display será el único proveedor de paneles OLED para el modelo de 13 pulgadas, mientras que BOE ha estado suministrando sustratos de vidrio para el modelo de 11 pulgadas desde octubre. Se espera que los paneles estén listos en enero de 2027.",
-        "en": "Production of OLED displays for the upcoming iPad Air update has begun, aligned with a launch forecast for early 2027. Samsung Display will be the sole supplier of OLED panels for the 13-inch model, while BOE has been supplying glass substrates for the 11-inch model since October. Panels are expected to be ready in January 2027."
-      },
-      "newsId": "evt_876b96e6dd07f052",
-      "storyKey": "evt_876b96e6dd07f052",
-      "topic": "apple",
-      "source": "AppleInsider",
-      "link": "https://appleinsider.com/articles/26/12/02/oled-screen-production-for-ipad-air-underway-for-spring-2027-launch",
-      "image": "https://media.appleinsider.com/gallery/70104-147775-69964-147443-69777-147051-67353-141760-iPad-Air-M4-Lock-Screen-xl-xl-xl-xl.jpg",
-      "score": 7.65,
-      "publishedAt": "2026-12-02T14:08:41.000Z",
-      "evidence": [
-        {
-          "claim": "Production has started for the OLED display of an inbound iPad Air update.",
-          "source": "36c9036f66ca01c5"
-        },
-        {
-          "claim": "Samsung Display will be the only supplier of OLED panels for the 13-inch iPad Air.",
-          "source": "36c9036f66ca01c5"
-        },
-        {
-          "claim": "BOE has been supplying glass substrates for the 11-inch iPad Air since October.",
-          "source": "36c9036f66ca01c5"
-        },
-        {
-          "claim": "OLED panels for the iPad Air are expected to be produced in January 2027.",
-          "source": "36c9036f66ca01c5"
-        },
-        {
-          "claim": "The launch of the iPad Air with the new display tech is forecasted for early 2027.",
-          "source": "36c9036f66ca01c5"
-        }
-      ],
-      "sources": [
-        {
-          "name": "AppleInsider",
-          "link": "https://appleinsider.com/articles/26/12/02/oled-screen-production-for-ipad-air-underway-for-spring-2027-launch"
-        }
-      ],
-      "what_changed": []
-    },
-    {
-      "id": "evt_6e9341b4a4bb1b54",
-      "title": {
-        "es": "Varlock se integra en Cloudflare manteniendo su licencia open source",
-        "en": "Varlock joins Cloudflare while remaining open source"
-      },
-      "body": {
-        "es": "Varlock, el toolkit open source para gestionar variables de entorno y secretos, se unirá a Cloudflare. La herramienta permanecerá bajo licencia MIT y neutral ante proveedores, integrándose en Cloudflare Secrets Store y la plataforma de desarrolladores de Cloudflare. El objetivo es mejorar la gestión de configuración y secretos, redirigiendo los esfuerzos que se habrían destinado a una solución alojada de Varlock hacia la infraestructura de Cloudflare.",
-        "en": "Varlock, the open-source toolkit for managing environment variables and secrets, is joining Cloudflare. The tool will remain under the MIT license and vendor-neutral, integrating into Cloudflare Secrets Store and Cloudflare's developer platform. The goal is to improve configuration and secret handling, redirecting efforts that would have gone into a hosted Varlock solution toward Cloudflare's infrastructure."
-      },
-      "newsId": "evt_6e9341b4a4bb1b54",
-      "storyKey": "evt_6e9341b4a4bb1b54",
+      "newsId": "evt_77947b7bad7186f7",
+      "storyKey": "evt_77947b7bad7186f7",
       "topic": "tech",
       "source": "Cloudflare Blog",
-      "link": "https://blog.cloudflare.com/varlock-joins-cloudflare",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8T07DWH5T6W4G7HMS5S9RVM.png",
+      "link": "https://blog.cloudflare.com/project-quantum-leap",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
       "score": 7.65,
-      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "publishedAt": "2026-12-03T12:13:29.000Z",
       "evidence": [
         {
-          "claim": "Varlock is joining Cloudflare.",
-          "source": "22a00e6f99c4f831"
+          "claim": "Cloudflare plans to be fully post-quantum by 2027.",
+          "source": "f790052bdebc5b79"
         },
         {
-          "claim": "Varlock will remain open source (MIT) and vendor-neutral.",
-          "source": "22a00e6f99c4f831"
+          "claim": "73% of browser-generated connections to Cloudflare are post-quantum encrypted today.",
+          "source": "f790052bdebc5b79"
         },
         {
-          "claim": "Varlock will be integrated into Cloudflare Secrets Store and the rest of Cloudflare's Developer Platform.",
-          "source": "22a00e6f99c4f831"
+          "claim": "Cloudflare is accelerating its post-quantum cryptography efforts due to recent advancements in AI research.",
+          "source": "f790052bdebc5b79"
         },
         {
-          "claim": "Varlock will remain a flexible open toolkit with first-party plugins for popular secret vaults and frameworks.",
-          "source": "22a00e6f99c4f831"
-        },
-        {
-          "claim": "Varlock is being integrated into Cloudflare's platform to improve config and secret handling.",
-          "source": "22a00e6f99c4f831"
+          "claim": "Cloudflare will issue post-quantum MTC certificates in early 2027.",
+          "source": "f790052bdebc5b79"
         }
       ],
       "sources": [
         {
           "name": "Cloudflare Blog",
-          "link": "https://blog.cloudflare.com/varlock-joins-cloudflare"
+          "link": "https://blog.cloudflare.com/project-quantum-leap"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_055c03fb026dc589",
+      "title": {
+        "es": "Cognition y Baseten recaudan más de 6.000 millones de dólares",
+        "en": "Cognition and Baseten raise over $6 billion"
+      },
+      "body": {
+        "es": "La empresa detrás del agente de código Devin (Cognition) y su proveedor de inferencia Baseten han recaudado más de 6.000 millones de dólares. Esta ronda masiva refleja el fuerte interés de los inversores en la infraestructura y los agentes de IA que operan de forma autónoma en entornos de desarrollo de software.",
+        "en": "The company behind the coding agent Devin (Cognition) and its inference provider Baseten have raised over $6 billion. This massive round reflects strong investor interest in the infrastructure and AI agents that operate autonomously in software development environments."
+      },
+      "newsId": "evt_055c03fb026dc589",
+      "storyKey": "evt_055c03fb026dc589",
+      "topic": "ai_software",
+      "source": "Latent Space",
+      "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1981b450-83a5-402c-b39c-b1d957f3aec9/cognition-baseten-funding.png?t=1796360025",
+      "score": 8.35,
+      "publishedAt": "2026-12-04T04:47:10.000Z",
+      "evidence": [
+        {
+          "claim": "More than $6B for the company behind Devin and one of its inference providers.",
+          "source": "f39e55d7cb0f1121"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Latent Space",
+          "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_1b9f5a71b5b5db7f",
+      "title": {
+        "es": "El número de apps optimizadas para iPhone Duo se duplica en dos semanas",
+        "en": "Number of iPhone Duo optimized apps doubles in two weeks"
+      },
+      "body": {
+        "es": "Apple ha anunciado que el número de aplicaciones optimizadas para el iPhone Duo ha alcanzado las 400.000, duplicando la cifra de 200.000 registrada el 16 de noviembre. Sin embargo, la adopción sigue siendo desigual, ya que muy pocos juegos populares, incluido el Juego del Año de la App Store, Ball x Pit, aún no están optimizados para el dispositivo plegable.",
+        "en": "Apple has announced that the number of apps optimized for the iPhone Duo has reached 400,000, doubling the figure of 200,000 recorded on November 16. However, adoption remains uneven, as very few popular games, including the App Store's Game of the Year, Ball x Pit, are not yet optimized for the foldable device."
+      },
+      "newsId": "evt_1b9f5a71b5b5db7f",
+      "storyKey": "evt_1b9f5a71b5b5db7f",
+      "topic": "apple",
+      "source": "AppleInsider",
+      "link": "https://appleinsider.com/articles/26/12/04/number-of-iphone-duo-optimized-apps-doubles-again-in-two-weeks",
+      "image": "https://media.appleinsider.com/gallery/70132-147807-IMG_5577-xl.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-12-04T03:34:40.000Z",
+      "evidence": [
+        {
+          "claim": "The number of iPhone Duo optimized apps has reached 400,000 on Thursday, doubling from 200,000 on November 16.",
+          "source": "474c6a10325cc14c"
+        },
+        {
+          "claim": "Apple SVP of Marketing Greg Joswiak shared that Apple has hit 400,000 iPhone Duo optimized apps as of Thursday.",
+          "source": "474c6a10325cc14c"
+        },
+        {
+          "claim": "The total number of apps doubled since November 16, which was a little more than two weeks ago.",
+          "source": "474c6a10325cc14c"
+        },
+        {
+          "claim": "The problem is especially pronounced for games, as very few popular titles have been optimized.",
+          "source": "474c6a10325cc14c"
+        },
+        {
+          "claim": "Notably, the App Store iPhone Game of the Year, Ball x Pit is not optimized for the foldable.",
+          "source": "474c6a10325cc14c"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AppleInsider",
+          "link": "https://appleinsider.com/articles/26/12/04/number-of-iphone-duo-optimized-apps-doubles-again-in-two-weeks"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_4ef18b4a8e08fc26",
+      "title": {
+        "es": "FastFrames logra generación de vídeo con latencia interactiva",
+        "en": "FastFrames achieves video generation with interactive latency"
+      },
+      "body": {
+        "es": "Un nuevo modelo llamado FastFrames permite la generación de vídeo en tiempo real sin sacrificar la calidad. La variante de 1.3B parámetros funciona a 36 ms por cuadro en una sola GPU B200, mientras que la variante de 14B alcanza 45 ms por cuadro en un nodo de 8 GPU B200. Esto habilita aplicaciones de interacción en tiempo real, como la generación de vídeo condicionada por cámara o física.",
+        "en": "A new model called FastFrames enables real-time video generation without sacrificing quality. The 1.3B parameter variant runs at 36 ms per frame on a single B200 GPU, while the 14B variant reaches 45 ms per frame on an 8-GPU B200 node. This enables real-time interaction applications, such as camera- or physics-conditioned video generation."
+      },
+      "newsId": "evt_4ef18b4a8e08fc26",
+      "storyKey": "evt_4ef18b4a8e08fc26",
+      "topic": "ai_software",
+      "source": "Apple ML Research",
+      "link": "https://machinelearning.apple.com/research/fastframes-video-generation",
+      "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "score": 8.35,
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "FastFrames achieves interactive latency without compromising quality.",
+          "source": "935bac848c4bb59e"
+        },
+        {
+          "claim": "Operations such as VAE decoding and KV cache updates account for over half of end-to-end inference latency.",
+          "source": "935bac848c4bb59e"
+        },
+        {
+          "claim": "The 1.3B variant of FastFrames runs at 36 ms per frame on a single B200 GPU.",
+          "source": "935bac848c4bb59e"
+        },
+        {
+          "claim": "The 14B variant of FastFrames runs at 45 ms per frame on an 8× B200 GPU node.",
+          "source": "935bac848c4bb59e"
+        },
+        {
+          "claim": "FastFrames enables real-time interaction in applications such as camera-conditioned and physics-conditioned video generation.",
+          "source": "935bac848c4bb59e"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Apple ML Research",
+          "link": "https://machinelearning.apple.com/research/fastframes-video-generation"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_86c004588181a3dc",
+      "title": {
+        "es": "Grandes tecnológicas apoyan la migración a la criptografía postcuántica",
+        "en": "Major tech companies support migration to post-quantum cryptography"
+      },
+      "body": {
+        "es": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI y Oracle han emitido una declaración conjunta apoyando la guía del gobierno de EE. UU. para migrar a los estándares de criptografía postcuántica (PQC) de NIST. Las empresas instan a acelerar la transición lo antes posible para proteger la infraestructura digital frente a futuras amenazas.",
+        "en": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have issued a joint statement supporting the U.S. government's guidance to migrate to NIST Post-Quantum Cryptography (PQC) standards. The companies urge accelerating the transition as soon as possible to protect digital infrastructure from future threats."
+      },
+      "newsId": "evt_86c004588181a3dc",
+      "storyKey": "evt_86c004588181a3dc",
+      "topic": "tech",
+      "source": "Daring Fireball",
+      "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "score": 8.35,
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle support the U.S. government's guidance on moving to NIST PQC standards.",
+          "source": "60762b63ef4f01d9"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daring Fireball",
+          "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
         }
       ],
       "what_changed": []
@@ -302,145 +250,145 @@
   ],
   "quick_reads": [
     {
-      "id": "evt_74ecc7208d267dde",
+      "id": "evt_3ab9d28a8b60737c",
       "title": {
-        "es": "JetBrains publica actualizaciones de seguridad para MPS",
-        "en": "JetBrains releases security updates for MPS"
+        "es": "Nuevas ofertas de trabajo pagan 150-250 $/hora para entrenar modelos de IA",
+        "en": "New job offers pay $150-250/hour to train AI models"
       },
       "text": {
-        "es": "JetBrains ha lanzado actualizaciones para todas las versiones soportadas de MPS (2026.2.1, 2026.1.3, 2025.3.4, 2025.2.6 y 2025.1.6) para mitigar una vulnerabilidad crítica de seguridad (CVE-2026-114938, también conocida como Java4Shell). Las versiones 2026.2.1 y 2026.1.3 también corrigen un problema en la librería Marketplace Zip Signer e incluyen mejoras en el Projectional Agent Toolkit.",
-        "en": "JetBrains has released updates for all supported MPS versions (2026.2.1, 2026.1.3, 2025.3.4, 2025.2.6, and 2025.1.6) to mitigate a critical security vulnerability (CVE-2026-114938, also known as Java4Shell). Versions 2026.2.1 and 2026.1.3 also fix an issue in the Marketplace Zip Signer library and include improvements to the Projectional Agent Toolkit."
+        "es": "Empresas como Mercor, G2i, Turing y micro1 están ofreciendo tarifas de 150 a 250 dólares por hora a desarrolladores con contribuciones destacadas en código abierto para revisar la salida de código de IA. Esta tendencia refleja la alta demanda de expertos humanos para validar y mejorar los modelos de IA.",
+        "en": "Companies like Mercor, G2i, Turing, and micro1 are offering rates of $150 to $250 per hour to developers with prominent open-source contributions to review AI code output. This trend reflects the high demand for human experts to validate and improve AI models."
       },
-      "newsId": "evt_74ecc7208d267dde",
-      "storyKey": "evt_74ecc7208d267dde",
+      "newsId": "evt_3ab9d28a8b60737c",
+      "storyKey": "evt_3ab9d28a8b60737c",
       "topic": "ai_software",
-      "source": "JetBrains Blog",
-      "link": "https://blog.jetbrains.com/mps/2026/12/mps-2026-2-1-and-other-bug-fix",
-      "image": null,
-      "score": 8.35,
-      "publishedAt": "2026-12-02T12:16:12.000Z",
+      "source": "The Pragmatic Engineer",
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+      "image": "https://substackcdn.com/image/fetch/$s_!LTaV!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54ffc450-435d-46ab-b037-491aa96b2864_1084x394.png",
+      "score": 8.65,
+      "publishedAt": "2026-12-03T17:20:57.000Z",
       "evidence": [
         {
-          "claim": "JetBrains has released updates for all supported MPS versions to mitigate a critical security vulnerability.",
-          "source": "f4b4b3805846a03a"
-        },
-        {
-          "claim": "MPS 2026.2.1 and 2026.1.3 address a security issue in the Marketplace Zip Signer library.",
-          "source": "f4b4b3805846a03a"
-        },
-        {
-          "claim": "The updates include several important bug fixes and improvements to the Projectional Agent Toolkit.",
-          "source": "f4b4b3805846a03a"
-        },
-        {
-          "claim": "The updates are available for download.",
-          "source": "f4b4b3805846a03a"
+          "claim": "Dev jobs are emerging with hourly rates of $150-$250 to train AI models.",
+          "source": "2b69b97971f447c5"
         }
       ],
       "sources": [
         {
-          "name": "JetBrains Blog",
-          "link": "https://blog.jetbrains.com/mps/2026/12/mps-2026-2-1-and-other-bug-fix"
+          "name": "The Pragmatic Engineer",
+          "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150"
         }
       ],
       "what_changed": []
     },
     {
-      "id": "evt_29ce62817ad6f305",
+      "id": "evt_1ae8e5550f48bbb7",
       "title": {
-        "es": "OpenAI analiza la demanda de inteligencia de frontera en empresas",
-        "en": "OpenAI analyzes demand for frontier intelligence in businesses"
+        "es": "Andrej Karpathy: la seguridad de la IA puede aprender de la aviación",
+        "en": "Andrej Karpathy: AI safety can learn from aviation"
       },
       "text": {
-        "es": "OpenAI Economic Research ha publicado un estudio sobre cómo crece el uso empresarial de modelos de razonamiento de frontera. El informe examina cómo varía el uso según los roles y capacidades dentro de las organizaciones, ofreciendo datos sobre la adopción de IA avanzada en el sector corporativo.",
-        "en": "OpenAI Economic Research has published a study on how business use of frontier reasoning models is growing. The report examines how usage varies across roles and capabilities within organizations, providing data on the adoption of advanced AI in the corporate sector."
+        "es": "Andrej Karpathy argumenta que la seguridad de la IA puede extraer lecciones de la industria de la aviación, especialmente en el uso de lenguajes especializados y en la gestión de los riesgos asociados a la automatización. Esta perspectiva destaca la importancia de protocolos estrictos para mitigar errores en sistemas autónomos.",
+        "en": "Andrej Karpathy argues that AI safety can draw lessons from the aviation industry, particularly in the use of specialized languages and the management of risks associated with automation. This perspective highlights the importance of strict protocols to mitigate errors in autonomous systems."
       },
-      "newsId": "evt_29ce62817ad6f305",
-      "storyKey": "evt_29ce62817ad6f305",
+      "newsId": "evt_1ae8e5550f48bbb7",
+      "storyKey": "evt_1ae8e5550f48bbb7",
       "topic": "ai_general",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?fit=fill&h=900&w=1600",
+      "source": "IEEE Spectrum AI",
+      "link": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
+      "image": "https://spectrum.ieee.org/media-library/image.jpg?coordinates=0%2C485%2C0%2C486&height=600&id=68742040&width=1200",
       "score": 7.65,
-      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "publishedAt": "2026-12-03T16:00:02.000Z",
       "evidence": [
         {
-          "claim": "OpenAI Economic Research examines the growth of business use of frontier reasoning models.",
-          "source": "050d1b78f0ae9a90"
+          "claim": "AI safety can learn from aviation regarding specialized languages and risks of automation.",
+          "source": "9a55cab76466bca5"
         }
       ],
       "sources": [
         {
-          "name": "OpenAI",
-          "link": "https://openai.com/index/the-demand-for-frontier-intelligence"
+          "name": "IEEE Spectrum AI",
+          "link": "https://spectrum.ieee.org/ai-safety-aviation-lessons"
         }
       ],
       "what_changed": []
     },
     {
-      "id": "evt_de7b10df0efb9bf5",
+      "id": "evt_d4640c1e01a128d0",
       "title": {
-        "es": "Apple Frames CLI 2.0 incorpora servidor MCP nativo",
-        "en": "Apple Frames CLI 2.0 adds native MCP server"
+        "es": "Cómo crear un rastreador de exposición UV con Apple Shortcuts en iPadOS 27",
+        "en": "How to build a UV exposure tracker with Apple Shortcuts in iPadOS 27"
       },
       "text": {
-        "es": "Apple Frames CLI 2.0 ahora incluye un servidor MCP nativo y local que puede instalarse en Claude, Codex u otras herramientas compatibles. Esta actualización permite a los desarrolladores integrar las capacidades de Apple Frames directamente en sus flujos de trabajo de agentes de IA, manteniendo la funcionalidad de atajo existente.",
-        "en": "Apple Frames CLI 2.0 now includes a native, local MCP server that can be installed in Claude, Codex, or other compatible tools. This update allows developers to integrate Apple Frames capabilities directly into their AI agent workflows, while retaining existing shortcut functionality."
+        "es": "Un desarrollador ha creado un atajo para iPhone y iPad que estima la exposición a radiación UV durante actividades al aire libre. El atajo utiliza el índice UV medio de la app del Tiempo y la duración de la actividad para calcular la dosis de radiación, permitiendo comparar la exposición entre actividades de mañana y tarde.",
+        "en": "A developer has created a shortcut for iPhone and iPad that estimates UV radiation exposure during outdoor activities. The shortcut uses the average UV index from the Weather app and the activity duration to calculate the radiation dose, allowing comparison of exposure between morning and afternoon activities."
       },
-      "newsId": "evt_de7b10df0efb9bf5",
-      "storyKey": "evt_de7b10df0efb9bf5",
+      "newsId": "evt_d4640c1e01a128d0",
+      "storyKey": "evt_d4640c1e01a128d0",
+      "topic": "apple",
+      "source": "AppleInsider",
+      "link": "https://appleinsider.com/articles/26/12/04/how-i-built-a-uv-exposure-tracker-with-apple-shortcuts-in-ipados-27",
+      "image": "https://media.appleinsider.com/gallery/70067-147695-CC87C2D0-611C-4C40-A42D-B7259452EC07-xl.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-12-04T03:59:22.000Z",
+      "evidence": [
+        {
+          "claim": "The shortcut estimates how much UV radiation exposure adds up during outdoor activities.",
+          "source": "0deeb1a7136cab31"
+        },
+        {
+          "claim": "The shortcut uses the average UV index and the activity duration to calculate the radiation dose.",
+          "source": "0deeb1a7136cab31"
+        },
+        {
+          "claim": "The shortcut can store multiple UV exposure history records without overwriting earlier entries.",
+          "source": "0deeb1a7136cab31"
+        },
+        {
+          "claim": "The shortcut retrieves the local UV index from the Weather app.",
+          "source": "0deeb1a7136cab31"
+        },
+        {
+          "claim": "The shortcut can be used to compare estimated UV exposure from morning and afternoon activities.",
+          "source": "0deeb1a7136cab31"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AppleInsider",
+          "link": "https://appleinsider.com/articles/26/12/04/how-i-built-a-uv-exposure-tracker-with-apple-shortcuts-in-ipados-27"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_302ffdb4b1dfaa1c",
+      "title": {
+        "es": "RemCTL 2.8 incorpora una extensión de Raycast para Reminders",
+        "en": "RemCTL 2.8 adds a Raycast extension for Reminders"
+      },
+      "text": {
+        "es": "La versión 2.8 de RemCTL introduce una extensión para Raycast que expone todas las funciones de la experiencia moderna de Reminders a los agentes. Esto permite un acceso rápido y controlado por teclado a las recordatorios, integrando la gestión de tareas con herramientas de productividad de terceros.",
+        "en": "Version 2.8 of RemCTL introduces a Raycast extension that exposes all features of the modern Reminders experience to agents. This allows fast, keyboard-driven access to reminders, integrating task management with third-party productivity tools."
+      },
+      "newsId": "evt_302ffdb4b1dfaa1c",
+      "storyKey": "evt_302ffdb4b1dfaa1c",
       "topic": "apple",
       "source": "MacStories",
-      "link": "https://www.macstories.net/notes/apple-frames-cli-2-0-now-with-an-mcp-server",
-      "image": "https://cdn.macstories.net/images/uploads/2026/12/02/shortcut-upload-1796227834405-62bb9301ea.png",
+      "link": "https://www.macstories.net/notes/remctl-2-8-brings-a-raycast-extension-for-fast-keyboard-driven-reminders-access",
+      "image": "https://cdn.macstories.net/images/uploads/2026/12/03/remctl-raycast-hero-1796312313407-d549787a5a.png",
       "score": 7.65,
-      "publishedAt": "2026-12-02T18:05:28.000Z",
+      "publishedAt": "2026-12-03T15:42:11.000Z",
       "evidence": [
         {
-          "claim": "Apple Frames CLI 2.0 now includes a native, local MCP server.",
-          "source": "43bd863a28033720"
+          "claim": "RemCTL 2.8 exposes every feature of the modern Reminders experience.",
+          "source": "564d0b51ffe0ae29"
         }
       ],
       "sources": [
         {
           "name": "MacStories",
-          "link": "https://www.macstories.net/notes/apple-frames-cli-2-0-now-with-an-mcp-server"
-        }
-      ],
-      "what_changed": []
-    },
-    {
-      "id": "evt_e98b4b5fa9913415",
-      "title": {
-        "es": "OpenAI y Salesforce amplían su colaboración para integrar workflows en ChatGPT",
-        "en": "OpenAI and Salesforce expand partnership to integrate workflows into ChatGPT"
-      },
-      "text": {
-        "es": "OpenAI y Salesforce han ampliado su colaboración para llevar workflows de ventas, marketing y operaciones de ingresos a ChatGPT y dots a través de un plugin actualizado. Esta integración permite a los usuarios gestionar tareas empresariales directamente desde la interfaz de IA, conectando los sistemas de Salesforce con las capacidades conversacionales de OpenAI.",
-        "en": "OpenAI and Salesforce have expanded their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through an updated plugin. This integration allows users to manage business tasks directly from the AI interface, connecting Salesforce systems with OpenAI's conversational capabilities."
-      },
-      "newsId": "evt_e98b4b5fa9913415",
-      "storyKey": "evt_e98b4b5fa9913415",
-      "topic": "ai_software",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?fit=fill&h=900&w=1600",
-      "score": 7.65,
-      "publishedAt": "2026-12-02T01:05:00.000Z",
-      "evidence": [
-        {
-          "claim": "OpenAI and Salesforce have expanded their partnership.",
-          "source": "bea44b51f61beffd"
-        },
-        {
-          "claim": "The partnership will bring sales, marketing, and revenue operations workflows to ChatGPT and dots.",
-          "source": "bea44b51f61beffd"
-        }
-      ],
-      "sources": [
-        {
-          "name": "OpenAI",
-          "link": "https://openai.com/index/expanding-our-salesforce-partnership"
+          "link": "https://www.macstories.net/notes/remctl-2-8-brings-a-raycast-extension-for-fast-keyboard-driven-reminders-access"
         }
       ],
       "what_changed": []
@@ -448,261 +396,290 @@
   ],
   "trending_repos": [
     {
-      "id": "INK-Q/agy-fast",
-      "repoKey": "INK-Q/agy-fast",
-      "name": "agy-fast",
-      "full_name": "INK-Q/agy-fast",
-      "link": "https://github.com/INK-Q/agy-fast",
-      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "id": "paperclipai/paperclip",
+      "repoKey": "paperclipai/paperclip",
+      "name": "paperclip",
+      "full_name": "paperclipai/paperclip",
+      "link": "https://github.com/paperclipai/paperclip",
+      "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
-      "stars": 3293,
-      "stars_today": 202,
-      "stars_per_day_estimate": 202.17049477732593,
+      "stars": 119221,
+      "stars_today": 241,
+      "stars_per_day_estimate": 241.17205281239876,
       "trend_basis": "observed_about_24h",
-      "trend_score": 10.358731086273236,
-      "default_branch": "main",
-      "created_at": "2026-11-19T04:58:46Z",
-      "pushed_at": "2026-12-01T10:05:33Z",
+      "trend_score": 10.919729136731675,
+      "default_branch": "master",
+      "created_at": "2026-03-02T15:01:51Z",
+      "pushed_at": "2026-12-03T22:59:39Z",
       "why_it_matters": {
-        "es": "Plugin MCP de cero dependencias para Google Antigravity que reduce los turnos de LLM en un 34% y la cuota de tokens en un 31% al agrupar llamadas locales de búsqueda y edición, mejorando la eficiencia de los agentes de IA sin modificar los binarios del cliente.",
-        "en": "Zero-dependency MCP plugin for Google Antigravity that cuts LLM turns by 34% and token quota by 31% by batching local search and edit calls, improving AI agent efficiency without modifying client binaries."
+        "es": "Paperclip es una plataforma de código abierto para orquestar equipos de agentes de IA en entornos de trabajo. Permite asignar objetivos, gestionar presupuestos y auditar el trabajo de múltiples agentes (como Claude Code o Codex) desde un único panel, facilitando la creación de organizaciones autónomas de IA.",
+        "en": "Paperclip is an open-source platform for orchestrating teams of AI agents in work environments. It allows assigning goals, managing budgets, and auditing the work of multiple agents (such as Claude Code or Codex) from a single dashboard, facilitating the creation of autonomous AI organizations."
       }
     },
     {
-      "id": "XinaTian/MROffice",
-      "repoKey": "XinaTian/MROffice",
-      "name": "MROffice",
-      "full_name": "XinaTian/MROffice",
-      "link": "https://github.com/XinaTian/MROffice",
-      "description": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+      "id": "simplexai-labs/linger",
+      "repoKey": "simplexai-labs/linger",
+      "name": "linger",
+      "full_name": "simplexai-labs/linger",
+      "link": "https://github.com/simplexai-labs/linger",
+      "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
       "language": "TypeScript",
-      "stars": 4986,
-      "stars_today": 102,
-      "stars_per_day_estimate": 102.08609142221408,
+      "stars": 5998,
+      "stars_today": 125,
+      "stars_per_day_estimate": 125.08923901058026,
       "trend_basis": "observed_about_24h",
-      "trend_score": 9.446487099642155,
+      "trend_score": 9.977942833418494,
       "default_branch": "main",
-      "created_at": "2026-11-10T17:54:07Z",
-      "pushed_at": "2026-12-01T18:05:03Z",
+      "created_at": "2026-11-10T03:50:38Z",
+      "pushed_at": "2026-12-03T22:58:13Z",
       "why_it_matters": {
-        "es": "Suite de oficina open source con editores de Word, Excel y PowerPoint en el navegador que incluye un servidor MCP, permitiendo a agentes de IA como Claude o Codex crear y editar archivos de Office reales directamente desde sus flujos de trabajo.",
-        "en": "Open-source office suite with Word, Excel, and PowerPoint editors in the browser that includes an MCP server, allowing AI agents like Claude or Codex to create and edit real Office files directly from their workflows."
+        "es": "Linger es un agente personal de código abierto que funciona completamente en local en Macs y PCs de consumo. Utiliza un motor de inferencia eficiente (PolyStrata) para ejecutar modelos de 125B parámetros en GPUs de 12 GB, ofreciendo una alternativa privada y sin costes de tokens a los asistentes de IA en la nube.",
+        "en": "Linger is an open-source personal agent that runs fully locally on consumer Macs and PCs. It uses an efficient inference engine (PolyStrata) to run 125B parameter models on 12 GB GPUs, offering a private, token-free alternative to cloud-based AI assistants."
       }
     },
     {
-      "id": "tangency-labs/solidcraft",
-      "repoKey": "tangency-labs/solidcraft",
-      "name": "solidcraft",
-      "full_name": "tangency-labs/solidcraft",
-      "link": "https://github.com/tangency-labs/solidcraft",
-      "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-      "language": "Rust",
-      "stars": 19633,
-      "stars_today": 153,
-      "stars_per_day_estimate": 153.1291371333211,
+      "id": "ChanMeng666/archlang",
+      "repoKey": "ChanMeng666/archlang",
+      "name": "archlang",
+      "full_name": "ChanMeng666/archlang",
+      "link": "https://github.com/ChanMeng666/archlang",
+      "description": "Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned plan (SVG, DXF, PDF) and tells it what's wrong. Open source, MIT.",
+      "language": "TypeScript",
+      "stars": 214,
+      "stars_today": 97,
+      "stars_per_day_estimate": 97.06924947221029,
       "trend_basis": "observed_about_24h",
-      "trend_score": 10.267131191678153,
+      "trend_score": 9.614861160921217,
       "default_branch": "main",
-      "created_at": "2026-10-07T18:57:48Z",
-      "pushed_at": "2026-12-02T22:55:36Z",
+      "created_at": "2026-06-24T14:26:42Z",
+      "pushed_at": "2026-12-03T22:54:33Z",
       "why_it_matters": {
-        "es": "Aplicación CAD paramétrica 3D open source escrita en Rust puro que permite modelar sólidos con una línea de tiempo de características y ofrece un servidor MCP integrado para que los agentes de IA puedan generar y modificar modelos 3D.",
-        "en": "Open-source parametric 3D CAD application written in pure Rust that allows modeling solids with a feature timeline and offers an integrated MCP server for AI agents to generate and modify 3D models."
+        "es": "ArchLang es un DSL de código abierto para planos arquitectónicos que compila archivos .arch a SVG, DXF o PDF. Está diseñado para ser escrito por agentes de IA, permitiendo que los LLMs generen planos precisos y validados geométricamente, con soporte para MCP y VS Code.",
+        "en": "ArchLang is an open-source DSL for architectural floor plans that compiles .arch files to SVG, DXF, or PDF. It is designed to be written by AI agents, allowing LLMs to generate precise, geometrically validated plans, with support for MCP and VS Code."
       }
     },
     {
-      "id": "NousResearch/hermes-agent",
-      "repoKey": "NousResearch/hermes-agent",
-      "name": "hermes-agent",
-      "full_name": "NousResearch/hermes-agent",
-      "link": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "stars": 267794,
-      "stars_today": 274,
-      "stars_per_day_estimate": 274.23126519300644,
+      "id": "w01fb0ss/PiBot",
+      "repoKey": "w01fb0ss/PiBot",
+      "name": "PiBot",
+      "full_name": "w01fb0ss/PiBot",
+      "link": "https://github.com/w01fb0ss/PiBot",
+      "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
+      "language": "TypeScript",
+      "stars": 829,
+      "stars_today": 27,
+      "stars_per_day_estimate": 27.01927562628534,
       "trend_basis": "observed_about_24h",
-      "trend_score": 11.104372046681576,
+      "trend_score": 7.755054056827795,
       "default_branch": "main",
-      "created_at": "2025-07-22T22:22:28Z",
-      "pushed_at": "2026-12-02T23:00:54Z",
+      "created_at": "2026-11-21T06:54:24Z",
+      "pushed_at": "2026-12-03T16:37:05Z",
       "why_it_matters": {
-        "es": "Agente de IA auto-mejorable de Nous Research con un bucle de aprendizaje integrado que crea habilidades desde la experiencia, mejora durante el uso y busca en conversaciones pasadas, compatible con múltiples proveedores de modelos y plataformas de mensajería.",
-        "en": "Self-improving AI agent from Nous Research with a built-in learning loop that creates skills from experience, improves during use, and searches past conversations, compatible with multiple model providers and messaging platforms."
+        "es": "PiBot es un agente de IA local-first que permite a un equipo de bots trabajar en tu propio equipo (macOS, Windows, Linux). Destaca por su enfoque de seguridad, donde cada paso arriesgado requiere aprobación, incluso desde una app móvil, y permite integrar agentes externos como Claude Code o Codex.",
+        "en": "PiBot is a local-first AI agent that allows a team of bots to work on your own computer (macOS, Windows, Linux). It stands out for its security focus, where every risky step requires approval, even from a mobile app, and allows integrating external agents like Claude Code or Codex."
       }
     }
   ],
   "developer_signals": [
     {
-      "id": "2128234738024366264",
-      "newsId": "2128234738024366264",
+      "id": "2128674703963312478",
+      "newsId": "2128674703963312478",
       "author": "zachlloydtweets",
       "source": "X · @zachlloydtweets",
-      "link": "https://x.com/zachlloydtweets/status/2128234738024366264",
-      "publishedAt": "2026-12-02T21:07:56.000Z",
+      "link": "https://x.com/zachlloydtweets/status/2128674703963312478",
+      "publishedAt": "2026-12-04T02:16:12.000Z",
       "topic": "ai_software",
       "contentType": "developer_signal",
-      "original_text": "This is a full deep dive of how our software factory works at Warp. Worth a read: https://t.co/hR13pMJsKP",
+      "original_text": "This is what factory engineering looks like:\n\nUse your agent conversations as data to find problems, ship improvements, and keep measuring. https://t.co/WSGlD8IKvn",
       "linkedUrls": [
-        "https://twitter.com/BHolmesDev/status/2128230520068915221"
-      ],
-      "public_metrics": {
-        "bookmark_count": 123,
-        "impression_count": 8201,
-        "like_count": 56,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 7
-      },
-      "utilityHint": 0,
-      "text": {
-        "es": "Ben Holmes de Warp comparte un análisis detallado de su 'fábrica de software', definida como código en un archivo factory.yaml. El pipeline incluye etapas de investigación, triaje, diseño, especificación, implementación, revisión de seguridad y revisión de código, con puntos de control humano en decisiones clave y la capacidad de los agentes para omitir revisiones en cambios de bajo riesgo.",
-        "en": "Ben Holmes from Warp shares a deep dive into their 'software factory', defined as code in a factory.yaml file. The pipeline includes stages for research, triage, design, spec, implementation, security-check, and code review, with human-in-the-loop checkpoints at key decisions and the ability for agents to skip reviews on low-risk changes."
-      }
-    },
-    {
-      "id": "2128184275874746566",
-      "newsId": "2128184275874746566",
-      "author": "rauchg",
-      "source": "X · @rauchg",
-      "link": "https://x.com/rauchg/status/2128184275874746566",
-      "publishedAt": "2026-12-02T17:47:25.000Z",
-      "topic": "ai_software",
-      "contentType": "developer_signal",
-      "original_text": "We’re shipping experimental native (Go) routes support in @nextjs to ease the transition into a more performant and predictable world. And the compiler is now much faster! https://t.co/03pDGFRIuQ",
-      "linkedUrls": [
-        "https://twitter.com/nextjs/status/2128180315495751734"
-      ],
-      "public_metrics": {
-        "bookmark_count": 64,
-        "impression_count": 38506,
-        "like_count": 553,
-        "quote_count": 5,
-        "reply_count": 60,
-        "retweet_count": 16
-      },
-      "utilityHint": 0,
-      "text": {
-        "es": "Guillermo Rauch anuncia el lanzamiento de Next.js 16.5, que incluye soporte experimental para rutas nativas en Go para facilitar la transición a un rendimiento más predecible. La versión también presenta compilaciones de Turbopack un 76% más rápidas en frío, un 38% menos memoria, caché entre despliegues y mejoras en el compilador.",
-        "en": "Guillermo Rauch announces the release of Next.js 16.5, which includes experimental support for native Go routes to ease the transition to more predictable performance. The version also features 76% faster cold Turbopack compiles, 38% less memory, cross-deployment caching, and compiler improvements."
-      }
-    },
-    {
-      "id": "2128284377268515188",
-      "newsId": "2128284377268515188",
-      "author": "simonw",
-      "source": "X · @simonw",
-      "link": "https://x.com/simonw/status/2128284377268515188",
-      "publishedAt": "2026-12-03T00:25:11.000Z",
-      "topic": "ai_general",
-      "contentType": "developer_signal",
-      "original_text": "Today's video is a demo of Datasette Charts - https://t.co/962oBYJDvI - the new charting library for Datasette which suggests charts automatically based on the shape of your data\nhttps://t.co/o4atsbQUfO",
-      "linkedUrls": [
-        "https://charts.datasette.io",
-        "https://www.youtube.com/watch?v=gRBVV3mzfgA"
+        "https://twitter.com/vikvang1/status/2128643431765565696"
       ],
       "public_metrics": {
         "bookmark_count": 36,
-        "impression_count": 10080,
-        "like_count": 61,
-        "quote_count": 2,
-        "reply_count": 44,
-        "retweet_count": 1
-      },
-      "utilityHint": 0,
-      "text": {
-        "es": "Simon Willison presenta Datasette Charts, una nueva librería de gráficos para Datasette que sugiere automáticamente tipos de gráficos (línea, barra, histograma, dispersión, mapa, etc.) basándose en la forma de los datos. La librería incluye un panel de 'gráficos sugeridos' en cada tabla, vista o consulta SQL, facilitando la visualización rápida de datos sin configuración manual.",
-        "en": "Simon Willison introduces Datasette Charts, a new charting library for Datasette that automatically suggests chart types (line, bar, histogram, scatter, map, etc.) based on the shape of the data. The library includes a 'suggested charts' panel on every table, view, or SQL query, facilitating quick data visualization without manual configuration."
-      }
-    },
-    {
-      "id": "2128193805446746423",
-      "newsId": "2128193805446746423",
-      "author": "rauchg",
-      "source": "X · @rauchg",
-      "link": "https://x.com/rauchg/status/2128193805446746423",
-      "publishedAt": "2026-12-02T18:25:17.000Z",
-      "topic": "ai_software",
-      "contentType": "developer_signal",
-      "original_text": "🆒 We shipped AI Gateway MCP tools in Vercel MCP (e.g.: 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚝𝚎𝚡𝚝 and 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚍𝚎𝚌𝚒𝚜𝚒𝚘𝚗).\n\nFor example, if your coding agent is connected to our MCP to read traces and logs, it can now also generate images.\n\nImagine how powerful this gets once MCP Events are widely deployed, getting callbacks on image/video generation, scheduling batch AI inference… 🤩",
-      "linkedUrls": [
-        "https://twitter.com/vercel_dev/status/2128191856177459309"
-      ],
-      "public_metrics": {
-        "bookmark_count": 77,
-        "impression_count": 18160,
-        "like_count": 165,
-        "quote_count": 1,
-        "reply_count": 42,
-        "retweet_count": 6
+        "impression_count": 2131,
+        "like_count": 26,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
       },
       "utilityHint": 2,
       "text": {
-        "es": "Guillermo Rauch anuncia que Vercel MCP ahora incluye herramientas de AI Gateway, permitiendo a los agentes de código conectados generar texto e imágenes, clasificar entradas y extraer datos estructurados de documentos directamente desde herramientas como Codex o Claude Code, sin necesidad de llamar a la API manualmente.",
-        "en": "Guillermo Rauch announces that Vercel MCP now includes AI Gateway tools, allowing connected coding agents to generate text and images, classify inputs, and extract structured data from documents directly from tools like Codex or Claude Code, without needing to call the API manually."
+        "es": "Sathvik de Warp comparte cómo utiliza las conversaciones de agentes como datos para encontrar problemas en su infraestructura de 'fábrica de software'. Al modelar los costes como distribuciones log-normales, puede identificar automáticamente ejecuciones atípicas (3σ) que revelan bugs en el harness o infraestructura, como llamadas de herramientas inestables o bucles de verificación.",
+        "en": "Sathvik from Warp shares how he uses agent conversations as data to find problems in his 'software factory' infrastructure. By modeling costs as log-normal distributions, he can automatically flag outlier runs (3σ) that reveal harness or infrastructure bugs, such as flaky tool calls or looping verification."
       }
     },
     {
-      "id": "2128313928493195622",
-      "newsId": "2128313928493195622",
-      "author": "steipete",
-      "source": "X · @steipete",
-      "link": "https://x.com/steipete/status/2128313928493195622",
-      "publishedAt": "2026-12-03T02:22:37.000Z",
+      "id": "2128588951602811012",
+      "newsId": "2128588951602811012",
+      "author": "rauchg",
+      "source": "X · @rauchg",
+      "link": "https://x.com/rauchg/status/2128588951602811012",
+      "publishedAt": "2026-12-03T20:35:27.000Z",
       "topic": "ai_software",
       "contentType": "developer_signal",
-      "original_text": "nature is healing https://t.co/NEeBuiy5ni",
+      "original_text": "I wrote up a field guide on surviving this cryptographic \"apocalypse\", and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies.\n\nAlso built and open sourced https://t.co/HGcPB1iDyM to check your post-quantum web readiness. https://t.co/Iwj3TsQusf",
       "linkedUrls": [
-        "https://twitter.com/build/status/2128274521883054094"
+        "https://ismywebsitepostquantum.vercel.app",
+        "https://x.com/i/article/2128489929978118144"
       ],
       "public_metrics": {
-        "bookmark_count": 25,
-        "impression_count": 26985,
-        "like_count": 575,
-        "quote_count": 1,
-        "reply_count": 31,
-        "retweet_count": 17
+        "bookmark_count": 1195,
+        "impression_count": 321112,
+        "like_count": 1560,
+        "quote_count": 41,
+        "reply_count": 103,
+        "retweet_count": 239
       },
-      "utilityHint": 0,
+      "utilityHint": 2,
       "text": {
-        "es": "Peter Steinberger reacciona a la noticia de que los modelos de OpenAI, incluida la familia GPT 6 (Astra, Sol 6.2), estarán disponibles en Grok Build. La integración permite a los usuarios de Grok Build elegir entre una variedad de modelos de terceros, ampliando las opciones de inferencia dentro de la plataforma.",
-        "en": "Peter Steinberger reacts to the news that OpenAI models, including the GPT 6 family (Astra, Sol 6.2), will be available in Grok Build. The integration allows Grok Build users to choose from a variety of third-party models, expanding inference options within the platform."
+        "es": "Guillermo Rauch (Vercel) publica una guía de campo para sobrevivir al 'apocalipsis' criptográfico y ha creado una herramienta de código abierto para comprobar la preparación postcuántica de tu sitio web. La herramienta evalúa el impacto en la web, los datos, la autenticación y las criptomonedas.",
+        "en": "Guillermo Rauch (Vercel) publishes a field guide to surviving the cryptographic 'apocalypse' and has built an open-source tool to check your website's post-quantum readiness. The tool assesses the impact on the web, data, authentication, and cryptocurrencies."
       }
     },
     {
-      "id": "2128252093400236223",
-      "newsId": "2128252093400236223",
-      "author": "rasbt",
-      "source": "X · @rasbt",
-      "link": "https://x.com/rasbt/status/2128252093400236223",
-      "publishedAt": "2026-12-02T22:16:54.000Z",
+      "id": "2128680354659831904",
+      "newsId": "2128680354659831904",
+      "author": "HamelHusain",
+      "source": "X · @HamelHusain",
+      "link": "https://x.com/HamelHusain/status/2128680354659831904",
+      "publishedAt": "2026-12-04T02:38:40.000Z",
       "topic": "ai_general",
       "contentType": "developer_signal",
-      "original_text": "The one issue I have with RSI discussion is that it assumes once someone reached RSI, it's game over for the other labs.\n\nBut RSI doesn't automatically mean faster progress and better models. RSI only helps if it beats today's AI-assisted human engineers. And even then, you are likely bottlenecked by compute. That is, you can only run so many experiments in parallel.\n\nIn other words, a lab without RSI but with more compute and strong engineers could still catch up to (or even outpace) an RSI lab with less compute.",
+      "original_text": "It's important to look at least one trace before relying on an AI benchmark, because it always reveals important information.\n\nHere, @xeophon and I show a real trace from DeepSWE, and how it radically changed our understanding of the benchmark.",
       "linkedUrls": [
-        "https://twitter.com/dwarkesh_sp/status/2128219050711134683"
+        "https://x.com/HamelHusain/status/2128680354659831904/video/1",
+        "https://twitter.com/HamelHusain/status/2127969054787084687"
       ],
       "public_metrics": {
-        "bookmark_count": 66,
-        "impression_count": 22552,
-        "like_count": 252,
-        "quote_count": 6,
+        "bookmark_count": 18,
+        "impression_count": 2467,
+        "like_count": 19,
+        "quote_count": 3,
+        "reply_count": 15,
+        "retweet_count": 0
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Hamel Husain y xeophon muestran una traza real del benchmark DeepSWE, demostrando cómo examinar al menos una traza antes de confiar en un benchmark de IA revela información crucial. Este análisis cambió radicalmente su comprensión del benchmark, destacando la importancia de la auditoría de trayectorias de agentes.",
+        "en": "Hamel Husain and xeophon show a real trace from the DeepSWE benchmark, demonstrating how examining at least one trace before relying on an AI benchmark reveals crucial information. This analysis radically changed their understanding of the benchmark, highlighting the importance of auditing agent trajectories."
+      }
+    },
+    {
+      "id": "2128653093068042563",
+      "newsId": "2128653093068042563",
+      "author": "simonw",
+      "source": "X · @simonw",
+      "link": "https://x.com/simonw/status/2128653093068042563",
+      "publishedAt": "2026-12-04T00:50:20.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "Today's Datasette video shows the new create table / alter table / insert row / update row UI, plus how to configure foreign keys and many-to-many relationships between tables\n\nIt starts with \"uvx --pre datasette sightings.db --create --root\" - no install needed https://t.co/oRpGQisvrJ",
+      "linkedUrls": [
+        "https://www.youtube.com/watch?v=i3dfR7xm3iI"
+      ],
+      "public_metrics": {
+        "bookmark_count": 16,
+        "impression_count": 11015,
+        "like_count": 43,
+        "quote_count": 0,
         "reply_count": 49,
-        "retweet_count": 18
+        "retweet_count": 2
       },
       "utilityHint": 0,
       "text": {
-        "es": "Sebastian Raschka argumenta que alcanzar la Recursión de IA (RSI) no significa automáticamente un progreso más rápido o mejores modelos. Señala que RSI solo es útil si supera a los ingenieros humanos asistidos por IA actuales y que el cuello de botella suele ser la capacidad de cómputo, por lo que un laboratorio con más cómputo e ingenieros fuertes podría superar a uno con RSI pero menos recursos.",
-        "en": "Sebastian Raschka argues that reaching Recursion of AI (RSI) does not automatically mean faster progress or better models. He notes that RSI is only useful if it beats current AI-assisted human engineers and that the bottleneck is often compute capacity, so a lab with more compute and strong engineers could outpace one with RSI but fewer resources."
+        "es": "Simon Willison presenta un nuevo vídeo de Datasette que muestra la interfaz para crear tablas, alterar tablas e insertar o actualizar filas. También explica cómo configurar claves foráneas y relaciones muchos-a-muchos entre tablas, todo sin necesidad de instalación previa gracias a uvx.",
+        "en": "Simon Willison presents a new Datasette video showing the UI for creating tables, altering tables, and inserting or updating rows. He also explains how to configure foreign keys and many-to-many relationships between tables, all without prior installation thanks to uvx."
+      }
+    },
+    {
+      "id": "2128552523883852268",
+      "newsId": "2128552523883852268",
+      "author": "HamelHusain",
+      "source": "X · @HamelHusain",
+      "link": "https://x.com/HamelHusain/status/2128552523883852268",
+      "publishedAt": "2026-12-03T18:10:42.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "The most common errors in AI Benchmarks @xeophon found after 10k+ hours auditing them.  (These have been recently found in popular benchmarks)\n\n1. Grader not properly sandboxed from model to prevent cheating like overwriting the grader.\n\n2. Using a neutered harness or harness inappropriate for a model.\n\n3. Locked down / constrained internet access to prevent looking up the answer.",
+      "linkedUrls": [
+        "https://x.com/HamelHusain/status/2128552523883852268/video/1",
+        "https://twitter.com/HamelHusain/status/2127969054787084687"
+      ],
+      "public_metrics": {
+        "bookmark_count": 55,
+        "impression_count": 4528,
+        "like_count": 66,
+        "quote_count": 3,
+        "reply_count": 37,
+        "retweet_count": 11
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Hamel Husain enumera los errores más comunes en benchmarks de IA encontrados por xeophon tras más de 10.000 horas de auditoría: 1) el grader no está aislado del modelo, permitiendo trampas; 2) se utiliza un harness inadecuado o limitado para el modelo; 3) el acceso a internet está restringido para evitar buscar la respuesta.",
+        "en": "Hamel Husain lists the most common errors in AI benchmarks found by xeophon after 10,000+ hours of auditing: 1) the grader is not properly sandboxed from the model, allowing cheating; 2) a neutered or inappropriate harness is used for the model; 3) internet access is locked down to prevent looking up the answer."
+      }
+    },
+    {
+      "id": "2128536494264713347",
+      "newsId": "2128536494264713347",
+      "author": "steveruizok",
+      "source": "X · @steveruizok",
+      "link": "https://x.com/steveruizok/status/2128536494264713347",
+      "publishedAt": "2026-12-03T17:07:01.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "🚀 tldraw offline is now tldraw office\n\nHost a multiplayer server, invite your team and your AI agents, collaborate on the canvas, and hack the shit out of the app if you want https://t.co/PByaN6usME",
+      "linkedUrls": [
+        "https://twitter.com/tldraw/status/2128534236319937008"
+      ],
+      "public_metrics": {
+        "bookmark_count": 40,
+        "impression_count": 4458,
+        "like_count": 94,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 3
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "tldraw lanza 'tldraw office', un pizarra compartida para humanos y agentes de IA. Permite alojar un servidor multiusuario, invitar a tu equipo y a tus agentes para colaborar en el lienzo, y personalizar la aplicación con tus propios agentes. Es una herramienta útil para visualizar el trabajo colaborativo entre humanos y bots.",
+        "en": "tldraw launches 'tldraw office', a shared whiteboard for humans and AI agents. It allows hosting a multiplayer server, inviting your team and your agents to collaborate on the canvas, and hacking the app with your own agents. It is a useful tool for visualizing collaborative work between humans and bots."
+      }
+    },
+    {
+      "id": "2128508053469221212",
+      "newsId": "2128508053469221212",
+      "author": "midudev",
+      "source": "X · @midudev",
+      "link": "https://x.com/midudev/status/2128508053469221212",
+      "publishedAt": "2026-12-03T15:14:00.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "¡Next.js ahora soporta Go! Desde la versión 16.5 puedes crear rutas de API en este lenguaje.\n\nPerfecto para cargas grandes o si necesitas muchas peticiones por minuto. Creas un 𝚛𝚘𝚞𝚝𝚎.𝚐𝚘 y listo.\n\nPor ahora está en experimental y hay que activarlo. https://t.co/wHrcdrhDOQ",
+      "linkedUrls": [
+        "https://x.com/midudev/status/2128508053469221212/photo/1"
+      ],
+      "public_metrics": {
+        "bookmark_count": 83,
+        "impression_count": 19352,
+        "like_count": 520,
+        "quote_count": 3,
+        "reply_count": 14,
+        "retweet_count": 32
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "Miguel Ángel Durán anuncia que Next.js ahora soporta Go a partir de la versión 16.5. Los desarrolladores pueden crear rutas de API en Go creando un archivo route.go, una función experimental que requiere activación explícita. Esto es útil para cargas grandes o cuando se necesitan muchas peticiones por minuto.",
+        "en": "Miguel Ángel Durán announces that Next.js now supports Go starting from version 16.5. Developers can create API routes in Go by creating a route.go file, an experimental feature that requires explicit activation. This is useful for large loads or when many requests per minute are needed."
       }
     }
   ],
   "editorial_stats": {
     "topics": {
-      "apple": 2,
-      "ai_software": 1,
+      "apple": 1,
+      "ai_software": 2,
       "ai_general": 0,
-      "tech": 3
+      "tech": 2
     }
   }
 }
