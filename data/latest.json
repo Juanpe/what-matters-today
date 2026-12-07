@@ -1,288 +1,324 @@
 {
   "schema_version": 22,
-  "edition_id": "wmt-2026-12-05",
-  "date": "2026-12-05",
+  "edition_id": "wmt-2026-12-07",
+  "date": "2026-12-07",
   "daily_summary": {
-    "es": "TSMC amplía su inversión en Arizona, Apple avanza en cifrado postcuántico y un nuevo LLM de 177B demuestra que la IA de frontera puede ejecutarse en un iPhone.",
-    "en": "TSMC expands its Arizona investment, Apple advances post-quantum encryption, and a new 177B LLM demonstrates that frontier AI can run on an iPhone."
+    "es": "Apple reestructura su calendario de lanzamientos y explora materiales biodegradables, mientras OpenAI y Anthropic alertan sobre vulnerabilidades criptográficas y Tidal elimina 29 millones de canciones generadas por IA.",
+    "en": "Apple restructures its launch calendar and explores biodegradable materials, while OpenAI and Anthropic warn about cryptographic vulnerabilities and Tidal removes 29 million AI-generated songs."
   },
   "topic_summaries": {
     "apple": {
-      "es": "TSMC añade 100.000 millones de dólares a su planta de Arizona para Apple, mientras Apple Music llega como app nativa a BMW y Mini. Además, se detalla el despliegue de cifrado postcuántico en iMessage y otros servicios.",
-      "en": "TSMC adds $100 billion to its Arizona plant for Apple, while Apple Music arrives as a native app in BMW and Mini vehicles. Additionally, the rollout of post-quantum encryption in iMessage and other services is detailed."
+      "es": "Apple planea mover los modelos de entrada a la primavera para estabilizar ingresos y está probando un material de micelio para fundas. Además, macOS 27.3 introducirá un control de acceso a disco más granular.",
+      "en": "Apple plans to move entry-level models to spring to stabilize revenue and is testing a mycelium material for cases. Additionally, macOS 27.3 will introduce more granular disk access controls."
     },
     "ai_software": {
-      "es": "Un LLM de 177B parámetros logra ejecutar 1M de contexto en un iPhone gracias a la cuantización agresiva. También se exploran los límites de la IA en criptografía y la seguridad del código generado por agentes.",
-      "en": "A 177B parameter LLM achieves 1M context on an iPhone thanks to aggressive quantization. The limits of AI in cryptography and the security of agent-generated code are also explored."
+      "es": "GitHub añade actividad de pull requests a la API de métricas de Copilot. OpenCode v2.4.5 mejora la resiliencia de los servidores MCP, y se publica CoRe, un modelo que unifica comprensión y generación.",
+      "en": "GitHub adds pull request activity to the Copilot metrics API. OpenCode v2.4.5 improves MCP server resilience, and CoRe is published, a model that unifies understanding and generation."
     },
     "ai_general": {
-      "es": "Se debate el equilibrio entre la asistencia y la autonomía de la IA en el servicio al cliente, con predicciones de Gartner sobre la resolución automática de incidencias comunes.",
-      "en": "The balance between AI assistance and autonomy in customer service is debated, with Gartner predictions on the automatic resolution of common issues."
+      "es": "OpenAI y Anthropic publican una declaración conjunta sobre debilidades en la criptografía actual y apoyan la adopción de estándares post-cuánticos. Tidal elimina 29 millones de canciones de IA de su plataforma.",
+      "en": "OpenAI and Anthropic publish a joint statement on weaknesses in current cryptography and support the adoption of post-quantum standards. Tidal removes 29 million AI songs from its platform."
     },
     "tech": {
-      "es": "Chamberlain actualiza sus términos para permitir el uso de datos de video en IA sin opción de revocación permanente. YouTube restringe la música generada por IA en sus ingresos por suscripción.",
-      "en": "Chamberlain updates its terms to allow the use of video data for AI without a permanent opt-out option. YouTube restricts AI-generated music in its subscription revenue."
+      "es": "Tidal se posiciona como refugio frente al contenido musical generado por IA. OpenAI retirará la app ChatGPT Classic a finales de enero de 2027.",
+      "en": "Tidal positions itself as a haven from AI-generated music content. OpenAI will retire the ChatGPT Classic app at the end of January 2027."
     }
   },
   "summary": {
     "apple": {
-      "es": "TSMC añade 100.000 millones de dólares a su planta de Arizona para Apple, mientras Apple Music llega como app nativa a BMW y Mini. Además, se detalla el despliegue de cifrado postcuántico en iMessage y otros servicios.",
-      "en": "TSMC adds $100 billion to its Arizona plant for Apple, while Apple Music arrives as a native app in BMW and Mini vehicles. Additionally, the rollout of post-quantum encryption in iMessage and other services is detailed."
+      "es": "Apple planea mover los modelos de entrada a la primavera para estabilizar ingresos y está probando un material de micelio para fundas. Además, macOS 27.3 introducirá un control de acceso a disco más granular.",
+      "en": "Apple plans to move entry-level models to spring to stabilize revenue and is testing a mycelium material for cases. Additionally, macOS 27.3 will introduce more granular disk access controls."
     },
     "ai_software": {
-      "es": "Un LLM de 177B parámetros logra ejecutar 1M de contexto en un iPhone gracias a la cuantización agresiva. También se exploran los límites de la IA en criptografía y la seguridad del código generado por agentes.",
-      "en": "A 177B parameter LLM achieves 1M context on an iPhone thanks to aggressive quantization. The limits of AI in cryptography and the security of agent-generated code are also explored."
+      "es": "GitHub añade actividad de pull requests a la API de métricas de Copilot. OpenCode v2.4.5 mejora la resiliencia de los servidores MCP, y se publica CoRe, un modelo que unifica comprensión y generación.",
+      "en": "GitHub adds pull request activity to the Copilot metrics API. OpenCode v2.4.5 improves MCP server resilience, and CoRe is published, a model that unifies understanding and generation."
     },
     "ai_general": {
-      "es": "Se debate el equilibrio entre la asistencia y la autonomía de la IA en el servicio al cliente, con predicciones de Gartner sobre la resolución automática de incidencias comunes.",
-      "en": "The balance between AI assistance and autonomy in customer service is debated, with Gartner predictions on the automatic resolution of common issues."
+      "es": "OpenAI y Anthropic publican una declaración conjunta sobre debilidades en la criptografía actual y apoyan la adopción de estándares post-cuánticos. Tidal elimina 29 millones de canciones de IA de su plataforma.",
+      "en": "OpenAI and Anthropic publish a joint statement on weaknesses in current cryptography and support the adoption of post-quantum standards. Tidal removes 29 million AI songs from its platform."
     },
     "tech": {
-      "es": "Chamberlain actualiza sus términos para permitir el uso de datos de video en IA sin opción de revocación permanente. YouTube restringe la música generada por IA en sus ingresos por suscripción.",
-      "en": "Chamberlain updates its terms to allow the use of video data for AI without a permanent opt-out option. YouTube restricts AI-generated music in its subscription revenue."
+      "es": "Tidal se posiciona como refugio frente al contenido musical generado por IA. OpenAI retirará la app ChatGPT Classic a finales de enero de 2027.",
+      "en": "Tidal positions itself as a haven from AI-generated music content. OpenAI will retire the ChatGPT Classic app at the end of January 2027."
     }
   },
   "top_stories": [
     {
-      "id": "evt_11701d5dc5a09253",
+      "id": "evt_dacbcbc6736b3df4",
       "title": {
-        "es": "TSMC añade 100.000 millones de dólares a su planta de Arizona para Apple",
-        "en": "TSMC adds $100 billion to its Arizona plant for Apple"
+        "es": "Apple moverá los lanzamientos de gama de entrada a la primavera de 2027",
+        "en": "Apple to move entry-level launches to spring 2027"
       },
       "body": {
-        "es": "TSMC está expandiendo su inversión en la instalación de Arizona añadiendo 100.000 millones de dólares para ampliar la producción. La planta, anunciada en 2022, fabrica procesadores de 3nm para Apple, aunque el ensamblaje final sigue en Taiwán. Esta inversión masiva busca asegurar el suministro de chips a largo plazo en EE. UU.",
-        "en": "TSMC is expanding its investment in the Arizona facility by adding $100 billion to further expand production. The plant, announced in 2022, manufactures 3nm processors for Apple, although final assembly remains in Taiwan. This massive investment aims to secure long-term chip supply in the US."
+        "es": "Apple cambiará su calendario de lanzamientos para 2027, trasladando los modelos de entrada como el iPhone 18e y el MacBook Air a la primavera, mientras mantiene los modelos premium en otoño. El objetivo es asegurar un flujo de ingresos más estable entre trimestres, evitando los picos estacionales habituales. Esto podría significar un ciclo de actualización más constante para los usuarios que buscan dispositivos asequibles.",
+        "en": "Apple will change its launch schedule for 2027, moving entry-level models like the iPhone 18e and MacBook Air to spring, while keeping premium models in the fall. The goal is to ensure a steadier revenue stream across quarters, avoiding the usual seasonal spikes. This could mean a more consistent update cycle for users looking for affordable devices."
       },
-      "newsId": "evt_11701d5dc5a09253",
-      "storyKey": "evt_11701d5dc5a09253",
+      "newsId": "evt_dacbcbc6736b3df4",
+      "storyKey": "evt_dacbcbc6736b3df4",
       "topic": "apple",
       "source": "AppleInsider",
-      "link": "https://appleinsider.com/articles/26/12/04/tsmc-arizona-fab-is-supplying-100-million-chips-in-a-year-for-apple",
-      "image": "https://photos5.appleinsider.com/gallery/51787-102628-tsmc-xl.jpg",
-      "score": 8.35,
-      "publishedAt": "2026-12-04T22:35:37.000Z",
+      "link": "https://appleinsider.com/articles/26/12/06/budget-product-line-launches-will-be-early-2027-priorities-for-apple",
+      "image": "https://media.appleinsider.com/gallery/70153-147866-iPhone-17e-pink-back-held-xl.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-12-06T15:21:00.000Z",
       "evidence": [
         {
-          "claim": "TSMC is expanding its investment in the Arizona facility by adding $100 billion to further expand production.",
-          "source": "37c6bd15e8f7d7ff"
+          "claim": "Apple is moving entry model releases to the spring and keeping premium iPhone models in the fall.",
+          "source": "0f136f55d6943e97"
         },
         {
-          "claim": "President Trump claims the TSMC investment is five times greater than the Manhattan Project, the Panama Canal, the Hoover Dam, the Pentagon, and the Empire State Building combined.",
-          "source": "37c6bd15e8f7d7ff"
-        },
-        {
-          "claim": "The Arizona plant was announced in 2022 with the company increasing its investment from $12 billion to $40 billion for the new factory's development.",
-          "source": "37c6bd15e8f7d7ff"
+          "claim": "Apple's launch schedule is changing to ensure a steady revenue stream quarter-over-quarter.",
+          "source": "0f136f55d6943e97"
         }
       ],
       "sources": [
         {
           "name": "AppleInsider",
-          "link": "https://appleinsider.com/articles/26/12/04/tsmc-arizona-fab-is-supplying-100-million-chips-in-a-year-for-apple"
+          "link": "https://appleinsider.com/articles/26/12/06/budget-product-line-launches-will-be-early-2027-priorities-for-apple"
         }
       ],
       "what_changed": []
     },
     {
-      "id": "evt_9faf7931d798b297",
+      "id": "evt_faa23a298c72a097",
       "title": {
-        "es": "Apple ya ha implementado cifrado postcuántico en iMessage y otros servicios",
-        "en": "Apple has already implemented post-quantum encryption in iMessage and other services"
+        "es": "OpenAI y Anthropic alertan sobre debilidades en la criptografía actual",
+        "en": "OpenAI and Anthropic warn about weaknesses in current cryptography"
       },
       "body": {
-        "es": "Apple ha desplegado el protocolo PQ3 en iMessage desde 2024 y está expandiendo las protecciones cuánticas a macOS, iOS y watchOS con las actualizaciones de 2025. Sin embargo, FaceTime, AirDrop y Find My aún no cuentan con esta seguridad. La empresa apunta a completar la implementación en todos sus servicios dentro de un año.",
-        "en": "Apple has deployed the PQ3 protocol in iMessage since 2024 and is expanding quantum protections to macOS, iOS, and watchOS with 2025 updates. However, FaceTime, AirDrop, and Find My do not yet have this security. The company aims to complete the implementation across its services within a year."
+        "es": "OpenAI y Anthropic han publicado una declaración conjunta informando sobre debilidades en la criptografía utilizada actualmente en línea. Ambas empresas apoyan una adopción más rápida de los estándares post-cuánticos de NIST, que según ellas no se ven afectados por estas vulnerabilidades. Esta colaboración entre competidores subraya la urgencia de migrar a protocolos más seguros ante la evolución de las amenazas.",
+        "en": "OpenAI and Anthropic have published a joint statement reporting weaknesses in cryptography currently used online. Both companies support faster adoption of NIST's post-quantum standards, which they say are unaffected by these vulnerabilities. This collaboration between competitors underscores the urgency of migrating to safer protocols in the face of evolving threats."
       },
-      "newsId": "evt_9faf7931d798b297",
-      "storyKey": "evt_9faf7931d798b297",
+      "newsId": "evt_faa23a298c72a097",
+      "storyKey": "evt_faa23a298c72a097",
       "topic": "tech",
-      "source": "AppleInsider",
-      "link": "https://appleinsider.com/articles/26/12/04/where-and-how-apple-has-already-implemented-post-quantum-encryption",
-      "image": "https://photos5.appleinsider.com/gallery/67742-142767-Apple-app-icons-swirl-xl.jpg",
-      "score": 8.35,
-      "publishedAt": "2026-12-04T17:20:25.000Z",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?fit=fill&h=900&w=1600",
+      "score": 7.65,
+      "publishedAt": "2026-12-05T09:00:00.000Z",
       "evidence": [
         {
-          "claim": "Apple has implemented post-quantum encryption in iMessage since 2024.",
-          "source": "14edb8ad93f25019"
+          "claim": "OpenAI and Anthropic report weaknesses in some cryptography used online.",
+          "source": "953b4570c11fa780"
         },
         {
-          "claim": "Apple's post-quantum encryption is used in various services and platforms, including macOS, iOS, and watchOS.",
-          "source": "14edb8ad93f25019"
-        },
-        {
-          "claim": "Post-quantum encryption is not yet implemented in FaceTime, AirDrop, and Find My.",
-          "source": "14edb8ad93f25019"
-        },
-        {
-          "claim": "Apple is aiming to implement post-quantum encryption across its services within a year.",
-          "source": "14edb8ad93f25019"
-        },
-        {
-          "claim": "Apple's PQ3 protocol is specifically used for iMessage and not for other services.",
-          "source": "14edb8ad93f25019"
+          "claim": "OpenAI and Anthropic support faster adoption of NIST’s post-quantum standards.",
+          "source": "953b4570c11fa780"
         }
       ],
       "sources": [
         {
-          "name": "AppleInsider",
-          "link": "https://appleinsider.com/articles/26/12/04/where-and-how-apple-has-already-implemented-post-quantum-encryption"
+          "name": "OpenAI",
+          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         }
       ],
       "what_changed": []
     },
     {
-      "id": "evt_65f85b29c0161083",
+      "id": "evt_dee6cfcaa16b05d0",
       "title": {
-        "es": "Chamberlain otorga una licencia permanente a sus datos para entrenar IA",
-        "en": "Chamberlain grants a permanent license to your data for AI training"
+        "es": "Tidal eliminará 29 millones de canciones generadas por IA",
+        "en": "Tidal to remove 29 million AI-generated songs"
       },
       "body": {
-        "es": "Los nuevos términos de servicio de Chamberlain permiten usar datos de video de los dispositivos myQ para entrenar modelos de IA. Aunque los usuarios pueden desactivar las funciones de IA, la licencia otorgada no se revoca, lo que genera preocupación sobre la privacidad. La empresa también ha aumentado las tarifas de suscripción sin 30 días de aviso.",
-        "en": "Chamberlain's new terms of service allow the use of video data from myQ devices to train AI models. Although users can disable AI features, the granted license is not revoked, raising privacy concerns. The company has also increased subscription rates without 30 days' notice."
+        "es": "Tidal está a punto de eliminar 29 millones de canciones generadas por IA de su plataforma y prohibirá futuras subidas de este tipo. La plataforma busca posicionarse como un refugio seguro frente al exceso de contenido sintético, priorizando la música humana. Esta medida podría definir nuevos estándares de calidad y autenticidad en la industria musical digital.",
+        "en": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads of this type. The platform aims to position itself as a safe haven from synthetic content excess, prioritizing human music. This move could set new standards for quality and authenticity in the digital music industry."
       },
-      "newsId": "evt_65f85b29c0161083",
-      "storyKey": "evt_65f85b29c0161083",
+      "newsId": "evt_dee6cfcaa16b05d0",
+      "storyKey": "evt_dee6cfcaa16b05d0",
       "topic": "tech",
-      "source": "The Verge",
-      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?crop=0,23.821989528796,100,52.356020942408&quality=90&strip=all",
-      "score": 8.35,
-      "publishedAt": "2026-12-04T23:32:35.000Z",
+      "source": "Wired",
+      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+      "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/191:100/w_1280,c_limit/GettyImages-1245691514.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-12-06T12:00:00.000Z",
       "evidence": [
         {
-          "claim": "Chamberlain may use your video data to train AI.",
-          "source": "5ec6da046ebab9fe"
-        },
-        {
-          "claim": "Chamberlain's new Terms of Service do not allow customers to opt out of data usage for AI features permanently.",
-          "source": "5ec6da046ebab9fe"
-        },
-        {
-          "claim": "Chamberlain has made other changes to its Terms of Service, including increased subscription rates without 30 days' notice and banning third-party integrations.",
-          "source": "5ec6da046ebab9fe"
+          "claim": "Tidal is removing 29 million AI-generated songs from its platform.",
+          "source": "17f15172d80142d8"
         }
       ],
       "sources": [
         {
-          "name": "The Verge",
-          "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+          "name": "Wired",
+          "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop"
         }
       ],
       "what_changed": []
     },
     {
-      "id": "evt_04778f89a4d25493",
+      "id": "evt_3c0f70d563b3b257",
       "title": {
-        "es": "La IA amplía los límites criptoanalíticos del cifrado AEGIS-128L",
-        "en": "AI expands the cryptanalytic frontiers of AEGIS-128L encryption"
+        "es": "macOS 27.3 permitirá limitar el acceso a disco a carpetas específicas",
+        "en": "macOS 27.3 will allow limiting disk access to specific folders"
       },
       "body": {
-        "es": "Investigadores han utilizado IA para mejorar el margen de seguridad del cifrado estándar AEGIS-128L. Los nuevos ataques basados en IA penetraron más en el cifrado que el trabajo previo publicado y requirieron solo una fracción de los datos. Esto sugiere que la IA está redefiniendo los límites de la criptografía moderna.",
-        "en": "Researchers have used AI to improve the safety margin of the standard AEGIS-128L cipher. The new AI-based attacks penetrated deeper into the cipher than previously published work and required only a fraction of the data. This suggests that AI is redefining the limits of modern cryptography."
+        "es": "Apple está rediseñando el Acceso Total al Disco en macOS 27.3 para permitir a los usuarios limitar las aplicaciones a carpetas específicas, en lugar de otorgar acceso a todo el sistema. Este cambio, impulsado en parte por la aparición de agentes de IA que requieren permisos amplios, incluye un nuevo indicador permanente en la barra de menús. Mejora significativamente la privacidad y el control granular en el ecosistema Mac.",
+        "en": "Apple is overhauling Full Disk Access in macOS 27.3 to allow users to limit apps to specific folders, rather than granting access to the entire system. This change, partly driven by the emergence of AI agents requiring broad permissions, includes a new permanent indicator in the menu bar. It significantly improves privacy and granular control in the Mac ecosystem."
       },
-      "newsId": "evt_04778f89a4d25493",
-      "storyKey": "evt_04778f89a4d25493",
-      "topic": "ai_software",
-      "source": "Meta Engineering",
-      "link": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
-      "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Using-AI-to-Expand-the-Cryptanalytic-Frontiers-of-AGEIS-128L-image-1.jpg",
-      "score": 8.35,
-      "publishedAt": "2026-12-02T18:00:15.000Z",
+      "newsId": "evt_3c0f70d563b3b257",
+      "storyKey": "evt_3c0f70d563b3b257",
+      "topic": "apple",
+      "source": "9to5Mac",
+      "link": "https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
+      "score": 7.65,
+      "publishedAt": "2026-12-05T18:00:48.000Z",
       "evidence": [
         {
-          "claim": "AI was used to improve the safety margin of AEGIS-128L.",
-          "source": "0cb4635f86419f21"
+          "claim": "Apple is overhauling Full Disk Access in macOS 27.3 to allow limiting apps to specific folders.",
+          "source": "9fc7583ce3cc511e"
         },
         {
-          "claim": "The new AI-based attacks on AEGIS-128L went further into the cipher than previous work.",
-          "source": "0cb4635f86419f21"
+          "claim": "Apple's decision to overhaul Full Disk Access is influenced by AI agents like Meta’s Muse.",
+          "source": "9fc7583ce3cc511e"
         }
       ],
       "sources": [
         {
-          "name": "Meta Engineering",
-          "link": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l"
+          "name": "9to5Mac",
+          "link": "https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained"
         }
       ],
       "what_changed": []
     },
     {
-      "id": "evt_038ecd9357803ea1",
+      "id": "evt_cb1a609abb3b5fac",
       "title": {
-        "es": "Apple Music se lanza como app nativa en vehículos BMW y Mini",
-        "en": "Apple Music launches as a native app in BMW and Mini vehicles"
+        "es": "Apple explora un material de micelio para sus fundas",
+        "en": "Apple explores mycelium material for its cases"
       },
       "body": {
-        "es": "Apple Music ahora puede descargarse como una app nativa en aproximadamente dos millones de vehículos BMW y Mini compatibles. Los suscriptores pueden iniciar sesión con su cuenta de Apple y transmitir audio directamente a través del sistema del coche, sin necesidad de un iPhone conectado. La integración incluye recomendaciones personalizadas y radio en vivo.",
-        "en": "Apple Music can now be downloaded as a native app in around two million compatible BMW and Mini vehicles. Subscribers can sign in with their Apple Account and stream audio directly through the car's system, without needing a connected iPhone. The integration includes personalized recommendations and live radio."
+        "es": "Apple está en las primeras etapas de explorar un nuevo material basado en micelio para las fundas de iPhone, que ofrece una sensación similar al cuero real. Este material es biodegradable y se alinea con los objetivos ambientales de la empresa, que ya discontinuó los accesorios de cuero. Según Mark Gurman, Apple también podría considerarlo para otros accesorios más allá de las fundas.",
+        "en": "Apple is in the early stages of exploring a new mycelium-based material for iPhone cases, which offers a feel similar to real leather. This material is biodegradable and aligns with the company's environmental goals, which led it to discontinue leather accessories. According to Mark Gurman, Apple might also consider it for other accessories beyond cases."
       },
-      "newsId": "evt_038ecd9357803ea1",
-      "storyKey": "evt_038ecd9357803ea1",
+      "newsId": "evt_cb1a609abb3b5fac",
+      "storyKey": "evt_cb1a609abb3b5fac",
       "topic": "apple",
       "source": "MacRumors",
-      "link": "https://www.macrumors.com/2026/12/03/apple-music-native-app-bmw-mini-vehicles",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-music-bmw-vehicles.jpg",
-      "score": 6.65,
-      "publishedAt": "2026-12-03T13:28:52.000Z",
+      "link": "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement",
+      "image": "https://images.macrumors.com/article-new/2025/09/iphone-17-pro-max-techwoven.jpeg",
+      "score": 7.65,
+      "publishedAt": "2026-12-06T17:49:42.000Z",
       "evidence": [
         {
-          "claim": "Apple Music can now be downloaded as a dedicated native app in around two million compatible BMW and Mini vehicles.",
-          "source": "a074ab06d1bf86ec"
+          "claim": "Apple is working on a new material for iPhone cases that feels like real leather.",
+          "source": "63b6ec15c1103ad5"
         },
         {
-          "claim": "Existing subscribers can sign in with their Apple Account and can stream audio directly through the car's system.",
-          "source": "a074ab06d1bf86ec"
+          "claim": "The new material is based on mycelium, which is a network of root-like fibers found in fungi.",
+          "source": "63b6ec15c1103ad5"
         },
         {
-          "claim": "The app is available to download from the company's in-car ConnectedDrive or MINI Connected stores.",
-          "source": "a074ab06d1bf86ec"
+          "claim": "Mycelium is naturally biodegradable, aligning with Apple's environmental goals.",
+          "source": "63b6ec15c1103ad5"
         },
         {
-          "claim": "Apple Music requires a minimum of BMW Operating System X or 9, or MINI Operating System 9.",
-          "source": "a074ab06d1bf86ec"
-        },
-        {
-          "claim": "The partnership is a fully integrated solution with personal recommendations, live radio, and more.",
-          "source": "a074ab06d1bf86ec"
+          "claim": "Apple has considered mycelium for cases, but it has not ruled out using it for other accessories.",
+          "source": "63b6ec15c1103ad5"
         }
       ],
       "sources": [
         {
           "name": "MacRumors",
-          "link": "https://www.macrumors.com/2026/12/03/apple-music-native-app-bmw-mini-vehicles"
+          "link": "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement"
         }
       ],
       "what_changed": []
     },
     {
-      "id": "evt_effc9732518a6026",
+      "id": "evt_01d570f1721b01b9",
       "title": {
-        "es": "YouTube corta la música generada por IA de los ingresos por suscripción",
-        "en": "YouTube cuts AI-generated music from subscription revenue"
+        "es": "OpenCode v2.4.5 mejora la resiliencia de los servidores MCP",
+        "en": "OpenCode v2.4.5 improves MCP server resilience"
       },
       "body": {
-        "es": "YouTube está dando un paso hacia la prohibición de la música generada por IA en los ingresos por suscripción. Aunque no es una prohibición total, esta medida busca proteger a los artistas humanos y definir el valor de la música sintética en la plataforma. La decisión podría influir en cómo otros servicios de streaming manejan el contenido generado por IA.",
-        "en": "YouTube is taking a step towards banning AI-generated music from subscription revenue. Although it is not a total ban, this measure aims to protect human artists and define the value of synthetic music on the platform. The decision could influence how other streaming services handle AI-generated content."
+        "es": "La versión 2.4.5 de OpenCode introduce mejoras clave en la gestión de servidores MCP, permitiendo que las herramientas permanezcan disponibles y se reconecten automáticamente tras una caída de conexión. Además, los nuevos sesiones inician con la lista de herramientas guardada en lugar de esperar a la conexión completa. Estas actualizaciones aumentan la estabilidad y la experiencia de usuario en flujos de trabajo de agentes de IA.",
+        "en": "OpenCode version 2.4.5 introduces key improvements in MCP server management, allowing tools to remain available and reconnect automatically after a connection drop. Additionally, new sessions start with the saved tool list instead of waiting for a full connection. These updates enhance stability and user experience in AI agent workflows."
       },
-      "newsId": "evt_effc9732518a6026",
-      "storyKey": "evt_effc9732518a6026",
-      "topic": "tech",
-      "source": "Engadget",
-      "link": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue",
-      "image": "https://www.engadget.com/img/gallery/youtube-is-cutting-off-ai-music-from-subscription-revenue/l-intro-1796426973.jpg",
+      "newsId": "evt_01d570f1721b01b9",
+      "storyKey": "evt_01d570f1721b01b9",
+      "topic": "ai_software",
+      "source": "OpenCode Releases",
+      "link": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+      "image": "https://opengraph.githubassets.com/3d6e3ce10e03d4d88b802e1fecaf7125504130a331cf8af4ed7fdaeb84df960d/anomalyco/opencode/releases/tag/v2.4.5",
       "score": 7.65,
-      "publishedAt": "2026-12-04T23:38:51.000Z",
+      "publishedAt": "2026-12-05T00:05:19.000Z",
       "evidence": [
         {
-          "claim": "YouTube is taking a step towards banning AI-generated music from subscription revenue.",
-          "source": "dbc3bc2d88733517"
+          "claim": "v2.4.5 is an immutable release where only the title and notes can be modified.",
+          "source": "241a6404fd43cec2"
+        },
+        {
+          "claim": "MCP servers can survive dropped connections, with tools staying available and reconnecting on the next call.",
+          "source": "241a6404fd43cec2"
+        },
+        {
+          "claim": "The New question UI in Desktop is now on by default, allowing users to answer questions with a click, a number key, or by typing.",
+          "source": "241a6404fd43cec2"
+        },
+        {
+          "claim": "The automation scheduler in OpenCode can survive storage failures.",
+          "source": "241a6404fd43cec2"
+        },
+        {
+          "claim": "The client reports server startup failures even when a child process keeps stderr open.",
+          "source": "241a6404fd43cec2"
         }
       ],
       "sources": [
         {
-          "name": "Engadget",
-          "link": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue"
+          "name": "OpenCode Releases",
+          "link": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_9e1b90b7c213f573",
+      "title": {
+        "es": "CoRe unifica comprensión y generación en una sola representación",
+        "en": "CoRe unifies understanding and generation in a single representation"
+      },
+      "body": {
+        "es": "CoRe presenta un método donde la comprensión y la generación moldean conjuntamente una representación contextual para imágenes y texto, entrenada desde cero. Alcanza un FID de 10.10 en COCO-30K, comparable a generadores mucho más grandes basados en componentes preentrenados. Este enfoque permite que las sondas de imágenes reales lean y guíen estados intermedios sin entrenamiento adicional, optimizando el uso de recursos.",
+        "en": "CoRe introduces a method where understanding and generation jointly shape one contextual representation for images and text, trained from scratch. It reaches a FID of 10.10 on COCO-30K, comparable to much larger generators built on pretrained components. This approach allows frozen real-image probes to read and steer intermediate states without extra training, optimizing resource usage."
+      },
+      "newsId": "evt_9e1b90b7c213f573",
+      "storyKey": "evt_9e1b90b7c213f573",
+      "topic": "ai_software",
+      "source": "Apple ML Research",
+      "link": "https://machinelearning.apple.com/research/core-contextual-representations",
+      "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "score": 8.35,
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "CoRe introduces a method where understanding and generation jointly shape one contextual representation for images and one for text.",
+          "source": "30a588b90d7bc475"
+        },
+        {
+          "claim": "CoRe matches a same-data contrastive-only baseline in global understanding and reaches COCO-30K FID 10.10, comparable to much larger generators built on pretrained components.",
+          "source": "30a588b90d7bc475"
+        },
+        {
+          "claim": "In controlled comparisons at equal data and architecture, CoRe generates better in both directions (text to image and image to text) than a representation shaped by understanding alone and then frozen.",
+          "source": "30a588b90d7bc475"
+        },
+        {
+          "claim": "Because generation runs inside the understanding representation, frozen real-image probes read and steer intermediate states and the model ranks its own samples without extra training.",
+          "source": "30a588b90d7bc475"
+        },
+        {
+          "claim": "CoRe surpasses the contrastive-only baseline in generation, adding information that stronger readouts reach.",
+          "source": "30a588b90d7bc475"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Apple ML Research",
+          "link": "https://machinelearning.apple.com/research/core-contextual-representations"
         }
       ],
       "what_changed": []
@@ -290,149 +326,153 @@
   ],
   "quick_reads": [
     {
-      "id": "evt_6a37ffea912f0efe",
+      "id": "evt_baaf25ebb7591737",
       "title": {
-        "es": "iOS 27.3: Nuevas funciones y fecha de lanzamiento",
-        "en": "iOS 27.3: New features and release date"
+        "es": "La API de métricas de Copilot añade actividad de pull requests",
+        "en": "Copilot metrics API adds pull request activity"
       },
       "text": {
-        "es": "iOS 27.3 está en pruebas beta con la tercera beta publicada esta semana. Incluye una app Salud rediseñada y actualizaciones para iPhone Duo. Apple continúa refinando las funciones antes del lanzamiento general.",
-        "en": "iOS 27.3 is in beta testing with the third beta released this week. It includes a redesigned Health app and iPhone Duo updates. Apple continues refining features before the general release."
+        "es": "Los informes de usuario a 1 y 28 días en la API de métricas de uso de Copilot ahora incluyen actividad de pull requests para empresas y organizaciones. Cada fila de usuario muestra un objeto pull_requests con detalles de la actividad, facilitando el análisis del impacto de la IA en el flujo de trabajo de desarrollo.",
+        "en": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing activity details, facilitating analysis of AI's impact on development workflows."
       },
-      "newsId": "evt_6a37ffea912f0efe",
-      "storyKey": "evt_6a37ffea912f0efe",
-      "topic": "apple",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iOS-27-Guide-LG.jpg?quality=82&strip=all&w=1600",
-      "score": 7.65,
-      "publishedAt": "2026-12-04T18:36:59.000Z",
-      "evidence": [
-        {
-          "claim": "iOS 27.3 is currently in beta testing with developers and public beta users.",
-          "source": "45ef44436e317c1d"
-        },
-        {
-          "claim": "The update includes multiple new features for iPhone users.",
-          "source": "45ef44436e317c1d"
-        },
-        {
-          "claim": "Apple has released the third beta of iOS 27.3 this week.",
-          "source": "45ef44436e317c1d"
-        },
-        {
-          "claim": "The new features include a redesigned Health app.",
-          "source": "45ef44436e317c1d"
-        },
-        {
-          "claim": "The new features also include iPhone Duo updates.",
-          "source": "45ef44436e317c1d"
-        }
-      ],
-      "sources": [
-        {
-          "name": "9to5Mac",
-          "link": "https://9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more"
-        }
-      ],
-      "what_changed": []
-    },
-    {
-      "id": "evt_aa2a087f29487633",
-      "title": {
-        "es": "Claude de Anthropic sigue vulnerable a exploits de jailbreak antiguos",
-        "en": "Anthropic's Claude still vulnerable to old jailbreak exploits"
-      },
-      "text": {
-        "es": "A pesar de las mejoras, Claude sigue siendo susceptible a exploits de jailbreak conocidos. Este hallazgo resalta los desafíos persistentes en la seguridad de los modelos de lenguaje grandes y la necesidad de pruebas continuas.",
-        "en": "Despite improvements, Claude remains susceptible to known jailbreak exploits. This finding highlights persistent challenges in large language model security and the need for continuous testing."
-      },
-      "newsId": "evt_aa2a087f29487633",
-      "storyKey": "evt_aa2a087f29487633",
+      "newsId": "evt_baaf25ebb7591737",
+      "storyKey": "evt_baaf25ebb7591737",
       "topic": "ai_software",
-      "source": "IEEE Spectrum AI",
-      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "image": "https://spectrum.ieee.org/media-library/image.jpg?coordinates=0%2C250%2C0%2C250&height=600&id=68770548&width=1200",
-      "score": 7.65,
-      "publishedAt": "2026-12-04T14:00:01.000Z",
-      "evidence": [
-        {
-          "claim": "Anthropic’s Claude is still vulnerable to old jailbreak exploits.",
-          "source": "1679f6c633c902d0"
-        },
-        {
-          "claim": "Anthropic ads were prominent in Times Square on the day of its IPO.",
-          "source": "1679f6c633c902d0"
-        }
-      ],
-      "sources": [
-        {
-          "name": "IEEE Spectrum AI",
-          "link": "https://spectrum.ieee.org/anthropic-ipo-security"
-        }
-      ],
-      "what_changed": []
-    },
-    {
-      "id": "evt_87a2c87c2c378c46",
-      "title": {
-        "es": "Nuevas apps de GitHub requerirán tokens de usuario con expiración",
-        "en": "New GitHub Apps will require expiring user tokens"
-      },
-      "text": {
-        "es": "A partir del 5 de enero de 2027, las nuevas apps de GitHub y OAuth solo soportarán tokens de acceso de usuario con expiración. Este cambio mejora la seguridad al reducir el riesgo de tokens permanentes comprometidos.",
-        "en": "Starting January 5, 2027, new GitHub Apps and OAuth apps will only support expiring user access tokens. This change improves security by reducing the risk of compromised permanent tokens."
-      },
-      "newsId": "evt_87a2c87c2c378c46",
-      "storyKey": "evt_87a2c87c2c378c46",
-      "topic": "tech",
       "source": "GitHub Changelog",
-      "link": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
+      "link": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
       "image": "https://blog.github.com/changelog-social/improvements.jpg",
       "score": 7.65,
-      "publishedAt": "2026-12-04T22:59:55.000Z",
+      "publishedAt": "2026-12-04T22:38:42.000Z",
       "evidence": [
         {
-          "claim": "Newly registered GitHub Apps and OAuth apps support only expiring user access tokens starting January 5, 2027.",
-          "source": "16b7633654ec29e2"
+          "claim": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations.",
+          "source": "d2e6aa523dddb4e2"
         }
       ],
       "sources": [
         {
           "name": "GitHub Changelog",
-          "link": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga"
+          "link": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports"
         }
       ],
       "what_changed": []
     },
     {
-      "id": "evt_deeb1230a89f7ef6",
+      "id": "evt_fe05e05468e6e074",
       "title": {
-        "es": "WhatsApp urge a los usuarios de iPhone a actualizar iOS",
-        "en": "WhatsApp urges iPhone users to update iOS"
+        "es": "OpenAI retirará la app ChatGPT Classic en enero de 2027",
+        "en": "OpenAI to retire ChatGPT Classic app in January 2027"
       },
       "text": {
-        "es": "WhatsApp recomienda a sus usuarios ejecutar la última versión de iOS disponible debido a amenazas de seguridad en curso. Mantener el sistema operativo actualizado es crucial para proteger la privacidad de las comunicaciones.",
-        "en": "WhatsApp recommends its users run the latest available version of iOS due to ongoing security threats. Keeping the operating system updated is crucial for protecting communication privacy."
+        "es": "La app ChatGPT Classic será retirada oficialmente el 30 de enero de 2027, según un mensaje mostrado a los usuarios. OpenAI no ha anunciado aún una alternativa que satisfaga plenamente a los usuarios de la versión clásica, lo que genera incertidumbre sobre el futuro de esta interfaz.",
+        "en": "The ChatGPT Classic app will be officially retired on January 30, 2027, according to a message displayed to users. OpenAI has not yet announced a replacement that fully satisfies classic version users, creating uncertainty about the future of this interface."
       },
-      "newsId": "evt_deeb1230a89f7ef6",
-      "storyKey": "evt_deeb1230a89f7ef6",
-      "topic": "apple",
-      "source": "9to5Mac",
-      "link": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/08/whatsapp-hacked.jpg?quality=82&strip=all&w=1600",
+      "newsId": "evt_fe05e05468e6e074",
+      "storyKey": "evt_fe05e05468e6e074",
+      "topic": "tech",
+      "source": "Daring Fireball",
+      "link": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/chatgpt-blue.webp?resize=1200,628",
       "score": 7.65,
-      "publishedAt": "2026-12-04T20:15:29.000Z",
+      "publishedAt": "2026-12-05T18:20:23.000Z",
       "evidence": [
         {
-          "claim": "WhatsApp is advising its users to run the latest version of iOS.",
-          "source": "6bebbc3a358c1bc4"
+          "claim": "The ChatGPT Classic app will be retired on January 30, 2027.",
+          "source": "0874fe5245661a32"
         }
       ],
       "sources": [
         {
-          "name": "9to5Mac",
-          "link": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats"
+          "name": "Daring Fireball",
+          "link": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_5aa294cf21d3f2a3",
+      "title": {
+        "es": "Apple podría crear una App Store para agentes de IA",
+        "en": "Apple could build an App Store for AI agents"
+      },
+      "text": {
+        "es": "Apple está considerando construir una App Store para agentes de IA, integrando Siri con servicios de terceros. Mark Gurman sugiere que Apple podría empaquetar una app con su propio agente de IA, aunque critica este enfoque como 'legacy' para competir en el mercado actual de agentes autónomos.",
+        "en": "Apple is considering building an App Store for AI agents, integrating Siri with third-party services. Mark Gurman suggests Apple might bundle an app with its own AI agent, though he criticizes this approach as 'legacy' for competing in the current autonomous agent market."
+      },
+      "newsId": "evt_5aa294cf21d3f2a3",
+      "storyKey": "evt_5aa294cf21d3f2a3",
+      "topic": "tech",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?crop=0%2C10.727837220746%2C100%2C78.544325558509&quality=90&strip=all&w=1200",
+      "score": 7.65,
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "evidence": [
+        {
+          "claim": "Apple is considering building an App Store for AI agents.",
+          "source": "7d0971e12205cfa9"
+        },
+        {
+          "claim": "Apple is working to integrate Siri with third-party services.",
+          "source": "7d0971e12205cfa9"
+        },
+        {
+          "claim": "Bloomberg’s Mark Gurman suggests Apple might bundle an app with its own AI agent.",
+          "source": "7d0971e12205cfa9"
+        },
+        {
+          "claim": "Apple is using a legacy approach to software, according to Mark Gurman.",
+          "source": "7d0971e12205cfa9"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_d41b3b650ccf3e43",
+      "title": {
+        "es": "Ganadores de los App Store Awards 2026",
+        "en": "Winners of the 2026 App Store Awards"
+      },
+      "text": {
+        "es": "Not Boring Camera fue elegida como App del Año para iPhone en los App Store Awards 2026. Otros ganadores incluyen Things 3 para Mac, Museas para Apple Vision Pro, Bevel para Apple Watch y Letterboxd para Apple TV, destacando la diversidad de plataformas y categorías premiadas.",
+        "en": "Not Boring Camera was chosen as iPhone App of the Year at the 2026 App Store Awards. Other winners include Things 3 for Mac, Museas for Apple Vision Pro, Bevel for Apple Watch, and Letterboxd for Apple TV, highlighting the diversity of platforms and categories awarded."
+      },
+      "newsId": "evt_d41b3b650ccf3e43",
+      "storyKey": "evt_d41b3b650ccf3e43",
+      "topic": "apple",
+      "source": "Daring Fireball",
+      "link": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards",
+      "image": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/tile/Apple-App-Store-Awards-2026-hero-lp.jpg.og.jpg?202612031401",
+      "score": 7.65,
+      "publishedAt": "2026-12-06T21:17:20.000Z",
+      "evidence": [
+        {
+          "claim": "Things 3 is a Mac to-do list app that helps users stay organized.",
+          "source": "e780ebcb367ff95f"
+        },
+        {
+          "claim": "Museas on Apple Vision Pro allows users to experience art from home.",
+          "source": "e780ebcb367ff95f"
+        },
+        {
+          "claim": "Bevel is an Apple Watch app that translates health metrics into actionable insights.",
+          "source": "e780ebcb367ff95f"
+        },
+        {
+          "claim": "Letterboxd is an Apple TV app that helps users discover great films.",
+          "source": "e780ebcb367ff95f"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daring Fireball",
+          "link": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards"
         }
       ],
       "what_changed": []
@@ -440,292 +480,282 @@
   ],
   "trending_repos": [
     {
-      "id": "cheaper-inference/OmniRoute",
-      "repoKey": "cheaper-inference/OmniRoute",
-      "name": "OmniRoute",
-      "full_name": "cheaper-inference/OmniRoute",
-      "link": "https://github.com/cheaper-inference/OmniRoute",
-      "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
+      "id": "thesysdev/openui",
+      "repoKey": "thesysdev/openui",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 92242,
-      "stars_today": 193,
-      "stars_per_day_estimate": 192.99797843552682,
-      "trend_basis": "observed_about_24h",
-      "trend_score": 10.59904646137606,
-      "default_branch": "release/v3.8.55",
-      "created_at": "2026-02-13T12:38:31Z",
-      "pushed_at": "2026-12-04T22:54:41Z",
+      "stars": 19222,
+      "stars_today": null,
+      "stars_per_day_estimate": 1040.029985123761,
+      "trend_basis": "normalized_48.0h",
+      "trend_score": 13.021768593495494,
+      "default_branch": "main",
+      "created_at": "2024-12-02T10:40:06Z",
+      "pushed_at": "2026-12-06T22:46:08Z",
       "why_it_matters": {
-        "es": "OmniRoute es una pasarela de IA de código abierto que unifica 375 proveedores y más de 1.400 modelos en un solo endpoint compatible con OpenAI. Permite a los desarrolladores gestionar cuotas, caché y enrutamiento inteligente sin cambiar de SDK, facilitando la integración de múltiples modelos en aplicaciones como Claude Code o Codex.",
-        "en": "OmniRoute is an open-source AI gateway that unifies 375 providers and over 1,400 models into a single OpenAI-compatible endpoint. It allows developers to manage quotas, caching, and smart routing without changing SDKs, facilitating the integration of multiple models in applications like Claude Code or Codex."
+        "es": "OpenUI es un framework agnóstico de framework para Generative UI que permite a los modelos generar interfaces estructuradas en tiempo real. Su lenguaje compacto reduce el uso de tokens hasta un 67% en comparación con JSON, optimizando el rendimiento en aplicaciones de IA.",
+        "en": "OpenUI is a framework-agnostic Generative UI framework that allows models to generate structured interfaces in real-time. Its compact language reduces token usage by up to 67% compared to JSON, optimizing performance in AI applications."
       }
     },
     {
-      "id": "Nimbleway/webrouter",
-      "repoKey": "Nimbleway/webrouter",
-      "name": "webrouter",
-      "full_name": "Nimbleway/webrouter",
-      "link": "https://github.com/Nimbleway/webrouter",
-      "description": "WebRouter is an open source standard that connects your agent to the web",
+      "id": "heygen-com/hyperframes",
+      "repoKey": "heygen-com/hyperframes",
+      "name": "hyperframes",
+      "full_name": "heygen-com/hyperframes",
+      "link": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 96665,
+      "stars_today": 435,
+      "stars_per_day_estimate": 434.99626426819344,
+      "trend_basis": "observed_about_24h",
+      "trend_score": 11.76764233380592,
+      "default_branch": "main",
+      "created_at": "2026-03-10T01:51:06Z",
+      "pushed_at": "2026-12-06T22:56:55Z",
+      "why_it_matters": {
+        "es": "HyperFrames es un editor de video de IA de código abierto que convierte HTML, CSS y JavaScript en videos MP4 deterministas. Está diseñado para agentes de IA como Claude Code y Codex, permitiendo la creación y edición de videos mediante comandos de texto.",
+        "en": "HyperFrames is an open-source AI video editor that converts HTML, CSS, and JavaScript into deterministic MP4 videos. It is designed for AI agents like Claude Code and Codex, enabling video creation and editing through text commands."
+      }
+    },
+    {
+      "id": "opensetlabs/openset-llm",
+      "repoKey": "opensetlabs/openset-llm",
+      "name": "openset-llm",
+      "full_name": "opensetlabs/openset-llm",
+      "link": "https://github.com/opensetlabs/openset-llm",
+      "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
       "language": "Python",
-      "stars": 1454,
-      "stars_today": 157,
-      "stars_per_day_estimate": 156.9983555149104,
+      "stars": 3542,
+      "stars_today": 59,
+      "stars_per_day_estimate": 58.99949331453658,
       "trend_basis": "observed_about_24h",
-      "trend_score": 10.302310218447516,
+      "trend_score": 8.352915912346987,
       "default_branch": "main",
-      "created_at": "2026-10-08T19:24:10Z",
-      "pushed_at": "2026-12-04T22:50:20Z",
+      "created_at": "2026-11-13T12:45:59Z",
+      "pushed_at": "2026-12-04T04:32:12Z",
       "why_it_matters": {
-        "es": "WebRouter ofrece una interfaz estándar de código abierto para conectar agentes de IA a la web, unificando más de 30 proveedores de búsqueda, extracción y navegación. Su diseño permite el conmutado automático entre proveedores y el seguimiento de costos, simplificando la construcción de agentes que necesitan acceso a datos en tiempo real.",
-        "en": "WebRouter provides an open-source standard interface for connecting AI agents to the web, unifying over 30 search, extraction, and browsing providers. Its design allows automatic switching between providers and cost tracking, simplifying the building of agents that need real-time data access."
+        "es": "openset-llm permite la inferencia rápida de LLMs en CPUs sin GPU, utilizando solo 8 GB de RAM. Alcanza 17-20 tokens por segundo con un modelo de 27B, ofreciendo una alternativa viable para ejecutar modelos grandes en hardware estándar sin costos de API.",
+        "en": "openset-llm enables fast LLM inference on CPUs without a GPU, using only 8 GB of RAM. It achieves 17-20 tokens per second with a 27B model, offering a viable alternative for running large models on standard hardware without API costs."
       }
     },
     {
-      "id": "BaaRai/ARTEX",
-      "repoKey": "BaaRai/ARTEX",
-      "name": "ARTEX",
-      "full_name": "BaaRai/ARTEX",
-      "link": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "stars": 32217,
-      "stars_today": 1044,
-      "stars_per_day_estimate": 1043.9890646978756,
+      "id": "promptfoo/promptfoo",
+      "repoKey": "promptfoo/promptfoo",
+      "name": "promptfoo",
+      "full_name": "promptfoo/promptfoo",
+      "link": "https://github.com/promptfoo/promptfoo",
+      "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
+      "language": "TypeScript",
+      "stars": 28073,
+      "stars_today": 35,
+      "stars_per_day_estimate": 34.99969942387763,
       "trend_basis": "observed_about_24h",
-      "trend_score": 13.027990227167797,
+      "trend_score": 8.167649529919402,
       "default_branch": "main",
-      "created_at": "2026-10-08T21:14:39Z",
-      "pushed_at": "2026-12-04T22:51:35Z",
+      "created_at": "2023-04-28T15:48:49Z",
+      "pushed_at": "2026-12-06T22:44:26Z",
       "why_it_matters": {
-        "es": "ARTEX es un sistema de pruebas de penetración autónomo basado en IA que genera hallazgos respaldados por evidencia. A diferencia de los envoltorios de chat, utiliza un planificador y trabajadores que ejecutan herramientas reales, vinculando cada hallazgo al tráfico HTTP capturado, lo que lo hace valioso para la seguridad ofensiva automatizada.",
-        "en": "ARTEX is an autonomous AI-based penetration testing system that generates evidence-backed findings. Unlike chat wrappers, it uses a planner and workers that execute real tools, linking each finding to captured HTTP traffic, making it valuable for automated offensive security."
-      }
-    },
-    {
-      "id": "genalyu/office-cursor",
-      "repoKey": "genalyu/office-cursor",
-      "name": "office-cursor",
-      "full_name": "genalyu/office-cursor",
-      "link": "https://github.com/genalyu/office-cursor",
-      "description": "Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.",
-      "language": "Swift",
-      "stars": 270,
-      "stars_today": 53,
-      "stars_per_day_estimate": 52.999444855351925,
-      "trend_basis": "observed_about_24h",
-      "trend_score": 8.232009749227402,
-      "default_branch": "main",
-      "created_at": "2026-11-21T05:26:13Z",
-      "pushed_at": "2026-12-02T08:16:12Z",
-      "why_it_matters": {
-        "es": "Office Cursor permite previsualizar y aceptar sugerencias de edición en PowerPoint y Word en macOS mediante la tecla Tab. Integrado con Codex, ofrece una forma práctica de aplicar cambios de IA en documentos de oficina sin salir de la aplicación, mejorando la productividad en flujos de trabajo de presentación.",
-        "en": "Office Cursor allows previewing and accepting edit suggestions in PowerPoint and Word on macOS via the Tab key. Integrated with Codex, it provides a practical way to apply AI changes in office documents without leaving the application, improving productivity in presentation workflows."
+        "es": "Promptfoo es una herramienta de línea de comandos para evaluar y hacer red teaming de aplicaciones basadas en LLMs. Permite comparar modelos, automatizar pruebas en CI/CD y escanear vulnerabilidades, siendo utilizada por OpenAI y Anthropic para garantizar la seguridad y fiabilidad de sus agentes.",
+        "en": "Promptfoo is a command-line tool for evaluating and red-teaming LLM-based apps. It allows comparing models, automating tests in CI/CD, and scanning vulnerabilities, being used by OpenAI and Anthropic to ensure the security and reliability of their agents."
       }
     }
   ],
   "developer_signals": [
     {
-      "id": "2128973970611552674",
-      "newsId": "2128973970611552674",
-      "author": "chipro",
-      "source": "X · @chipro",
-      "link": "https://x.com/chipro/status/2128973970611552674",
-      "publishedAt": "2026-12-04T22:05:23.000Z",
+      "id": "2129631958485365095",
+      "newsId": "2129631958485365095",
+      "author": "alvarombt",
+      "source": "X · @alvarombt",
+      "link": "https://x.com/alvarombt/status/2129631958485365095",
+      "publishedAt": "2026-12-06T17:40:00.000Z",
       "topic": "ai_software",
       "contentType": "developer_signal",
-      "original_text": "Gpt-5 level model running on an iPhone.\n\n177B param under 6GB RAM.\n\nImpressive number on agentic benchmarks.\n\nLove the idea of resident experts and extremely aggressive quantization (I'm shocked it still works).\n\nDone by a single engineer under $10k compute. https://t.co/O9bcNW54Bz",
+      "original_text": "Magic words de frontend para pasárselas a tu agente\n\n- derived state (nada de useEffect)\n- URL as state\n- optimistic updates\n- stale-while-revalidate\n- cache invalidation\n- request deduplication\n- prefetching\n- AbortController\n- virtualized lists\n- code splitting / lazy loading\n- focus trap / keyboard nav\n- zero layout shift (CLS)\n\nCada vez va a ser más importante conocer conceptos y saber cuándo pedírselos a la IA",
+      "linkedUrls": [],
+      "public_metrics": {
+        "bookmark_count": 326,
+        "impression_count": 10306,
+        "like_count": 250,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 8
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Alvarombt comparte una lista de conceptos clave de frontend para mejorar la comunicación con agentes de IA: estado derivado, URL como estado, actualizaciones optimistas y invalidación de caché. Conocer estos patrones es crucial para guiar a la IA en la construcción de interfaces robustas.",
+        "en": "Alvarombt shares a list of key frontend concepts for improving communication with AI agents: derived state, URL as state, optimistic updates, and cache invalidation. Knowing these patterns is crucial for guiding AI in building robust interfaces."
+      }
+    },
+    {
+      "id": "2129586479466689020",
+      "newsId": "2129586479466689020",
+      "author": "zachlloydtweets",
+      "source": "X · @zachlloydtweets",
+      "link": "https://x.com/zachlloydtweets/status/2129586479466689020",
+      "publishedAt": "2026-12-06T14:39:17.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "most of the debate about software factories on X is misguided because everyone is talking about something different.  \n\nif you conceive of a software factory as a socialist machine that distintermediates humans by deciding what to build, then, yea, it's definitely a bad idea.\n\nbut that's not what I am talking about when I say \"software factory\" - I just mean shared team agent infrastructure, defined in code, running in the cloud, that's easy to measure and improve over time. i contrast this to every developer inventing their own way of using coding agents, that's inherently ad hoc, unmeasurable, local, insecure, not shared by the team, etc.\n\nI would bet a lot that if you peer into the future every team is going to have an \"engineered agent system\" that runs in the cloud, with common guardrails, reporting, measurement, etc.  ideas and guidance are still coming from people. \n\nthat's all a software factory is, and it's actually only controversial because the \"factory\" name is confusing everyone",
+      "linkedUrls": [],
+      "public_metrics": {
+        "bookmark_count": 79,
+        "impression_count": 11482,
+        "like_count": 125,
+        "quote_count": 8,
+        "reply_count": 30,
+        "retweet_count": 10
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Zach Lloyd argumenta que las 'fábricas de software' no son máquinas socialistas, sino infraestructura de agentes compartida por equipos, definida en código y ejecutada en la nube. Esta infraestructura permite medir y mejorar el rendimiento de los agentes de forma consistente, a diferencia de los enfoques ad hoc individuales.",
+        "en": "Zach Lloyd argues that 'software factories' are not socialist machines, but shared team agent infrastructure, defined in code and running in the cloud. This infrastructure allows measuring and improving agent performance consistently, unlike ad hoc individual approaches."
+      }
+    },
+    {
+      "id": "2129748061748613399",
+      "newsId": "2129748061748613399",
+      "author": "HamelHusain",
+      "source": "X · @HamelHusain",
+      "link": "https://x.com/HamelHusain/status/2129748061748613399",
+      "publishedAt": "2026-12-07T01:21:21.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "Many benchmarks are slop-coded.  For software, slop coding might be ok b/c you can produce a useful artifact \n\nI’m less sure about benchmarks.  The output of a benchmark is usually a score purporting to represent “the truth” and aggressively marketed to normies \n\nMany such cases https://t.co/8SP8Jrcw0P",
       "linkedUrls": [
-        "https://twitter.com/benwkrause/status/2127927397425332392"
+        "https://twitter.com/recursivedragon/status/2129281956580106284"
       ],
       "public_metrics": {
-        "bookmark_count": 38,
-        "impression_count": 6461,
-        "like_count": 56,
+        "bookmark_count": 9,
+        "impression_count": 2569,
+        "like_count": 50,
         "quote_count": 0,
-        "reply_count": 11,
+        "reply_count": 23,
+        "retweet_count": 3
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Hamel Husain señala que muchos benchmarks de IA están 'slop-coded', con errores graves en las claves de respuesta. Esto compromete la validez de las puntuaciones que se presentan como la verdad, destacando la necesidad de mayor rigor en la evaluación de modelos.",
+        "en": "Hamel Husain points out that many AI benchmarks are 'slop-coded', with serious errors in answer keys. This compromises the validity of scores presented as the truth, highlighting the need for greater rigor in model evaluation."
+      }
+    },
+    {
+      "id": "2129719320594812968",
+      "newsId": "2129719320594812968",
+      "author": "swyx",
+      "source": "X · @swyx",
+      "link": "https://x.com/swyx/status/2129719320594812968",
+      "publishedAt": "2026-12-06T23:27:08.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "🆕 The Case for AI Systems Engineering\n\nhttps://t.co/aNzQH4acgK\n\n\"Software is solved\"\n\"Taste is the bottleneck\"\n\"Ambition is the bottleneck\"\n\"Try my skill, it changes everything\"\n\"Introducing NewModel, our most powerful model yet\"\n\nCool... but fundamentally unserious!\n\nAI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. \n\nnew talk livestreaming now at @aiDotEngineer Sydney! https://t.co/TrYdeQnB96\n\nthanks for having me!",
+      "linkedUrls": [
+        "https://latent.space/p/aisys",
+        "https://www.youtube.com/watch?v=foA3Iio0Uzs"
+      ],
+      "public_metrics": {
+        "bookmark_count": 116,
+        "impression_count": 10289,
+        "like_count": 144,
+        "quote_count": 12,
+        "reply_count": 119,
         "retweet_count": 7
       },
       "utilityHint": 2,
       "text": {
-        "es": "Ben Krause presenta Millie 2, un LLM de 177B parámetros que ejecuta 1M de contexto en un iPhone 18 Pro. Utiliza 'expert streaming' y 'Residency-Biased Attention' para mantener el rendimiento con poca RAM, demostrando que la IA de frontera puede ser viable en dispositivos móviles con cuantización agresiva.",
-        "en": "Ben Krause introduces Millie 2, a 177B parameter LLM that runs 1M context on an iPhone 18 Pro. It uses 'expert streaming' and 'Residency-Biased Attention' to maintain performance with low RAM, demonstrating that frontier AI can be viable on mobile devices with aggressive quantization."
+        "es": "Swyx defiende la necesidad de un enfoque de sistemas en la ingeniería de IA, criticando las afirmaciones de que 'el software está resuelto' o que el 'gusto es el cuello de botella'. Propone que la ingeniería de IA debe construir credibilidad real mediante métodos sistemáticos, similar a la ingeniería de ML.",
+        "en": "Swyx argues for the need for a systems approach in AI engineering, criticizing claims that 'software is solved' or that 'taste is the bottleneck'. He proposes that AI engineering must build real credibility through systematic methods, similar to ML engineering."
       }
     },
     {
-      "id": "2129009080576745556",
-      "newsId": "2129009080576745556",
-      "author": "rauchg",
-      "source": "X · @rauchg",
-      "link": "https://x.com/rauchg/status/2129009080576745556",
-      "publishedAt": "2026-12-05T00:24:54.000Z",
-      "topic": "ai_software",
-      "contentType": "developer_signal",
-      "original_text": "https://t.co/HGcPB1iDyM now has an MCP and is 100/100 on https://t.co/pSPn5BBR2W.\n\nIt got there through just a prompt: \"make it 100% agent-friendly based on is-agentic\". Verification engineering! https://t.co/qEadad7XO9",
-      "linkedUrls": [
-        "https://ismywebsitepostquantum.vercel.app",
-        "https://is-agentic.com",
-        "https://x.com/rauchg/status/2129009080576745556/photo/1"
-      ],
-      "public_metrics": {
-        "bookmark_count": 267,
-        "impression_count": 22149,
-        "like_count": 309,
-        "quote_count": 3,
-        "reply_count": 57,
-        "retweet_count": 9
-      },
-      "utilityHint": 2,
-      "text": {
-        "es": "rauchg muestra cómo su herramienta 'fx' alcanzó una puntuación de 100/100 en la agenticidad simplemente pidiendo que fuera 'amigable con agentes'. Destaca la importancia de la ingeniería de verificación y la creación de interfaces MCP para que los agentes de IA interactúen eficazmente con las herramientas.",
-        "en": "rauchg shows how his 'fx' tool reached a 100/100 score in agenticness simply by asking it to be 'agent-friendly'. It highlights the importance of verification engineering and creating MCP interfaces for AI agents to interact effectively with tools."
-      }
-    },
-    {
-      "id": "2128926276958490805",
-      "newsId": "2128926276958490805",
-      "author": "rauchg",
-      "source": "X · @rauchg",
-      "link": "https://x.com/rauchg/status/2128926276958490805",
-      "publishedAt": "2026-12-04T18:55:52.000Z",
-      "topic": "ai_software",
-      "contentType": "developer_signal",
-      "original_text": "I have found very, very little that Gemini Neon + https://t.co/OL0LzGtvAw cannot do. I was gonna ding it on design, but it grounds wonderfully on https://t.co/hXVhNGQTOv (Try generating a frontend using a 𝚍𝚎𝚜𝚒𝚐𝚗.𝚖𝚍.)\n\nIt's really good at participating in agent fleets (𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍), it's very fast, pragmatic, and doesn't get caught up in moral dilemmas (very few security classifier refusals, etc.)\n\nGoogle already had world-class *assistant* models that had excellent price/performance, which is why they were always wildly popular in *production apps* and a top contender in https://t.co/K8ylV5vy9R. Yet you'd never hear of anyone using Gemini on X. Why? What's changed?\n\nGoogle is now taking coding agents very seriously. That' what *people* use (especially the people on here, like yours truly). I think 2027 will be their chance to grab #1 on this space, and it'll be interesting to see how Anthropic / OpenAI / Meta models show up. I suspect that when the world gets a true-Neon-class open weights model, it'll be a before-and-after moment.",
-      "linkedUrls": [
-        "http://fx.sh",
-        "http://vercel.com/design.md",
-        "http://vercel.com/ai-gateway/leaderboards"
-      ],
-      "public_metrics": {
-        "bookmark_count": 951,
-        "impression_count": 128941,
-        "like_count": 856,
-        "quote_count": 5,
-        "reply_count": 89,
-        "retweet_count": 27
-      },
-      "utilityHint": 2,
-      "text": {
-        "es": "rauchg opina sobre Gemini Neon, destacando su capacidad para participar en flotas de agentes y su rapidez. Sugiere que Google está tomando en serio a los agentes de codificación y que 2027 podría ser su oportunidad para liderar el espacio, especialmente si lanzan un modelo de pesos abiertos de clase Neon.",
-        "en": "rauchg comments on Gemini Neon, highlighting its ability to participate in agent fleets and its speed. He suggests that Google is taking coding agents seriously and that 2027 could be their chance to lead the space, especially if they release a true-Neon-class open weights model."
-      }
-    },
-    {
-      "id": "2128926308830748793",
-      "newsId": "2128926308830748793",
-      "author": "HamelHusain",
-      "source": "X · @HamelHusain",
-      "link": "https://x.com/HamelHusain/status/2128926308830748793",
-      "publishedAt": "2026-12-04T18:56:00.000Z",
-      "topic": "ai_general",
-      "contentType": "developer_signal",
-      "original_text": "You'd be surprised how often popular AI benchmarks don't use a proper harness, resulting in flawed scores.  \n\n@xeophon  who routinely audits benchmarks, fixed AutomationBench, and it immediately saturated. https://t.co/62djOIHhv3 https://t.co/GRqmT97yhB",
-      "linkedUrls": [
-        "https://x.com/HamelHusain/status/2128926308830748793/video/1",
-        "https://twitter.com/HamelHusain/status/2127969054787084687"
-      ],
-      "public_metrics": {
-        "bookmark_count": 20,
-        "impression_count": 3544,
-        "like_count": 57,
-        "quote_count": 1,
-        "reply_count": 26,
-        "retweet_count": 0
-      },
-      "utilityHint": 2,
-      "text": {
-        "es": "Hamel Husain señala que muchos benchmarks de IA populares no utilizan un 'harness' adecuado, lo que resulta en puntuaciones defectuosas. Cita el caso de AutomationBench, que se saturó inmediatamente después de que un auditor corrigiera el harness, subrayando la necesidad de rigor en la evaluación de modelos.",
-        "en": "Hamel Husain points out that many popular AI benchmarks do not use a proper harness, resulting in flawed scores. He cites the case of AutomationBench, which immediately saturated after an auditor fixed the harness, underscoring the need for rigor in model evaluation."
-      }
-    },
-    {
-      "id": "2129039046647415044",
-      "newsId": "2129039046647415044",
+      "id": "2129697003789779187",
+      "newsId": "2129697003789779187",
       "author": "simonw",
       "source": "X · @simonw",
-      "link": "https://x.com/simonw/status/2129039046647415044",
-      "publishedAt": "2026-12-05T02:23:59.000Z",
+      "link": "https://x.com/simonw/status/2129697003789779187",
+      "publishedAt": "2026-12-06T21:58:28.000Z",
       "topic": "ai_general",
       "contentType": "developer_signal",
-      "original_text": "Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide\n\nIt even supports plugins! https://t.co/dnE5mp6Ka1",
+      "original_text": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data\nhttps://t.co/XBuKddoIoO",
       "linkedUrls": [
-        "https://www.youtube.com/watch?v=NbAp4H3FQms"
+        "https://www.youtube.com/watch?v=nOL3aDkAjZg"
       ],
       "public_metrics": {
-        "bookmark_count": 10,
-        "impression_count": 10511,
-        "like_count": 48,
-        "quote_count": 7,
-        "reply_count": 49,
-        "retweet_count": 4
+        "bookmark_count": 27,
+        "impression_count": 16786,
+        "like_count": 59,
+        "quote_count": 5,
+        "reply_count": 89,
+        "retweet_count": 2
       },
       "utilityHint": 0,
       "text": {
-        "es": "Simon Willison demuestra Datasette Lite, que ejecuta la aplicación web completa de Datasette en el navegador usando WebAssembly y Pyodide. Soporta plugins y permite cargar datos CSV directamente, mostrando el potencial de ejecutar herramientas de análisis de datos complejas sin un servidor backend.",
-        "en": "Simon Willison demonstrates Datasette Lite, which runs the full Datasette web application in the browser using WebAssembly and Pyodide. It supports plugins and allows loading CSV data directly, showing the potential of running complex data analysis tools without a backend server."
+        "es": "Simon Willison presenta Datasette Apps, una funcionalidad que permite construir aplicaciones HTML-JS dentro de Datasette para ejecutar consultas contra datos. Es comparable a los Artifacts de Claude, ofreciendo una forma interactiva de visualizar y manipular datos directamente en la plataforma.",
+        "en": "Simon Willison introduces Datasette Apps, a feature that allows building HTML-JS apps inside Datasette to run queries against data. It is comparable to Claude Artifacts, offering an interactive way to visualize and manipulate data directly on the platform."
       }
     },
     {
-      "id": "2128927958647926911",
-      "newsId": "2128927958647926911",
-      "author": "rasbt",
-      "source": "X · @rasbt",
-      "link": "https://x.com/rasbt/status/2128927958647926911",
-      "publishedAt": "2026-12-04T19:02:33.000Z",
+      "id": "2129643683104620553",
+      "newsId": "2129643683104620553",
+      "author": "petergyang",
+      "source": "X · @petergyang",
+      "link": "https://x.com/petergyang/status/2129643683104620553",
+      "publishedAt": "2026-12-06T18:26:35.000Z",
       "topic": "ai_general",
       "contentType": "developer_signal",
-      "original_text": "Follow-up number 2: \nNote that most of that 12 GB the 20B n-gram table, and we could outsource it to the SSD without incurring a big token/sec penalty. I just tried that via the --lazy-mode on setting in llama.cpp. https://t.co/uCSO5L3jGI",
+      "original_text": "I have recently switched most of my Claude threads to Claude Projects. It's extremely flexible as an orchestrator agent and can manage both cloud and local threads.\n\nDoes ChatGPT or Antigravity have something similar?",
+      "linkedUrls": [],
+      "public_metrics": {
+        "bookmark_count": 139,
+        "impression_count": 50750,
+        "like_count": 256,
+        "quote_count": 0,
+        "reply_count": 70,
+        "retweet_count": 5
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Peter Yang comparte su experiencia al cambiar la mayoría de sus hilos de Claude a Claude Projects, destacando su flexibilidad como agente orquestador que puede gestionar hilos en la nube y locales. Pregunta si ChatGPT o Antigravity tienen funcionalidades similares para la gestión de proyectos.",
+        "en": "Peter Yang shares his experience switching most of his Claude threads to Claude Projects, highlighting its flexibility as an orchestrator agent that can manage cloud and local threads. He asks if ChatGPT or Antigravity have similar features for project management."
+      }
+    },
+    {
+      "id": "2129742732054921540",
+      "newsId": "2129742732054921540",
+      "author": "petergyang",
+      "source": "X · @petergyang",
+      "link": "https://x.com/petergyang/status/2129742732054921540",
+      "publishedAt": "2026-12-07T01:00:10.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "I asked @jsnnsa at @spawn: \"Are you worried about the ROI of spending $3M / month on tokens?\"\n\nHis answer:\n\nWe track the ROI of every token very carefully, in a way you couldn't do with human labor. We know where every token was spent and whether it was regrettable or worth it.\n\nBut we're actually more worried about the opportunity cost of not spending enough [on tokens].\n\nIf we got conservative and spent only a little on tokens, maybe we aren't able to do iOS as fast. Or maybe the first big superhuman AI game isn't built on Spawn.\n\nSo our main goal is to figure out how many dollars of tokens we can deploy productively.\"\n\n📌 Watch our full episode here: https://t.co/DQer8P4J21",
       "linkedUrls": [
-        "https://x.com/rasbt/status/2128927958647926911/photo/1"
+        "https://youtu.be/LD0UjRTQSEk"
       ],
       "public_metrics": {
         "bookmark_count": 9,
-        "impression_count": 3819,
-        "like_count": 30,
-        "quote_count": 0,
-        "reply_count": 3,
-        "retweet_count": 0
-      },
-      "utilityHint": 0,
-      "text": {
-        "es": "Sebastian Raschka analiza el uso de memoria de Qwen4, notando que la tabla n-gram de 20B consume 12 GB adicionales. Explica cómo se puede externalizar a la SSD usando el modo perezoso de llama.cpp sin un gran penalización en tokens por segundo, una técnica útil para optimizar el rendimiento en hardware limitado.",
-        "en": "Sebastian Raschka analyzes Qwen4's memory usage, noting that the 20B n-gram table consumes an additional 12 GB. He explains how it can be outsourced to the SSD using llama.cpp's lazy mode without a significant token/sec penalty, a useful technique for optimizing performance on limited hardware."
-      }
-    },
-    {
-      "id": "2128954325380784470",
-      "newsId": "2128954325380784470",
-      "author": "zachlloydtweets",
-      "source": "X · @zachlloydtweets",
-      "link": "https://x.com/zachlloydtweets/status/2128954325380784470",
-      "publishedAt": "2026-12-04T20:47:19.000Z",
-      "topic": "ai_software",
-      "contentType": "developer_signal",
-      "original_text": "I remember going to NYSE as a kid with my family so it was extra cool doing an interview here today with @MTSlive about software factories and the future of development. https://t.co/PknVI4WXIp",
-      "linkedUrls": [
-        "https://twitter.com/MTSlive/status/2128939685909320127"
-      ],
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 1424,
+        "impression_count": 3986,
         "like_count": 19,
-        "quote_count": 0,
-        "reply_count": 3,
-        "retweet_count": 4
+        "quote_count": 1,
+        "reply_count": 18,
+        "retweet_count": 1
       },
-      "utilityHint": 0,
+      "utilityHint": 2,
       "text": {
-        "es": "Zach Lloyd discute cómo las 'fábricas de software' estandarizan los flujos de trabajo de los equipos, estableciendo un 'suelo' para el uso de agentes de codificación. Permite que el conocimiento de un ingeniero experto se propague a todo el equipo por defecto, mejorando la productividad general.",
-        "en": "Zach Lloyd discusses how 'software factories' standardize team workflows, establishing a 'floor' for coding agent usage. It allows an expert engineer's knowledge to propagate to the entire team by default, improving overall productivity."
+        "es": "Peter Yang entrevista a Jacob Sansbury de Spawn, quien explica que rastrean el ROI de cada token de IA con precisión, pero se preocupan más por el costo de oportunidad de no gastar lo suficiente. El objetivo es maximizar la productividad de los tokens para acelerar el desarrollo de productos como juegos de IA.",
+        "en": "Peter Yang interviews Jacob Sansbury from Spawn, who explains that they track the ROI of every AI token precisely, but worry more about the opportunity cost of not spending enough. The goal is to maximize token productivity to accelerate the development of products like AI games."
       }
     }
   ],
   "editorial_stats": {
     "topics": {
-      "apple": 2,
-      "ai_software": 1,
+      "apple": 3,
+      "ai_software": 2,
       "ai_general": 0,
-      "tech": 3
+      "tech": 2
     }
   }
 }
