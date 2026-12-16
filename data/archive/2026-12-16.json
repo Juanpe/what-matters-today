@@ -1,0 +1,799 @@
+{
+  "schema_version": 22,
+  "edition_id": "wmt-2026-12-16",
+  "date": "2026-12-16",
+  "daily_summary": {
+    "es": "Apple publica parches de seguridad masivos para iOS 27.3 y macOS, mientras OpenAI presenta Skydive, un agente de voz para controlar Mac, y Kodiak inicia operaciones de carga autónoma en Texas.",
+    "en": "Apple releases major security patches for iOS 27.3 and macOS, while OpenAI unveils Skydive, a voice agent for Mac control, and Kodiak begins autonomous freight operations in Texas."
+  },
+  "topic_summaries": {
+    "apple": {
+      "es": "Apple ha lanzado iOS 27.3 y actualizaciones de macOS que corrigen cientos de vulnerabilidades, incluyendo una fuga de sandbox en iOS reportada por un investigador tras meses sin respuesta. Además, Apple ha comenzado el ensamblaje final del Mac mini en Houston y ha ampliado su acuerdo con Micron para fabricar RAM en EE. UU.",
+      "en": "Apple has released iOS 27.3 and macOS updates fixing hundreds of vulnerabilities, including an iOS sandbox escape reported by a researcher after months of no response. Additionally, Apple has begun final assembly of the Mac mini in Houston and expanded its deal with Micron to fabricate RAM in the US."
+    },
+    "ai_software": {
+      "es": "OpenAI ha presentado Skydive, una aplicación que permite controlar un Mac mediante comandos de voz, superando las capacidades actuales de Siri. Charlie Cheever ha desarrollado Exact, un lenguaje y framework optimizado para agentes de IA, y TARSBOT colabora con Aptiv para desplegar robots de IA encarnada en fábricas.",
+      "en": "OpenAI has unveiled Skydive, an application that allows controlling a Mac via voice commands, surpassing current Siri capabilities. Charlie Cheever has developed Exact, a language and framework optimized for AI agents, and TARSBOT is collaborating with Aptiv to deploy embodied AI robots in factories."
+    },
+    "ai_general": {
+      "es": "El uso de IA en empresas se ha duplicado en 2026, pero la brecha entre compañías se amplía. Un artículo destaca que los robots necesitan practicar en sus propios cuerpos para ejecutar planes de forma fiable, y el aprendizaje por refuerzo en simulación supera a la imitación.",
+      "en": "Enterprise AI use has doubled in 2026, but the gap between companies is widening. An article highlights that robots need to practice on their own bodies to execute plans reliably, and reinforcement learning in simulation outperforms imitation."
+    },
+    "tech": {
+      "es": "Kodiak AI ha lanzado operaciones diarias de carga sin conductor para Ikea entre Dallas y Houston, marcando un hito en la conducción autónoma. Gartner nombra la computación híbrida como la tendencia principal en infraestructura empresarial para 2026.",
+      "en": "Kodiak AI has launched daily driverless freight operations for Ikea between Dallas and Houston, marking a milestone in autonomous driving. Gartner names hybrid computing the top trend in enterprise infrastructure for 2026."
+    }
+  },
+  "summary": {
+    "apple": {
+      "es": "Apple ha lanzado iOS 27.3 y actualizaciones de macOS que corrigen cientos de vulnerabilidades, incluyendo una fuga de sandbox en iOS reportada por un investigador tras meses sin respuesta. Además, Apple ha comenzado el ensamblaje final del Mac mini en Houston y ha ampliado su acuerdo con Micron para fabricar RAM en EE. UU.",
+      "en": "Apple has released iOS 27.3 and macOS updates fixing hundreds of vulnerabilities, including an iOS sandbox escape reported by a researcher after months of no response. Additionally, Apple has begun final assembly of the Mac mini in Houston and expanded its deal with Micron to fabricate RAM in the US."
+    },
+    "ai_software": {
+      "es": "OpenAI ha presentado Skydive, una aplicación que permite controlar un Mac mediante comandos de voz, superando las capacidades actuales de Siri. Charlie Cheever ha desarrollado Exact, un lenguaje y framework optimizado para agentes de IA, y TARSBOT colabora con Aptiv para desplegar robots de IA encarnada en fábricas.",
+      "en": "OpenAI has unveiled Skydive, an application that allows controlling a Mac via voice commands, surpassing current Siri capabilities. Charlie Cheever has developed Exact, a language and framework optimized for AI agents, and TARSBOT is collaborating with Aptiv to deploy embodied AI robots in factories."
+    },
+    "ai_general": {
+      "es": "El uso de IA en empresas se ha duplicado en 2026, pero la brecha entre compañías se amplía. Un artículo destaca que los robots necesitan practicar en sus propios cuerpos para ejecutar planes de forma fiable, y el aprendizaje por refuerzo en simulación supera a la imitación.",
+      "en": "Enterprise AI use has doubled in 2026, but the gap between companies is widening. An article highlights that robots need to practice on their own bodies to execute plans reliably, and reinforcement learning in simulation outperforms imitation."
+    },
+    "tech": {
+      "es": "Kodiak AI ha lanzado operaciones diarias de carga sin conductor para Ikea entre Dallas y Houston, marcando un hito en la conducción autónoma. Gartner nombra la computación híbrida como la tendencia principal en infraestructura empresarial para 2026.",
+      "en": "Kodiak AI has launched daily driverless freight operations for Ikea between Dallas and Houston, marking a milestone in autonomous driving. Gartner names hybrid computing the top trend in enterprise infrastructure for 2026."
+    }
+  },
+  "top_stories": [
+    {
+      "id": "evt_6e76140ca3f17976",
+      "title": {
+        "es": "Apple corrige más de 200 vulnerabilidades de seguridad en Macs antiguos",
+        "en": "Apple Fixes Over 200 Security Vulnerabilities on Older Macs"
+      },
+      "body": {
+        "es": "Apple ha publicado macOS Tahoe 26.7.4 y macOS Sequoia 15.8.4, que corrigen más de 200 vulnerabilidades de seguridad. Tahoe 26.7.4 aborda 205 vulnerabilidades, mientras que Sequoia 15.8.4 corrige 211, con 190 comunes a ambas actualizaciones. Apple no ha indicado que ninguna de ellas esté siendo explotada activamente, pero es crucial actualizar para mantener la seguridad del sistema.",
+        "en": "Apple has released macOS Tahoe 26.7.4 and macOS Sequoia 15.8.4, which fix over 200 security vulnerabilities. Tahoe 26.7.4 addresses 205 vulnerabilities, while Sequoia 15.8.4 fixes 211, with 190 common to both updates. Apple has not indicated that any are being actively exploited, but updating is crucial to maintain system security."
+      },
+      "newsId": "evt_6e76140ca3f17976",
+      "storyKey": "evt_6e76140ca3f17976",
+      "topic": "apple",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs",
+      "image": "https://images.macrumors.com/article-new/2026/02/macOS-Tahoe-Finder-Bug-Underscores-Apples-Slipping-UI-Polish-Feature.jpg",
+      "score": 8.4,
+      "publishedAt": "2026-12-16T12:08:35.000Z",
+      "evidence": [
+        {
+          "claim": "Apple released macOS Tahoe 26.7.4 and macOS Sequoia 15.8.4 to fix over 200 security vulnerabilities.",
+          "source": "8541349508f85d05"
+        },
+        {
+          "claim": "macOS Tahoe 26.7.4 addresses 205 vulnerabilities, while macOS Sequoia 15.8.4 addresses 211.",
+          "source": "8541349508f85d05"
+        },
+        {
+          "claim": "190 vulnerabilities are common to both macOS Tahoe 26.7.4 and macOS Sequoia 15.8.4.",
+          "source": "8541349508f85d05"
+        },
+        {
+          "claim": "Apple did not indicate that any of the vulnerabilities have been actively exploited.",
+          "source": "8541349508f85d05"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "link": "https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_c40c5430f1567706",
+      "title": {
+        "es": "Skydive de OpenAI permite controlar un Mac con la voz",
+        "en": "OpenAI's Skydive Allows Controlling a Mac with Voice"
+      },
+      "body": {
+        "es": "OpenAI ha lanzado Skydive, una aplicación que permite controlar un Mac mediante comandos de voz, desde abrir aplicaciones hasta editar fotos. La herramienta puede mover el cursor, hacer clic, escribir y desplazarse, superando las capacidades actuales de Siri AI. Apple está rumbeando desarrollar su propio agente de IA para Mac, pero por ahora no hay nada oficial.",
+        "en": "OpenAI has launched Skydive, an application that allows controlling a Mac via voice commands, from opening apps to editing photos. The tool can move the cursor, click, type, and scroll, surpassing current Siri AI capabilities. Apple is rumored to be developing its own AI agent for Mac, but there is nothing official yet."
+      },
+      "newsId": "evt_c40c5430f1567706",
+      "storyKey": "evt_c40c5430f1567706",
+      "topic": "ai_software",
+      "source": "Applesfera",
+      "link": "https://www.applesfera.com/aplicaciones-os-x-1/chatgpt-que-controle-todo-tu-mac-voz-existe-se-llama-skydive-hay-truco-para-usarlo-espana",
+      "image": "https://i.blogs.es/7addf3/skydive/1366_2000.jpeg",
+      "score": 8.35,
+      "publishedAt": "2026-12-15T13:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Skydive is a new application from the creators of ChatGPT that allows controlling a Mac with voice commands.",
+          "source": "d3d2dbf7f155fe83"
+        },
+        {
+          "claim": "Skydive can perform a wide range of tasks on a Mac, from opening applications to editing photos.",
+          "source": "d3d2dbf7f155fe83"
+        },
+        {
+          "claim": "Apple's Siri AI is not as advanced as Skydive in terms of functionality and user experience.",
+          "source": "d3d2dbf7f155fe83"
+        },
+        {
+          "claim": "Apple is rumored to be developing its own AI agent for Mac devices, but it is not yet available.",
+          "source": "d3d2dbf7f155fe83"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Applesfera",
+          "link": "https://www.applesfera.com/aplicaciones-os-x-1/chatgpt-que-controle-todo-tu-mac-voz-existe-se-llama-skydive-hay-truco-para-usarlo-espana"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_647d361d7cbffe95",
+      "title": {
+        "es": "iOS 27.3 corrige 137 vulnerabilidades y llega a todos los sistemas de Apple",
+        "en": "iOS 27.3 Fixes 137 Vulnerabilities and Reaches All Apple Systems"
+      },
+      "body": {
+        "es": "Apple ha lanzado iOS 27.3, que corrige 137 vulnerabilidades en iPhone y iPad, junto con macOS Golden Gate 27.3, watchOS 27.3, tvOS 27.3 y visionOS 27.3. Aunque iOS 27.3 incluye un modo oscuro para Safari y una nueva app de Salud, los parches de seguridad son el aspecto más importante para proteger los dispositivos.",
+        "en": "Apple has released iOS 27.3, which fixes 137 vulnerabilities on iPhone and iPad, alongside macOS Golden Gate 27.3, watchOS 27.3, tvOS 27.3, and visionOS 27.3. While iOS 27.3 includes a dark mode for Safari and a new Health app, the security patches are the most important aspect for protecting devices."
+      },
+      "newsId": "evt_647d361d7cbffe95",
+      "storyKey": "evt_647d361d7cbffe95",
+      "topic": "apple",
+      "source": "Applesfera",
+      "link": "https://www.applesfera.com/ios/ios-27-3-cierra-137-vulnerabilidades-hay-alguna-que-da-escalofrios",
+      "image": "https://i.blogs.es/285477/27-3/1366_2000.jpeg",
+      "score": 8.4,
+      "publishedAt": "2026-12-15T12:01:58.000Z",
+      "evidence": [
+        {
+          "claim": "iOS 27.3 corrects 137 vulnerabilities in iOS and iPadOS.",
+          "source": "b70d19be50356746"
+        },
+        {
+          "claim": "Apple has released macOS Golden Gate 27.3, watchOS 27.3, tvOS 27.3, and visionOS 27.3 alongside iOS 27.3.",
+          "source": "b70d19be50356746"
+        },
+        {
+          "claim": "iOS 27.3 includes a dark mode for Safari and a new Health app, but the security patches are the most important aspect.",
+          "source": "b70d19be50356746"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Applesfera",
+          "link": "https://www.applesfera.com/ios/ios-27-3-cierra-137-vulnerabilidades-hay-alguna-que-da-escalofrios"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_c47b1570b39a6042",
+      "title": {
+        "es": "Kodiak inicia operaciones diarias de carga sin conductor en Texas",
+        "en": "Kodiak Launches Daily Driverless Freight Operations in Texas"
+      },
+      "body": {
+        "es": "Kodiak AI ha lanzado operaciones diarias de carga sin conductor para Ikea entre Dallas y Houston, con cinco camiones autónomos realizando un viaje nocturno. La primera carrera tuvo lugar el 5 de diciembre de 2026, tras cuatro años de pruebas supervisadas. Kodiak busca cerrar la brecha con rivales mejor capitalizados como Aurora y Gatik en la carrera de la conducción autónoma.",
+        "en": "Kodiak AI has launched daily driverless freight operations for Ikea between Dallas and Houston, with five autonomous trucks making a nightly trip. The inaugural run took place on December 5, 2026, after four years of supervised testing. Kodiak aims to close the gap with better-capitalized rivals like Aurora and Gatik in the autonomous driving race."
+      },
+      "newsId": "evt_c47b1570b39a6042",
+      "storyKey": "evt_c47b1570b39a6042",
+      "topic": "tech",
+      "source": "The Verge",
+      "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?crop=0%2C3.4613147178592%2C100%2C93.077370564282&quality=90&strip=all&w=1200",
+      "score": 8.35,
+      "publishedAt": "2026-12-14T22:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Kodiak AI has launched daily driverless freight operations for Ikea between Dallas and Houston.",
+          "source": "234104f0cf891e38"
+        },
+        {
+          "claim": "The inaugural run took place on December 5th, 2026.",
+          "source": "234104f0cf891e38"
+        },
+        {
+          "claim": "Kodiak AI is starting with five driverless trucks making a single nightly trip between Dallas and Houston.",
+          "source": "234104f0cf891e38"
+        },
+        {
+          "claim": "Kodiak AI aims to close the gap with Aurora, Gatik, and other better-capitalized rivals in the autonomous trucking race.",
+          "source": "234104f0cf891e38"
+        },
+        {
+          "claim": "Kodiak AI trails Aurora in bringing driverless trucks to commercial highways but argues that it is accomplishing more with less capital.",
+          "source": "234104f0cf891e38"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_819fe12752916f8b",
+      "title": {
+        "es": "Charlie Cheever desarrolla Exact, un lenguaje optimizado para agentes de IA",
+        "en": "Charlie Cheever Develops Exact, a Language Optimized for AI Agents"
+      },
+      "body": {
+        "es": "Charlie Cheever ha construido Exact, un nuevo lenguaje y framework para agentes de IA en tres meses, incluyendo un motor JavaScript tan performante como Hermes de Meta. Exact afirma lograr un rendimiento equivalente al nativo en web, iOS, Android, Windows, Mac y Linux. Cheever también creó Linked Literate Programming (LLP) para programación agéntica autónoma.",
+        "en": "Charlie Cheever has built Exact, a new language and framework for AI agents in three months, including a JavaScript engine as performant as Meta's Hermes. Exact claims to achieve native-equivalent performance on web, iOS, Android, Windows, Mac, and Linux. Cheever also created Linked Literate Programming (LLP) for autonomous agentic programming."
+      },
+      "newsId": "evt_819fe12752916f8b",
+      "storyKey": "evt_819fe12752916f8b",
+      "topic": "ai_software",
+      "source": "The Pragmatic Engineer",
+      "link": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+      "image": "https://substackcdn.com/image/fetch/$s_!UyNH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b58eb99-2787-4881-b293-e8859d03985a_885x852.png",
+      "score": 8.65,
+      "publishedAt": "2026-12-15T17:37:25.000Z",
+      "evidence": [
+        {
+          "claim": "Charlie Cheever built a new language and framework for AI agents in three months.",
+          "source": "968ccead6c6fa131"
+        },
+        {
+          "claim": "The new language, called Contract, is designed to be optimized for AI agents.",
+          "source": "968ccead6c6fa131"
+        },
+        {
+          "claim": "Exact is claimed to achieve native-equivalent performance on web, iOS, Android, Windows, Mac, and Linux.",
+          "source": "968ccead6c6fa131"
+        },
+        {
+          "claim": "Charlie Cheever created a framework called Linked Literate Programming (LLP) for autonomous agentic programming.",
+          "source": "968ccead6c6fa131"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Pragmatic Engineer",
+          "link": "https://newsletter.pragmaticengineer.com/p/exact-deepdive"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_dd93ca9516181e1d",
+      "title": {
+        "es": "Investigador publica un zero-day de iOS tras la falta de respuesta de Apple",
+        "en": "Researcher Releases iOS Zero-Day After Lack of Response from Apple"
+      },
+      "body": {
+        "es": "Un investigador ha publicado hotd0g, una fuga de sandbox para iOS 15.0 a 27.3 (RC), que permite leer y escribir en los contenedores de otras aplicaciones. La vulnerabilidad en siriactionsd permite resolver marcadores de archivo sin el control adecuado. El investigador la reportó el 24 de julio de 2026, pero la publicó como zero-day debido a la falta de respuesta de Apple.",
+        "en": "A researcher has released hotd0g, a sandbox escape for iOS 15.0 to 27.3 (RC), which allows reading and writing to other apps' containers. The vulnerability in siriactionsd allows resolving file bookmarks without proper gating. The researcher reported it on July 24, 2026, but released it as a zero-day due to Apple's lack of response."
+      },
+      "newsId": "evt_dd93ca9516181e1d",
+      "storyKey": "evt_dd93ca9516181e1d",
+      "topic": "tech",
+      "source": "Hacker News",
+      "link": "https://github.com/lostfnm/hotd0g",
+      "image": "https://opengraph.githubassets.com/5c419dd9beaa38caea27a289ccb2d5d8ef4c040d924731f983e686909ffcddda/lostfnm/hotd0g",
+      "score": 8.35,
+      "publishedAt": "2026-12-15T16:03:32.000Z",
+      "evidence": [
+        {
+          "claim": "hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC).",
+          "source": "a14362657de4a7c9"
+        },
+        {
+          "claim": "The vulnerability in siriactionsd allows for the resolution of file bookmarks without proper gating.",
+          "source": "a14362657de4a7c9"
+        },
+        {
+          "claim": "The vulnerability can be exploited to read and write to the containers of other apps.",
+          "source": "a14362657de4a7c9"
+        },
+        {
+          "claim": "The researcher found and reported the vulnerability on 24/07/2026.",
+          "source": "a14362657de4a7c9"
+        },
+        {
+          "claim": "The researcher is releasing the exploit as a zero-day due to lack of response from Apple.",
+          "source": "a14362657de4a7c9"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Hacker News",
+          "link": "https://github.com/lostfnm/hotd0g"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_d416ba3092853918",
+      "title": {
+        "es": "Apple amplía su acuerdo con Micron para fabricar RAM en EE. UU.",
+        "en": "Apple Expands Deal with Micron to Fabricate RAM in the US"
+      },
+      "body": {
+        "es": "Apple y Micron han ampliado su acuerdo existente a unos 8.500 millones de dólares para fabricar RAM en Estados Unidos, con un enfoque en una solución de memoria para los módems celulares de Apple. La producción de LPDDR5X en EE. UU. se espera que comience en 2028. Micron invertirá más de 1.000 millones de dólares para expandir su capacidad en Manassas, Virginia.",
+        "en": "Apple and Micron have expanded their existing deal to about $8.5 billion to fabricate RAM in the United States, focusing on a memory solution for Apple's cellular modems. LPDDR5X production in the US is expected to begin in 2028. Micron will invest over $1 billion to expand capacity in Manassas, Virginia."
+      },
+      "newsId": "evt_d416ba3092853918",
+      "storyKey": "evt_d416ba3092853918",
+      "topic": "apple",
+      "source": "AppleInsider",
+      "link": "https://appleinsider.com/articles/26/12/16/apple-extends-long-running-partnership-with-micron-to-fabricate-ram-in-the-us",
+      "image": "https://media.appleinsider.com/gallery/68360-144075-micron-xl.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-12-16T14:27:00.000Z",
+      "evidence": [
+        {
+          "claim": "Apple and Micron have expanded their existing deal to fabricate RAM in the United States.",
+          "source": "70e64d4557637169"
+        },
+        {
+          "claim": "The new deal focuses on developing a memory solution specifically for Apple's cellular modems.",
+          "source": "70e64d4557637169"
+        },
+        {
+          "claim": "Production of LPDDR5X in the US is expected to begin in 2028.",
+          "source": "70e64d4557637169"
+        },
+        {
+          "claim": "Micron will invest more than $1 billion to expand capacity in Manassas, VA.",
+          "source": "70e64d4557637169"
+        },
+        {
+          "claim": "The deal is part of Apple's $600 billion American Manufacturing Program (AMP).",
+          "source": "70e64d4557637169"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AppleInsider",
+          "link": "https://appleinsider.com/articles/26/12/16/apple-extends-long-running-partnership-with-micron-to-fabricate-ram-in-the-us"
+        }
+      ],
+      "what_changed": []
+    }
+  ],
+  "quick_reads": [
+    {
+      "id": "evt_94d26cf8385dc372",
+      "title": {
+        "es": "El uso de IA en empresas se duplica, pero la brecha se amplía",
+        "en": "Enterprise AI Use Doubles, but the Gap Widens"
+      },
+      "text": {
+        "es": "El uso de IA en empresas se ha duplicado en 2026, y los agentes se han extendido por diversas industrias. Sin embargo, la brecha entre las empresas que adoptan IA de forma efectiva y las que no se está ampliando, lo que plantea desafíos estratégicos para las organizaciones.",
+        "en": "Enterprise AI use has more than doubled in 2026, and agents have spread across industries. However, the gap between companies that effectively adopt AI and those that do not is widening, posing strategic challenges for organizations."
+      },
+      "newsId": "evt_94d26cf8385dc372",
+      "storyKey": "evt_94d26cf8385dc372",
+      "topic": "ai_general",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?fit=fill&h=900&w=1600",
+      "score": 8.35,
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "Enterprise AI use more than doubled in 2026.",
+          "source": "9d9140057e6bc2e3"
+        }
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "link": "https://openai.com/index/enterprise-ai-in-2027"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_32e6cab6aa8ba2d0",
+      "title": {
+        "es": "Los robots necesitan aprender a moverse, no solo a pensar",
+        "en": "Robots Need to Learn to Move, Not Just Think"
+      },
+      "text": {
+        "es": "Los robots actuales son buenos planificando, pero fallan al ejecutar sus planes de forma fiable y rápida. El aprendizaje por refuerzo en simulación es más efectivo que la imitación para enseñar a los robots a recuperarse de fallos, alcanzando tasas de éxito del 98% frente al 80% de la imitación.",
+        "en": "Today's robots are great at planning but fail to execute their plans reliably and quickly. Reinforcement learning in simulation is more effective than imitation for teaching robots to recover from failures, achieving a 98% success rate compared to 80% for imitation."
+      },
+      "newsId": "evt_32e6cab6aa8ba2d0",
+      "storyKey": "evt_32e6cab6aa8ba2d0",
+      "topic": "ai_general",
+      "source": "MIT Tech Review AI",
+      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
+      "score": 7.65,
+      "publishedAt": "2026-12-15T08:24:23.000Z",
+      "evidence": [
+        {
+          "claim": "Robots need to practice on their own bodies to execute plans reliably and quickly.",
+          "source": "c6b526f7f145cded"
+        },
+        {
+          "claim": "Reinforcement learning in simulation is more effective than imitation for teaching robots to recover from failures.",
+          "source": "c6b526f7f145cded"
+        },
+        {
+          "claim": "Simulated experience can yield real-world improvements in robotics.",
+          "source": "c6b526f7f145cded"
+        },
+        {
+          "claim": "Robots trained through simulation can perform tasks more robustly than those trained through imitation.",
+          "source": "c6b526f7f145cded"
+        },
+        {
+          "claim": "The frontier of robotics is moving from planning to control, requiring new approaches to training robots.",
+          "source": "c6b526f7f145cded"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MIT Tech Review AI",
+          "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_28a9c8d2f40fbeae",
+      "title": {
+        "es": "Gartner nombra la computación híbrida como tendencia principal en 2026",
+        "en": "Gartner Names Hybrid Computing the Top Trend in 2026"
+      },
+      "text": {
+        "es": "Gartner ha nombrado la computación híbrida como la tendencia principal que está remodelando la infraestructura empresarial en 2026. Se proyecta que la mitad de las aplicaciones empresariales críticas estarán fuera de las ubicaciones centralizadas de la nube pública para 2027, impulsando una arquitectura híbrida inteligente y resiliente.",
+        "en": "Gartner has named hybrid computing the top trend reshaping enterprise infrastructure in 2026. It is projected that half of critical enterprise applications will live outside centralized public cloud locations by 2027, driving a workload-smart and resilient hybrid architecture."
+      },
+      "newsId": "evt_28a9c8d2f40fbeae",
+      "storyKey": "evt_28a9c8d2f40fbeae",
+      "topic": "tech",
+      "source": "MIT Tech Review AI",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/HitachiSocialCard-1200-2.png?resize=1200,600",
+      "score": 7.65,
+      "publishedAt": "2026-12-16T13:30:00.000Z",
+      "evidence": [
+        {
+          "claim": "IT leaders are reassessing the cloud-first strategy, with many seeking to keep key business-critical systems closer to home.",
+          "source": "0f6074d87f1e53de"
+        },
+        {
+          "claim": "Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026.",
+          "source": "0f6074d87f1e53de"
+        },
+        {
+          "claim": "Half of critical enterprise applications will live outside centralized public cloud locations by 2027.",
+          "source": "0f6074d87f1e53de"
+        },
+        {
+          "claim": "The term “on-prem” now implies greater reciprocity between on-premises and public cloud environments.",
+          "source": "0f6074d87f1e53de"
+        },
+        {
+          "claim": "The most effective approach is a workload-smart, data-aware, resilient-by-design, built-to-be-trusted hybrid infrastructure.",
+          "source": "0f6074d87f1e53de"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MIT Tech Review AI",
+          "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_19f347642434b060",
+      "title": {
+        "es": "App Replacement permite migrar usuarios a una nueva app en iOS",
+        "en": "App Replacement Allows Migrating Users to a New App on iOS"
+      },
+      "text": {
+        "es": "App Replacement permite a los desarrolladores mover usuarios existentes a una nueva app con el mismo propósito y funcionalidad. La nueva app toma el icono y la posición en la pantalla de inicio de la original, y los usuarios conservan sus datos y ajustes. La app original se elimina automáticamente tras la migración.",
+        "en": "App Replacement allows developers to move existing users to a new app with the same purpose and functionality. The new app takes over the original app's icon and Home Screen position, and users keep their data and settings. The original app is automatically removed after migration."
+      },
+      "newsId": "evt_19f347642434b060",
+      "storyKey": "evt_19f347642434b060",
+      "topic": "apple",
+      "source": "Apple Developer News",
+      "link": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+      "image": "https://developer.apple.com/news/images/og/apple-developer-og.png",
+      "score": 7.65,
+      "publishedAt": "2026-12-14T17:00:24.000Z",
+      "evidence": [
+        {
+          "claim": "App Replacement allows moving existing users to a new app with the same purpose and functionality.",
+          "source": "56a80e125df1e5a0"
+        },
+        {
+          "claim": "The new app takes over the original app’s icon and Home Screen position.",
+          "source": "56a80e125df1e5a0"
+        },
+        {
+          "claim": "Users are prompted to transfer their data and settings from the original app.",
+          "source": "56a80e125df1e5a0"
+        },
+        {
+          "claim": "The replacement app must include the App Replacement Entitlement.",
+          "source": "56a80e125df1e5a0"
+        },
+        {
+          "claim": "The original app is removed automatically after migration finishes.",
+          "source": "56a80e125df1e5a0"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Apple Developer News",
+          "link": "https://developer.apple.com/news/migrate-users-with-app-replacement"
+        }
+      ],
+      "what_changed": []
+    }
+  ],
+  "trending_repos": [
+    {
+      "id": "unslothai/unsloth",
+      "repoKey": "unslothai/unsloth",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "link": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 84272,
+      "stars_today": null,
+      "stars_per_day_estimate": 181.40428597520966,
+      "trend_basis": "normalized_32.1h",
+      "trend_score": 10.510984483204528,
+      "default_branch": "main",
+      "created_at": "2023-11-29T16:50:09Z",
+      "pushed_at": "2026-12-16T07:26:22Z",
+      "why_it_matters": {
+        "es": "Unsloth es una aplicación de escritorio para ejecutar y entrenar modelos de IA localmente, con soporte para múltiples GPUs y modelos como Qwen4 y DeepSeek-V4.1. Permite usar modelos locales con herramientas como Claude Code y Codex, ofreciendo una alternativa potente para el desarrollo de IA en el borde.",
+        "en": "Unsloth is a desktop app for running and training AI models locally, with support for multiple GPUs and models like Qwen4 and DeepSeek-V4.1. It allows using local models with tools like Claude Code and Codex, offering a powerful alternative for edge AI development."
+      }
+    },
+    {
+      "id": "jundot/omlx",
+      "repoKey": "jundot/omlx",
+      "name": "omlx",
+      "full_name": "jundot/omlx",
+      "link": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 25821,
+      "stars_today": null,
+      "stars_per_day_estimate": 63.51196543253468,
+      "trend_basis": "normalized_45.3h",
+      "trend_score": 9.00932843755759,
+      "default_branch": "main",
+      "created_at": "2026-02-13T14:13:27Z",
+      "pushed_at": "2026-12-16T07:10:51Z",
+      "why_it_matters": {
+        "es": "oMLX es un servidor de inferencia de LLM optimizado para Apple Silicon, con lotes continuos y caché de SSD. Se gestiona desde la barra de menús de macOS y permite mantener modelos en memoria, ideal para trabajo de codificación con herramientas como Claude Code.",
+        "en": "oMLX is an LLM inference server optimized for Apple Silicon, with continuous batching and SSD caching. It is managed from the macOS menu bar and allows pinning models in memory, ideal for coding work with tools like Claude Code."
+      }
+    },
+    {
+      "id": "langfuse/langfuse",
+      "repoKey": "langfuse/langfuse",
+      "name": "langfuse",
+      "full_name": "langfuse/langfuse",
+      "link": "https://github.com/langfuse/langfuse",
+      "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+      "language": "TypeScript",
+      "stars": 38671,
+      "stars_today": null,
+      "stars_per_day_estimate": 49.751039588818834,
+      "trend_basis": "normalized_45.3h",
+      "trend_score": 8.663537004503898,
+      "default_branch": "main",
+      "created_at": "2023-05-18T17:47:09Z",
+      "pushed_at": "2026-12-16T07:13:17Z",
+      "why_it_matters": {
+        "es": "Langfuse es una plataforma de ingeniería de IA de código abierto para observabilidad y evaluación de agentes. Permite rastrear llamadas de LLM, gestionar prompts y usar datos de producción para mejorar la IA, con soporte para autoalojamiento o Langfuse Cloud.",
+        "en": "Langfuse is an open-source AI engineering platform for agent observability and evaluation. It allows tracing LLM calls, managing prompts, and using production data to improve AI, with support for self-hosting or Langfuse Cloud."
+      }
+    },
+    {
+      "id": "vllm-project/vllm",
+      "repoKey": "vllm-project/vllm",
+      "name": "vllm",
+      "full_name": "vllm-project/vllm",
+      "link": "https://github.com/vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "language": "Python",
+      "stars": 98925,
+      "stars_today": null,
+      "stars_per_day_estimate": 37.57791288091635,
+      "trend_basis": "normalized_45.3h",
+      "trend_score": 8.269321482546115,
+      "default_branch": "main",
+      "created_at": "2023-02-09T11:23:20Z",
+      "pushed_at": "2026-12-16T07:23:42Z",
+      "why_it_matters": {
+        "es": "vLLM es un motor de inferencia y servicio de LLM de alto rendimiento y eficiente en memoria. Soporta múltiples arquitecturas de modelos y hardware, incluyendo NVIDIA, AMD e Intel, y ofrece una API compatible con OpenAI, siendo una opción clave para el despliegue de modelos a gran escala.",
+        "en": "vLLM is a high-throughput and memory-efficient LLM inference and serving engine. It supports multiple model architectures and hardware, including NVIDIA, AMD, and Intel, and offers an OpenAI-compatible API, making it a key option for large-scale model deployment."
+      }
+    }
+  ],
+  "developer_signals": [
+    {
+      "id": "2133026223786012790",
+      "newsId": "2133026223786012790",
+      "author": "simonw",
+      "source": "X · @simonw",
+      "link": "https://x.com/simonw/status/2133026223786012790",
+      "publishedAt": "2026-12-16T02:27:36.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "I used the new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a video demo https://t.co/kTA4bZTvHO https://t.co/zxjNDsuFNF",
+      "linkedUrls": [
+        "https://datasette.io/videos/day-15-fly-sprites",
+        "https://twitter.com/flydotio/status/2132867187635331215"
+      ],
+      "public_metrics": {
+        "bookmark_count": 44,
+        "impression_count": 14125,
+        "like_count": 95,
+        "quote_count": 8,
+        "reply_count": 89,
+        "retweet_count": 11
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Simon Willison ha utilizado la nueva plataforma de sandboxing Sprites 2.0 de Fly.io para añadir ejecución de código en sandbox a Datasette Agent. La demo muestra cómo el agente importa datos de un feed Atom y los carga en una base de datos SQLite, con control de acceso a hosts para evitar fugas de datos.",
+        "en": "Simon Willison has used Fly.io's new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent. The demo shows how the agent imports data from an Atom feed and loads it into a SQLite database, with host access control to prevent data leaks."
+      }
+    },
+    {
+      "id": "2133166460100911285",
+      "newsId": "2133166460100911285",
+      "author": "GergelyOrosz",
+      "source": "X · @GergelyOrosz",
+      "link": "https://x.com/GergelyOrosz/status/2133166460100911285",
+      "publishedAt": "2026-12-16T11:44:51.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "Turns out every team and company that invested massively in e2e test suites for several years up to now: they're running laps around any and every company that has no robust validation loops in-place\n\n(unit tests are OK but not nearly as robust validation as e2e - especially because they don't test full-on behaviour, and agents write them to pass. Formal-like methods even better but that's still v hard, and so those with e2e seem to be sitting in a sweet spot today)",
+      "linkedUrls": [],
+      "public_metrics": {
+        "bookmark_count": 244,
+        "impression_count": 50183,
+        "like_count": 854,
+        "quote_count": 29,
+        "reply_count": 109,
+        "retweet_count": 45
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Gergely Orosz destaca que los equipos que han invertido en suites de pruebas e2e robustas están superando a aquellos que no tienen bucles de validación sólidos. Las pruebas e2e son más robustas que las unitarias para validar el comportamiento completo, y son clave para el desarrollo con agentes de IA.",
+        "en": "Gergely Orosz highlights that teams that have invested in robust e2e test suites are outperforming those without solid validation loops. E2E tests are more robust than unit tests for validating full behavior, and are key for development with AI agents."
+      }
+    },
+    {
+      "id": "2133049126451544567",
+      "newsId": "2133049126451544567",
+      "author": "simonw",
+      "source": "X · @simonw",
+      "link": "https://x.com/simonw/status/2133049126451544567",
+      "publishedAt": "2026-12-16T03:58:36.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "I really hope this kicks off a fierce competition between OpenAI, Anthropic, and Gemini to see who can most aggressively optimize the start time and memory efficiency of their various agent apps https://t.co/nUMdv51JO4",
+      "linkedUrls": [
+        "https://twitter.com/charliermarsh/status/2132941377189110236"
+      ],
+      "public_metrics": {
+        "bookmark_count": 43,
+        "impression_count": 26453,
+        "like_count": 622,
+        "quote_count": 11,
+        "reply_count": 179,
+        "retweet_count": 10
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Simon Willison espera que la reducción del 75% en la latencia de inicio de hilos en Codex (de 3.34s a 0.87s en macOS) mediante precalentamiento inteligente inicie una competencia feroz entre OpenAI, Anthropic y Gemini para optimizar el tiempo de inicio y la eficiencia de memoria de sus aplicaciones de agentes.",
+        "en": "Simon Willison hopes that the 75% reduction in thread start latency in Codex (from 3.34s to 0.87s on macOS) via intelligent prewarming kicks off a fierce competition between OpenAI, Anthropic, and Gemini to optimize start time and memory efficiency of their agent apps."
+      }
+    },
+    {
+      "id": "2132996647269605812",
+      "newsId": "2132996647269605812",
+      "author": "petergyang",
+      "source": "X · @petergyang",
+      "link": "https://x.com/petergyang/status/2132996647269605812",
+      "publishedAt": "2026-12-16T00:30:04.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about:\n\n1. Core loop: What is the central gameplay loop that makes the game fun? For example, in an RPG, it's explore -> fight -> upgrade. Without a fun core loop, you don't have a game.\n\n2. Progression: As players keep going through your core loop, how can they feel a sense of progression? In a RPG, that could be earning XP/coins, unlocking a skill tree, getting more levels, etc. Without progression, your game will be boring as hell no matter how good the graphics are.\n\nIf you're vibe coding a game you shouldn't run some loop to make the graphics as good as they can be (while the game is as boring as it can be), you should focus on nailing the above with some prototype first and getting it into the hands of players for feedback.\n\nI haven't played either xQc or poteto's games but 99% of the AI game slop I see on here don't have either of the above and are just optimized for graphics and engagement on X.",
+      "linkedUrls": [
+        "https://twitter.com/i/status/2132993375737684270"
+      ],
+      "public_metrics": {
+        "bookmark_count": 499,
+        "impression_count": 27177,
+        "like_count": 450,
+        "quote_count": 6,
+        "reply_count": 43,
+        "retweet_count": 18
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Peter Yang enfatiza la importancia de definir el bucle central y la progresión antes de 'vibe codear' un juego. Sin un bucle divertido y una progresión clara, el juego será aburrido sin importar la calidad gráfica. Recomienda prototipar y obtener feedback de jugadores antes de optimizar gráficos.",
+        "en": "Peter Yang emphasizes the importance of defining the core loop and progression before 'vibe coding' a game. Without a fun core loop and clear progression, the game will be boring regardless of graphics quality. He recommends prototyping and getting player feedback before optimizing graphics."
+      }
+    },
+    {
+      "id": "2133201660763627520",
+      "newsId": "2133201660763627520",
+      "author": "midudev",
+      "source": "X · @midudev",
+      "link": "https://x.com/midudev/status/2133201660763627520",
+      "publishedAt": "2026-12-16T14:04:43.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "¡Ya tenemos alternativa Open Source a Skydive de OpenAI!\n\nSe llama Freefall y te permite controlar tu ordenador con la voz.\nLo mejor es que funciona hasta con modelos locales de IA.\n\nEstable en macOS. Preview en Windows y Linux:\nhttps://t.co/8etpJWFHYO https://t.co/lfnCbYOot9",
+      "linkedUrls": [
+        "https://github.com/walidboulanouar/freefall",
+        "https://x.com/midudev/status/2133201660763627520/photo/1"
+      ],
+      "public_metrics": {
+        "bookmark_count": 318,
+        "impression_count": 15825,
+        "like_count": 454,
+        "quote_count": 1,
+        "reply_count": 18,
+        "retweet_count": 33
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "midudev anuncia Freefall, una alternativa open source a Skydive de OpenAI que permite controlar el ordenador con la voz. Funciona con modelos locales de IA y está estable en macOS, con preview en Windows y Linux. Es una opción interesante para quienes buscan control por voz sin depender de servicios en la nube.",
+        "en": "midudev announces Freefall, an open-source alternative to OpenAI's Skydive that allows controlling the computer with voice. It works with local AI models and is stable on macOS, with preview on Windows and Linux. It's an interesting option for those seeking voice control without relying on cloud services."
+      }
+    },
+    {
+      "id": "2133216579596787814",
+      "newsId": "2133216579596787814",
+      "author": "midudev",
+      "source": "X · @midudev",
+      "link": "https://x.com/midudev/status/2133216579596787814",
+      "publishedAt": "2026-12-16T15:04:00.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "Este vídeo mete miedo al miedo.\n\nUn programador pidió a Skydive de OpenAI que clonase Apple Notes usando Claude Code y se fue a cocinar...\n\n50 minutos después tenía una réplica casi idéntica. Sin intervención humana. Y encima con mejor rendimiento: https://t.co/X3JPfVuUNK",
+      "linkedUrls": [
+        "https://x.com/nicbstme/status/2132679570008760400/video/1"
+      ],
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1791,
+        "like_count": 23,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 2
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "midudev comparte un vídeo donde un programador pidió a Skydive de OpenAI que clonase Apple Notes usando Claude Code. En 50 minutos, sin intervención humana, Skydive creó una réplica casi idéntica con mejor rendimiento, destacando el potencial de los agentes de IA para reescribir software existente.",
+        "en": "midudev shares a video where a programmer asked OpenAI's Skydive to clone Apple Notes using Claude Code. In 50 minutes, with no human intervention, Skydive created a near-identical replica with better performance, highlighting the potential of AI agents to rewrite existing software."
+      }
+    }
+  ],
+  "editorial_stats": {
+    "topics": {
+      "apple": 3,
+      "ai_software": 2,
+      "ai_general": 0,
+      "tech": 2
+    }
+  }
+}
