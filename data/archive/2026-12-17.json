@@ -1,0 +1,599 @@
+{
+  "schema_version": 22,
+  "edition_id": "wmt-2026-12-17",
+  "date": "2026-12-17",
+  "daily_summary": {
+    "es": "Apple amplía su alianza con Micron para fabricar memoria en EE. UU., GitHub Copilot llega a Xcode 27.3 y Vercel lanza Agent Plugins 1.1.",
+    "en": "Apple expands its Micron partnership for US memory production, GitHub Copilot arrives in Xcode 27.3, and Vercel launches Agent Plugins 1.1."
+  },
+  "topic_summaries": {
+    "apple": {
+      "es": "Apple y Micron anuncian una alianza de 8.500 millones de dólares para fabricar memoria LPDDR5X en Virginia, mientras que GitHub Copilot se integra nativamente en Xcode 27.3 y Apple inicia el ensamblaje final del Mac mini en Houston.",
+      "en": "Apple and Micron announce an $8.5 billion partnership to manufacture LPDDR5X memory in Virginia, while GitHub Copilot integrates natively into Xcode 27.3 and Apple begins final assembly of the Mac mini in Houston."
+    },
+    "ai_software": {
+      "es": "Vercel presenta Agent Plugins 1.1 para extensibilidad de agentes, y Angie Jones de Block explica cómo la adopción de agentes autónomos mejoró la productividad de ingeniería tras años de uso limitado de IA.",
+      "en": "Vercel introduces Agent Plugins 1.1 for agent extensibility, and Angie Jones from Block explains how adopting autonomous agents improved engineering productivity after years of limited AI usage."
+    },
+    "ai_general": {
+      "es": "Se debate el impacto de la IA en la seguridad, con un ciberataque impulsado por IA contra el Departamento de Justicia de EE. UU. y la propuesta de usar verificación formal para mitigar el código generado por IA.",
+      "en": "The impact of AI on security is debated, with an AI-powered cyberattack against the US Department of Justice and the proposal to use formal verification to mitigate AI-generated code."
+    },
+    "tech": {
+      "es": "Cloudflare presenta bindings OIDC para Workers, permitiendo gestionar tokens de autenticación sin exponerlos a los Workers que los consumen, mejorando la seguridad de las integraciones con APIs externas.",
+      "en": "Cloudflare introduces OIDC bindings for Workers, allowing authentication tokens to be managed without exposing them to the consuming Workers, improving security for external API integrations."
+    }
+  },
+  "summary": {
+    "apple": {
+      "es": "Apple y Micron anuncian una alianza de 8.500 millones de dólares para fabricar memoria LPDDR5X en Virginia, mientras que GitHub Copilot se integra nativamente en Xcode 27.3 y Apple inicia el ensamblaje final del Mac mini en Houston.",
+      "en": "Apple and Micron announce an $8.5 billion partnership to manufacture LPDDR5X memory in Virginia, while GitHub Copilot integrates natively into Xcode 27.3 and Apple begins final assembly of the Mac mini in Houston."
+    },
+    "ai_software": {
+      "es": "Vercel presenta Agent Plugins 1.1 para extensibilidad de agentes, y Angie Jones de Block explica cómo la adopción de agentes autónomos mejoró la productividad de ingeniería tras años de uso limitado de IA.",
+      "en": "Vercel introduces Agent Plugins 1.1 for agent extensibility, and Angie Jones from Block explains how adopting autonomous agents improved engineering productivity after years of limited AI usage."
+    },
+    "ai_general": {
+      "es": "Se debate el impacto de la IA en la seguridad, con un ciberataque impulsado por IA contra el Departamento de Justicia de EE. UU. y la propuesta de usar verificación formal para mitigar el código generado por IA.",
+      "en": "The impact of AI on security is debated, with an AI-powered cyberattack against the US Department of Justice and the proposal to use formal verification to mitigate AI-generated code."
+    },
+    "tech": {
+      "es": "Cloudflare presenta bindings OIDC para Workers, permitiendo gestionar tokens de autenticación sin exponerlos a los Workers que los consumen, mejorando la seguridad de las integraciones con APIs externas.",
+      "en": "Cloudflare introduces OIDC bindings for Workers, allowing authentication tokens to be managed without exposing them to the consuming Workers, improving security for external API integrations."
+    }
+  },
+  "top_stories": [
+    {
+      "id": "evt_c3300f572e0f1183",
+      "title": {
+        "es": "Apple y Micron amplían su alianza con 8.500 millones de dólares para memoria en EE. UU.",
+        "en": "Apple and Micron expand partnership with $8.5 billion for US memory"
+      },
+      "body": {
+        "es": "Apple y Micron han ampliado su colaboración para incluir memoria para los módems celulares de Apple, fabricada en la planta de Micron en Virginia. El acuerdo implica compromisos financieros directos de 8.500 millones de dólares y una inversión superior a 1.000 millones de dólares de Micron para expandir la capacidad en Manassas. La producción de LPDDR5X, el DRAM de bajo consumo más avanzado fabricado en EE. UU., está prevista para comenzar en 2028.",
+        "en": "Apple and Micron have expanded their collaboration to include memory for Apple cellular modems, built at Micron's Virginia facility. The deal involves $8.5 billion in direct financial commitments and over $1 billion in investment by Micron to expand capacity in Manassas. Production of LPDDR5X, the most advanced low-power DRAM manufactured in the US, is expected to begin in 2028."
+      },
+      "newsId": "evt_c3300f572e0f1183",
+      "storyKey": "evt_c3300f572e0f1183",
+      "topic": "apple",
+      "source": "Daring Fireball",
+      "link": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
+      "image": null,
+      "score": 8.6,
+      "publishedAt": "2026-12-16T08:15:00.000Z",
+      "evidence": [
+        {
+          "claim": "Micron and Apple have expanded their partnership to include memory for Apple cellular modems.",
+          "source": "a3c5ce0fd0dd7719"
+        },
+        {
+          "claim": "The partnership will involve a $8.5 billion in direct financial commitments.",
+          "source": "a3c5ce0fd0dd7719"
+        },
+        {
+          "claim": "Micron will invest more than $1 billion to expand capacity in Manassas, Virginia.",
+          "source": "a3c5ce0fd0dd7719"
+        },
+        {
+          "claim": "The memory solution for cellular modems will be built on Micron’s 1α (1-alpha) process technology.",
+          "source": "a3c5ce0fd0dd7719"
+        },
+        {
+          "claim": "Production is expected to begin in 2028 and last beyond 2030.",
+          "source": "a3c5ce0fd0dd7719"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daring Fireball",
+          "link": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_2a688ccee209818e",
+      "title": {
+        "es": "GitHub Copilot disponible de forma general en Xcode 27.3",
+        "en": "GitHub Copilot generally available in Xcode 27.3"
+      },
+      "body": {
+        "es": "Con la versión 27.3 de Xcode, los desarrolladores pueden usar GitHub Copilot directamente en el asistente de codificación integrado, sin necesidad de instalar una versión beta. Esta integración nativa simplifica el flujo de trabajo para los ingenieros de iOS y Swift que buscan asistencia de IA en su editor principal.",
+        "en": "With Xcode 27.3, developers can use GitHub Copilot directly in the built-in coding assistant without installing a beta version. This native integration streamlines the workflow for iOS and Swift engineers seeking AI assistance in their primary editor."
+      },
+      "newsId": "evt_2a688ccee209818e",
+      "storyKey": "evt_2a688ccee209818e",
+      "topic": "ai_software",
+      "source": "GitHub Changelog",
+      "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "image": "https://blog.github.com/media/changelog/github-copilot-in-xcode-now-in-stable-ga/header.png",
+      "score": 8.35,
+      "publishedAt": "2026-12-17T01:09:56.000Z",
+      "evidence": [
+        {
+          "claim": "With Xcode 27.3, users can use GitHub Copilot directly in Xcode's built-in coding assistant.",
+          "source": "9f62ab3922bf67a3"
+        }
+      ],
+      "sources": [
+        {
+          "name": "GitHub Changelog",
+          "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_597231cb4f0f6e57",
+      "title": {
+        "es": "Angie Jones: cómo Block pasó del autocomplete a agentes autónomos",
+        "en": "Angie Jones: how Block moved from autocomplete to autonomous agents"
+      },
+      "body": {
+        "es": "Angie Jones, de Block, explica que aunque el 95% de sus ingenieros usaba IA, la velocidad de desarrollo no mejoraba porque se limitaba al autocomplete. Al convertir a los agentes en miembros de los equipos de sprint capaces de tomar tickets, la productividad de ingeniería aumentó. Jones también predice que las entrevistas de codificación perderán relevancia frente a la experiencia en el despliegue de agentes.",
+        "en": "Angie Jones from Block explains that although 95% of their engineers used AI, developer velocity did not improve because usage was limited to autocomplete. By making agents members of sprint teams capable of picking up tickets, engineering productivity rose. Jones also predicts that coding interviews will fall out of favor in favor of experience in deploying agents."
+      },
+      "newsId": "evt_597231cb4f0f6e57",
+      "storyKey": "evt_597231cb4f0f6e57",
+      "topic": "ai_software",
+      "source": "The Pragmatic Engineer",
+      "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/ASQOSHacnS8",
+      "score": 8.65,
+      "publishedAt": "2026-12-16T17:06:32.000Z",
+      "evidence": [
+        {
+          "claim": "95% of engineers at Block used AI, but it didn't make shipping to production faster.",
+          "source": "b2397af5bcafd1bb"
+        },
+        {
+          "claim": "Goose was the first-ever MCP client, and Block built it with Anthropic.",
+          "source": "b2397af5bcafd1bb"
+        },
+        {
+          "claim": "Angie Jones predicts that coding interviews will fall out of favor.",
+          "source": "b2397af5bcafd1bb"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Pragmatic Engineer",
+          "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_335f26ff7d17c115",
+      "title": {
+        "es": "Cloudflare presenta bindings OIDC para Workers",
+        "en": "Cloudflare introduces OIDC bindings for Workers"
+      },
+      "body": {
+        "es": "Cloudflare ha lanzado bindings OIDC para Workers, permitiendo gestionar tokens de autenticación sin exponerlos a los Workers que los consumen. Esta funcionalidad permite construir integraciones seguras con proveedores externos o APIs internas, donde el Worker de puerta de enlace gestiona el flujo de autenticación y los Workers de aplicación solo ven los datos autorizados.",
+        "en": "Cloudflare has launched OIDC bindings for Workers, allowing authentication tokens to be managed without exposing them to the consuming Workers. This feature enables secure integrations with external providers or internal APIs, where the gateway Worker handles the authentication flow and application Workers only see authorized data."
+      },
+      "newsId": "evt_335f26ff7d17c115",
+      "storyKey": "evt_335f26ff7d17c115",
+      "topic": "tech",
+      "source": "Cloudflare Blog",
+      "link": "https://blog.cloudflare.com/oidc-workers-bindings",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9Y4A19P58G7A74QPKAJRWP2.png",
+      "score": 7.65,
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "evidence": [
+        {
+          "claim": "The oidc_tokens binding can be used to build custom bindings for any provider or internal API.",
+          "source": "9095a307ecb7f025"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cloudflare Blog",
+          "link": "https://blog.cloudflare.com/oidc-workers-bindings"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_e391f98573318935",
+      "title": {
+        "es": "El Departamento de Justicia sufre un ciberataque impulsado por IA",
+        "en": "Department of Justice suffers AI-powered cyberattack"
+      },
+      "body": {
+        "es": "El Departamento de Justicia de EE. UU. ha confirmado una brecha de seguridad que afectó a un sistema legado en proceso de desmantelamiento. El incidente destaca el creciente uso de IA en ciberataques y la vulnerabilidad de los sistemas obsoletos que aún permanecen en producción.",
+        "en": "The US Department of Justice has confirmed a security breach affecting a legacy system being decommissioned. The incident highlights the growing use of AI in cyberattacks and the vulnerability of obsolete systems still in production."
+      },
+      "newsId": "evt_e391f98573318935",
+      "storyKey": "evt_e391f98573318935",
+      "topic": "tech",
+      "source": "Engadget",
+      "link": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack",
+      "image": "https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-12-17T01:39:32.000Z",
+      "evidence": [
+        {
+          "claim": "The Department of Justice suffered a breach affecting a 'legacy system that was being decommissioned.'",
+          "source": "97d7c6ddf911a213"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Engadget",
+          "link": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack"
+        }
+      ],
+      "what_changed": []
+    }
+  ],
+  "quick_reads": [
+    {
+      "id": "evt_98d176165ff10714",
+      "title": {
+        "es": "Apple publica la primera beta de macOS Golden Gate 27.4",
+        "en": "Apple releases first beta of macOS Golden Gate 27.4"
+      },
+      "text": {
+        "es": "Apple ha distribuido la primera beta de macOS Golden Gate 27.4 a los desarrolladores registrados, disponible a través de la app Ajustes del sistema.",
+        "en": "Apple has seeded the first beta of macOS Golden Gate 27.4 to registered developers, available via the System Settings app."
+      },
+      "newsId": "evt_98d176165ff10714",
+      "storyKey": "evt_98d176165ff10714",
+      "topic": "apple",
+      "source": "MacRumors",
+      "link": "https://www.macrumors.com/2026/12/15/apple-first-macos-golden-gate-27-4-beta",
+      "image": "https://images.macrumors.com/article-new/2026/06/macOS-27-next-to-MacBook-Pro-Running-macOS-27.jpg",
+      "score": 7.65,
+      "publishedAt": "2026-12-15T18:07:52.000Z",
+      "evidence": [
+        {
+          "claim": "Apple has released the first beta of macOS Golden Gate 27.4 to developers.",
+          "source": "8d9df4fd581cec7d"
+        },
+        {
+          "claim": "The beta update is available for download via the System Settings app.",
+          "source": "8d9df4fd581cec7d"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "link": "https://www.macrumors.com/2026/12/15/apple-first-macos-golden-gate-27-4-beta"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_ee5cd2540d541950",
+      "title": {
+        "es": "Apple inicia el ensamblaje final del Mac mini en Houston",
+        "en": "Apple begins final assembly of Mac mini in Houston"
+      },
+      "text": {
+        "es": "Apple ha comenzado el ensamblaje final del Mac mini en Houston, un hito que John Ternus, CEO de Apple, ha destacado como parte del crecimiento de la fabricación en EE. UU.",
+        "en": "Apple has begun final assembly of the Mac mini in Houston, a milestone that Apple CEO John Ternus highlighted as part of the growth of manufacturing in the US."
+      },
+      "newsId": "evt_ee5cd2540d541950",
+      "storyKey": "evt_ee5cd2540d541950",
+      "topic": "apple",
+      "source": "Daring Fireball",
+      "link": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston",
+      "image": "https://www.apple.com/newsroom/images/2026/12/apple-begins-mac-mini-final-assembly-in-houston/tile/Apple-Mac-mini-hero-lp.jpg.og.jpg?202612162321",
+      "score": 7.65,
+      "publishedAt": "2026-12-15T19:50:58.000Z",
+      "evidence": [
+        {
+          "claim": "Apple has begun final assembly of Mac mini in Houston.",
+          "source": "a3310b7b1cf419e1"
+        },
+        {
+          "claim": "John Ternus, Apple’s CEO, expressed pride in the assembly milestone.",
+          "source": "a3310b7b1cf419e1"
+        },
+        {
+          "claim": "The assembly process reflects the work of Apple’s team and local support.",
+          "source": "a3310b7b1cf419e1"
+        },
+        {
+          "claim": "Apple is grateful for the partnership with local leaders.",
+          "source": "a3310b7b1cf419e1"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daring Fireball",
+          "link": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston"
+        }
+      ],
+      "what_changed": []
+    },
+    {
+      "id": "evt_3125f25c60e702ac",
+      "title": {
+        "es": "La verificación formal como solución al código generado por IA",
+        "en": "Formal verification as a solution to AI-generated code"
+      },
+      "text": {
+        "es": "Un artículo explora cómo la verificación formal podría mitigar los errores en el código generado por IA, aunque reconoce que verificar la corrección de un repositorio completo sigue siendo un desafío técnico significativo.",
+        "en": "An article explores how formal verification could mitigate errors in AI-generated code, while acknowledging that verifying the correctness of an entire repository remains a significant technical challenge."
+      },
+      "newsId": "evt_3125f25c60e702ac",
+      "storyKey": "evt_3125f25c60e702ac",
+      "topic": "ai_software",
+      "source": "IEEE Spectrum AI",
+      "link": "https://spectrum.ieee.org/formal-verification-code",
+      "image": "https://spectrum.ieee.org/media-library/a-map-of-countless-plotted-and-connected-points-resembling-a-sky-of-stars.jpg?coordinates=0%2C240%2C0%2C240&height=600&id=68941510&width=1200",
+      "score": 8.4,
+      "publishedAt": "2026-12-16T16:00:02.000Z",
+      "evidence": [
+        {
+          "claim": "Formally verifying the correctness of an entire software repository is still a challenge.",
+          "source": "bac883df177a437f"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IEEE Spectrum AI",
+          "link": "https://spectrum.ieee.org/formal-verification-code"
+        }
+      ],
+      "what_changed": []
+    }
+  ],
+  "trending_repos": [
+    {
+      "id": "yetone/magpie",
+      "repoKey": "yetone/magpie",
+      "name": "magpie",
+      "full_name": "yetone/magpie",
+      "link": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "stars": 49492,
+      "stars_today": null,
+      "stars_per_day_estimate": 391.35312043897864,
+      "trend_basis": "normalized_47.8h",
+      "trend_score": 11.615354711197988,
+      "default_branch": "main",
+      "created_at": "2026-09-23T16:22:35Z",
+      "pushed_at": "2026-12-16T22:59:09Z",
+      "why_it_matters": {
+        "es": "Permite agrupar suscripciones de IA (Claude, ChatGPT, Copilot) en un solo pool para usarlas en cualquier agente, optimizando costos y evitando el agotamiento de cuotas individuales.",
+        "en": "Allows pooling AI subscriptions (Claude, ChatGPT, Copilot) into a single pool for use in any agent, optimizing costs and avoiding individual quota exhaustion."
+      }
+    },
+    {
+      "id": "Gradiated/grad",
+      "repoKey": "Gradiated/grad",
+      "name": "grad",
+      "full_name": "Gradiated/grad",
+      "link": "https://github.com/Gradiated/grad",
+      "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+      "language": "Python",
+      "stars": 1317,
+      "stars_today": null,
+      "stars_per_day_estimate": 417.9791992364958,
+      "trend_basis": "normalized_47.8h",
+      "trend_score": 11.707522787870383,
+      "default_branch": "main",
+      "created_at": "2026-11-26T23:13:51Z",
+      "pushed_at": "2026-12-16T22:40:44Z",
+      "why_it_matters": {
+        "es": "Stack de post-entrenamiento de código abierto para crear modelos pequeños y específicos de tarea a partir de trazas de producción, ofreciendo una alternativa más barata y rápida que los modelos frontera.",
+        "en": "Open-source post-training stack for creating small, task-specific models from production traces, offering a cheaper and faster alternative to frontier models."
+      }
+    },
+    {
+      "id": "ollama/ollama",
+      "repoKey": "ollama/ollama",
+      "name": "ollama",
+      "full_name": "ollama/ollama",
+      "link": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "stars": 190398,
+      "stars_today": null,
+      "stars_per_day_estimate": 115.54713440431975,
+      "trend_basis": "normalized_47.8h",
+      "trend_score": 9.864388717870122,
+      "default_branch": "main",
+      "created_at": "2023-06-26T19:39:32Z",
+      "pushed_at": "2026-12-16T23:01:07Z",
+      "why_it_matters": {
+        "es": "Facilita la ejecución local de modelos de código abierto con integraciones nativas para agentes como Claude Code y Codex, manteniendo la privacidad de los datos.",
+        "en": "Facilitates local execution of open-source models with native integrations for agents like Claude Code and Codex, maintaining data privacy."
+      }
+    },
+    {
+      "id": "morluto/rea",
+      "repoKey": "morluto/rea",
+      "name": "rea",
+      "full_name": "morluto/rea",
+      "link": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "language": "TypeScript",
+      "stars": 501761,
+      "stars_today": null,
+      "stars_per_day_estimate": 1133.3666748528058,
+      "trend_basis": "normalized_47.8h",
+      "trend_score": 13.147313483350572,
+      "default_branch": "main",
+      "created_at": "2026-04-14T00:51:32Z",
+      "pushed_at": "2026-12-16T23:01:17Z",
+      "why_it_matters": {
+        "es": "Herramienta para que los agentes de IA puedan inspeccionar binarios nativos y apps sin código fuente, explicando cómo funcionan las funciones y proporcionando evidencia para reimplementarlas.",
+        "en": "Tool that allows AI agents to inspect native binaries and apps without source code, explaining how features work and providing evidence to reimplement them."
+      }
+    }
+  ],
+  "developer_signals": [
+    {
+      "id": "2133315860152631532",
+      "newsId": "2133315860152631532",
+      "author": "rauchg",
+      "source": "X · @rauchg",
+      "link": "https://x.com/rauchg/status/2133315860152631532",
+      "publishedAt": "2026-12-16T21:38:30.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "We're expanding our collaboration with the leading SI companies on the open standard for agent extensibility https://t.co/evoFtsmxjX",
+      "linkedUrls": [
+        "https://twitter.com/i/status/2133313310997033451"
+      ],
+      "public_metrics": {
+        "bookmark_count": 40,
+        "impression_count": 19583,
+        "like_count": 179,
+        "quote_count": 2,
+        "reply_count": 37,
+        "retweet_count": 4
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Guillermo Rauch anuncia la expansión de la colaboración de Vercel con empresas de servicios de integración para el estándar abierto de extensibilidad de agentes, Agent Plugins 1.1, que permite escribir hooks portables.",
+        "en": "Guillermo Rauch announces Vercel's expanded collaboration with SI companies on the open standard for agent extensibility, Agent Plugins 1.1, which allows writing portable hooks."
+      }
+    },
+    {
+      "id": "2133385146942529738",
+      "newsId": "2133385146942529738",
+      "author": "bcherny",
+      "source": "X · @bcherny",
+      "link": "https://x.com/bcherny/status/2133385146942529738",
+      "publishedAt": "2026-12-17T02:13:50.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
+      "linkedUrls": [],
+      "public_metrics": {
+        "bookmark_count": 1532,
+        "impression_count": 307851,
+        "like_count": 5834,
+        "quote_count": 208,
+        "reply_count": 421,
+        "retweet_count": 326
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Boris Cherny describe el fenómeno de 'Tech Credit', donde los ingenieros posponen el trabajo esperando que modelos de IA más capaces lo resuelvan en el futuro, un efecto secundario de la aceleración del progreso.",
+        "en": "Boris Cherny describes the 'Tech Credit' phenomenon, where engineers defer work expecting more capable AI models to solve it in the future, a side effect of accelerating progress."
+      }
+    },
+    {
+      "id": "2133049126451544567",
+      "newsId": "2133049126451544567",
+      "author": "simonw",
+      "source": "X · @simonw",
+      "link": "https://x.com/simonw/status/2133049126451544567",
+      "publishedAt": "2026-12-16T03:58:36.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "I really hope this kicks off a fierce competition between OpenAI, Anthropic, and Gemini to see who can most aggressively optimize the start time and memory efficiency of their various agent apps https://t.co/nUMdv51JO4",
+      "linkedUrls": [
+        "https://twitter.com/charliermarsh/status/2132941377189110236"
+      ],
+      "public_metrics": {
+        "bookmark_count": 55,
+        "impression_count": 38281,
+        "like_count": 892,
+        "quote_count": 17,
+        "reply_count": 228,
+        "retweet_count": 15
+      },
+      "utilityHint": 2,
+      "text": {
+        "es": "Simon Willison destaca la reducción del 75% en la latencia de inicio de hilos en Codex gracias a un precalentamiento más inteligente, y espera una competencia agresiva entre los laboratorios de IA para optimizar el rendimiento de sus apps de agentes.",
+        "en": "Simon Willison highlights a 75% reduction in thread start latency in Codex through smarter prewarming, and hopes for aggressive competition among AI labs to optimize the performance of their agent apps."
+      }
+    },
+    {
+      "id": "2133220068377157641",
+      "newsId": "2133220068377157641",
+      "author": "rasbt",
+      "source": "X · @rasbt",
+      "link": "https://x.com/rasbt/status/2133220068377157641",
+      "publishedAt": "2026-12-16T15:17:52.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "Ok, the independent numbers are in: Kimi remains open-weight king for now, but the new DeepSeek V4.1 still leads in efficiency.\n\nThe best open source model is still 106 days behind the proprietary models’ frontier. https://t.co/uqHrvhfvOu",
+      "linkedUrls": [
+        "https://x.com/rasbt/status/2133220068377157641/photo/1"
+      ],
+      "public_metrics": {
+        "bookmark_count": 170,
+        "impression_count": 25203,
+        "like_count": 553,
+        "quote_count": 11,
+        "reply_count": 67,
+        "retweet_count": 44
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "Sebastian Raschka comparte resultados independientes que muestran que Kimi sigue siendo el rey de los pesos abiertos, pero DeepSeek V4.1 lidera en eficiencia, con el mejor modelo open source aún 106 días por detrás de la frontera propietaria.",
+        "en": "Sebastian Raschka shares independent results showing Kimi remains the open-weight king, but DeepSeek V4.1 leads in efficiency, with the best open-source model still 106 days behind the proprietary frontier."
+      }
+    },
+    {
+      "id": "2133363050078154986",
+      "newsId": "2133363050078154986",
+      "author": "HamelHusain",
+      "source": "X · @HamelHusain",
+      "link": "https://x.com/HamelHusain/status/2133363050078154986",
+      "publishedAt": "2026-12-17T00:46:01.000Z",
+      "topic": "ai_general",
+      "contentType": "developer_signal",
+      "original_text": "It's always a pleasure to speak to benchlord @xeophon",
+      "linkedUrls": [],
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2392,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "Hamel Husain menciona una conversación con benchlord sobre benchmarks, destacando la importancia de las métricas independientes en la evaluación de modelos de IA.",
+        "en": "Hamel Husain mentions a conversation with benchlord about benchmarks, highlighting the importance of independent metrics in evaluating AI models."
+      }
+    },
+    {
+      "id": "2133335294963597433",
+      "newsId": "2133335294963597433",
+      "author": "kagigz",
+      "source": "X · @kagigz",
+      "link": "https://x.com/kagigz/status/2133335294963597433",
+      "publishedAt": "2026-12-16T22:55:44.000Z",
+      "topic": "ai_software",
+      "contentType": "developer_signal",
+      "original_text": "my thoughts exactly https://t.co/1bJDbnGR6J",
+      "linkedUrls": [
+        "https://twitter.com/jarrodwatts/status/2132675161027653733"
+      ],
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 558,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "utilityHint": 0,
+      "text": {
+        "es": "Kagigz comparte su sorpresa por cómo los prompts sugeridos por Astra 6.3 coinciden exactamente con lo que él habría escrito a continuación, ilustrando la capacidad del modelo para anticipar la intención del usuario.",
+        "en": "Kagigz shares his surprise at how Astra 6.3's suggested prompts exactly match what he would have written next, illustrating the model's ability to anticipate user intent."
+      }
+    }
+  ],
+  "editorial_stats": {
+    "topics": {
+      "apple": 1,
+      "ai_software": 2,
+      "ai_general": 0,
+      "tech": 2
+    }
+  }
+}
